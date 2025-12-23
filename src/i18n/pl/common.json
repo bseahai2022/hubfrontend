@@ -1,0 +1,582 @@
+{
+  "button.setup": {
+    "message": "Ustawienia",
+    "description": "Przycisk tekstowy do ustawiania pewnych rzeczy"
+  },
+  "button.start": {
+    "message": "Rozpocznij",
+    "description": "Przycisk tekstowy do rozpoczęcia pewnych operacji"
+  },
+  "button.copy": {
+    "message": "Kopiuj",
+    "description": "Przycisk tekstowy do ustawiania pewnych rzeczy"
+  },
+  "button.copied": {
+    "message": "Skopiowano",
+    "description": "Przycisk tekstowy do oznaczenia, że zawartość została skopiowana"
+  },
+  "button.restart": {
+    "message": "Ponownie wygeneruj",
+    "description": "Przycisk tekstowy do ustawiania pewnych rzeczy"
+  },
+  "button.preview": {
+    "message": "Podgląd",
+    "description": "Przycisk tekstowy do otwierania podglądu pliku przez URL"
+  },
+  "button.seeRawImage": {
+    "message": "Zobacz oryginalny obraz",
+    "description": "Przycisk tekstowy do przeglądania oryginalnego obrazu"
+  },
+  "button.seeRawVideo": {
+    "message": "Zobacz wideo",
+    "description": "Przycisk tekstowy do przeglądania oryginalnego wideo"
+  },
+  "button.edit": {
+    "message": "Edytuj",
+    "description": "Przycisk tekstowy do edytowania pewnych rzeczy"
+  },
+  "button.login": {
+    "message": "Zaloguj się",
+    "description": "Przycisk tekstowy do logowania"
+  },
+  "button.logout": {
+    "message": "Wyloguj się",
+    "description": "Przycisk tekstowy do wylogowania"
+  },
+  "button.new": {
+    "message": "Nowy",
+    "description": "Przycisk tekstowy do tworzenia nowego projektu"
+  },
+  "button.delete": {
+    "message": "Usuń",
+    "description": "Przycisk tekstowy do usuwania pewnych rzeczy"
+  },
+  "button.confirm": {
+    "message": "Potwierdź",
+    "description": "Przycisk tekstowy do potwierdzania pewnych rzeczy"
+  },
+  "button.cancel": {
+    "message": "Anuluj",
+    "description": "Przycisk tekstowy do anulowania pewnych operacji"
+  },
+  "button.alert": {
+    "message": "Ostrzeżenie",
+    "description": "Przycisk tekstowy do ostrzegania o pewnych rzeczach"
+  },
+  "button.info": {
+    "message": "Informacje",
+    "description": "Przycisk tekstowy do wyświetlania informacji"
+  },
+  "button.publish": {
+    "message": "Opublikuj",
+    "description": "Przycisk tekstowy do publikowania pewnych rzeczy"
+  },
+  "button.watch": {
+    "message": "Obejrzyj",
+    "description": "Przycisk tekstowy do oglądania pewnych rzeczy"
+  },
+  "button.verify": {
+    "message": "Weryfikacja tożsamości",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi weryfikacji tożsamości"
+  },
+  "button.profile": {
+    "message": "Profil",
+    "description": "Przycisk tekstowy do wyświetlania profilu użytkownika"
+  },
+  "button.console": {
+    "message": "Konsola",
+    "description": "Przycisk tekstowy do wyświetlania strony konsoli w celu kontrolowania pewnych rzeczy na stronie"
+  },
+  "button.learn": {
+    "message": "Ucz się",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi nauki pewnych rzeczy"
+  },
+  "button.buy": {
+    "message": "Kup",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi zakupu pewnych rzeczy"
+  },
+  "button.try": {
+    "message": "Spróbuj",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi wypróbowania pewnych rzeczy"
+  },
+  "button.startForFree": {
+    "message": "Rozpocznij za darmo",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi darmowego rozpoczęcia korzystania"
+  },
+  "button.apply": {
+    "message": "Aplikuj",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi aplikacji o usługę API"
+  },
+  "button.refresh": {
+    "message": "Odśwież",
+    "description": "Przycisk tekstowy do odświeżania strony"
+  },
+  "button.pay": {
+    "message": "Zapłać",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi zapłaty za usługi"
+  },
+  "button.repay": {
+    "message": "Kontynuuj płatność",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi kontynuowania płatności za usługi"
+  },
+  "button.applied": {
+    "message": "Złożono",
+    "description": "Przycisk tekstowy do wyświetlania, że użytkownik złożył wniosek o tę usługę"
+  },
+  "button.acquire": {
+    "message": "Zdobądź",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi uzyskania tokena lub klucza do usługi API"
+  },
+  "button.fillExample": {
+    "message": "Wypełnij przykład",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi wypełnienia przykładowych danych"
+  },
+  "button.buyMore": {
+    "message": "Kup więcej",
+    "description": "Przycisk tekstowy do umożliwienia użytkownikowi zakupu większej ilości treści"
+  },
+  "button.update": {
+    "message": "Aktualizuj",
+    "description": "Przycisk tekstowy do aktualizacji pewnych rzeczy"
+  },
+  "button.view": {
+    "message": "Zobacz",
+    "description": "Przycisk tekstowy do przeglądania pewnych rzeczy"
+  },
+  "button.create": {
+    "message": "Utwórz",
+    "description": "Przycisk tekstowy do tworzenia pewnych rzeczy"
+  },
+  "button.referralEarnings": {
+    "message": "Zyski z poleceń",
+    "description": "Przycisk tekstowy do wyświetlania zysków z poleceń, oznaczającego, że użytkownik może zarabiać, zapraszając innych do korzystania z usługi"
+  },
+  "button.finish": {
+    "message": "Zakończ",
+    "description": "Przycisk tekstowy do zakończenia pewnych rzeczy"
+  },
+  "entity.id": {
+    "message": "ID",
+    "description": "Do wyświetlania unikalnego identyfikatora encji"
+  },
+  "entity.type": {
+    "message": "Typ",
+    "description": "Do wyświetlania typu encji"
+  },
+  "entity.website": {
+    "message": "Ace Data Cloud",
+    "description": "Nazwa strony, nie wymaga tłumaczenia, pozostaje 'Ace Data Cloud'"
+  },
+  "entity.copyright": {
+    "message": "Prawa autorskie",
+    "description": "Tekst do wyświetlania informacji o prawach autorskich"
+  },
+  "entity.platform": {
+    "message": "Platforma",
+    "description": "Tekst wskazujący, że to jest platforma usługi API"
+  },
+  "entity.title": {
+    "message": "Tytuł",
+    "description": "Tytuł encji"
+  },
+  "entity.icon": {
+    "message": "Ikona",
+    "description": "Ikona encji"
+  },
+  "entity.status": {
+    "message": "Status",
+    "description": "Status encji"
+  },
+  "status.loading": {
+    "message": "Ładowanie...",
+    "description": "Tekst stanu wyświetlany podczas ładowania treści"
+  },
+  "entity.operation": {
+    "message": "Operacja",
+    "description": "Operacja encji"
+  },
+  "entity.description": {
+    "message": "Opis",
+    "description": "Opis encji"
+  },
+  "entity.createdAt": {
+    "message": "Data utworzenia",
+    "description": "Czas utworzenia encji"
+  },
+  "entity.updatedAt": {
+    "message": "Data aktualizacji",
+    "description": "Czas aktualizacji encji"
+  },
+  "entity.order": {
+    "message": "Zamówienie",
+    "description": "Zamówienie encji, które zawiera kwotę, informacje o usłudze, za którą użytkownik musi zapłacić"
+  },
+  "message.noTasks": {
+    "message": "Brak historii zadań, rozpocznij nowe zadanie～",
+    "description": "Wiadomość wyświetlana, gdy nie ma zadań"
+  },
+  "message.usedAmount": {
+    "message": "Zużyta kwota",
+    "description": "Służy do wyświetlania kwoty już wykorzystanej w usłudze"
+  },
+  "message.remainingAmount": {
+    "message": "Pozostała kwota",
+    "description": "Służy do wyświetlania pozostałej kwoty w usłudze"
+  },
+  "message.copied": {
+    "message": "Skopiowano pomyślnie",
+    "description": "Służy do wyświetlania wiadomości o pomyślnym skopiowaniu treści"
+  },
+  "message.restart": {
+    "message": "Ponownie generuj",
+    "description": "Służy do wyświetlania wiadomości o ponownym generowaniu treści"
+  },
+  "message.confirmDelete": {
+    "message": "Czy na pewno chcesz usunąć?",
+    "description": "Służy do potwierdzenia, czy użytkownik chce usunąć pewne treści"
+  },
+  "message.expiredAt": {
+    "message": "Data wygaśnięcia",
+    "description": "Służy do wyświetlania daty wygaśnięcia usługi"
+  },
+  "message.alert": {
+    "message": "Ostrzeżenie",
+    "description": "Służy do wyświetlania wiadomości ostrzegającej użytkownika"
+  },
+  "message.info": {
+    "message": "Przyjacielskie przypomnienie",
+    "description": "Służy do wyświetlania informacji"
+  },
+  "message.free": {
+    "message": "Darmowe",
+    "description": "Służy do wyświetlania wiadomości o darmowej usłudze, co oznacza, że użytkownik nie musi płacić"
+  },
+  "message.startPrice": {
+    "message": "Cena początkowa",
+    "description": "Służy do wyświetlania najniższej ceny usługi"
+  },
+  "message.joinDiscord": {
+    "message": "Dołącz do Discorda",
+    "description": "Służy do zapraszania użytkowników do dołączenia do kanału Discord"
+  },
+  "message.addWeChat": {
+    "message": "Dodaj WeChat",
+    "description": "Służy do zapraszania użytkowników do dodania WeChat"
+  },
+  "message.serviceTech": {
+    "message": "Wsparcie techniczne",
+    "description": "Służy do wyświetlania wiadomości o wsparciu technicznym usługi"
+  },
+  "message.businessCooperation": {
+    "message": "Współpraca biznesowa",
+    "description": "Służy do wyświetlania wiadomości o współpracy biznesowej"
+  },
+  "message.noData": {
+    "message": "Brak danych",
+    "description": "Służy do wyświetlania wiadomości, gdy w tabeli lub liście nie ma danych"
+  },
+  "nav.home": {
+    "message": "Strona główna",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę główną"
+  },
+  "nav.content": {
+    "message": "Treść",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę treści"
+  },
+  "nav.category": {
+    "message": "Kategoria",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę kategorii"
+  },
+  "nav.service": {
+    "message": "Usługa",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę usługi"
+  },
+  "nav.profile": {
+    "message": "Ja",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę profilu"
+  },
+  "nav.products": {
+    "message": "Produkty",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę produktów"
+  },
+  "nav.referral": {
+    "message": "Zyski z polecenia",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę poleceń"
+  },
+  "nav.apiPlatform": {
+    "message": "Platforma API",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę platformy API"
+  },
+  "nav.document": {
+    "message": "Dokumentacja",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę dokumentacji"
+  },
+  "nav.console": {
+    "message": "Konsola",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę konsoli"
+  },
+  "nav.chatgpt": {
+    "message": "ChatGPT",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę ChatGPT, nie tłumacz tego pola, musi pozostać jako 'ChatGPT'"
+  },
+  "nav.deepseek": {
+    "message": "DeepSeek",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę DeepSeek, nie tłumacz tego pola, musi pozostać jako 'DeepSeek'"
+  },
+  "nav.grok": {
+    "message": "Grok",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę Grok, nie tłumacz tego pola, musi pozostać jako 'Grok'"
+  },
+  "nav.chat": {
+    "message": "Czat",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę czatu, nie tłumacz tego pola, musi pozostać jako 'Chat'"
+  },
+  "nav.veo": {
+    "message": "Veo",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę czatu, nie tłumacz tego pola, musi pozostać jako 'Veo'"
+  },
+  "nav.sora": {
+    "message": "Sora",
+    "description": "Tekst w nawigacji strony, wyświetlający stronę czatu, nie tłumacz tego pola, musi pozostać jako 'Sora'"
+  },
+  "nav.midjourney": {
+    "message": "Midjourney",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę Midjourney, proszę nie tłumaczyć tego pola, musi pozostać jako 'Midjourney'"
+  },
+  "nav.qrart": {
+    "message": "QRArt",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę QRArt, proszę nie tłumaczyć tego pola, musi pozostać jako 'QRArt'"
+  },
+  "nav.suno": {
+    "message": "Suno",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę Suno, proszę nie tłumaczyć tego pola, musi pozostać jako 'Suno'"
+  },
+  "nav.pixverse": {
+    "message": "Pixverse",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę Pixverse, proszę nie tłumaczyć tego pola, musi pozostać jako 'Pixverse'"
+  },
+  "nav.flux": {
+    "message": "Flux",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę Flux, proszę nie tłumaczyć tego pola, musi pozostać jako 'Flux'"
+  },
+  "nav.nanobanana": {
+    "message": "Nano Banana",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę Nano Banana, proszę nie tłumaczyć tego pola, musi pozostać jako 'Nano Banana'"
+  },
+  "nav.luma": {
+    "message": "Luma",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę Luma, proszę nie tłumaczyć tego pola, musi pozostać jako 'Luma'"
+  },
+  "nav.pika": {
+    "message": "Pika",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę Pika, proszę nie tłumaczyć tego pola, musi pozostać jako 'Pika'"
+  },
+  "nav.kling": {
+    "message": "Kling",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę Kling, proszę nie tłumaczyć tego pola, musi pozostać jako 'Kling'"
+  },
+  "nav.hailuo": {
+    "message": "Hailuo",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę Hailuo, proszę nie tłumaczyć tego pola, musi pozostać jako 'Hailuo'"
+  },
+  "nav.image": {
+    "message": "Obraz",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę obrazu"
+  },
+  "nav.music": {
+    "message": "Muzyka",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę muzyki"
+  },
+  "nav.video": {
+    "message": "Wideo",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę wideo"
+  },
+  "nav.distribution": {
+    "message": "Zyski z poleceń",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę zysków z poleceń"
+  },
+  "nav.logOut": {
+    "message": "Wyloguj się",
+    "description": "Tekst w pasku nawigacyjnym strony, który służy do wylogowania się"
+  },
+  "nav.site": {
+    "message": "Konfiguracja witryny",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę konfiguracji witryny"
+  },
+  "nav.setting": {
+    "message": "Ustawienia",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę ustawień"
+  },
+  "nav.headshots": {
+    "message": "Zdjęcia AI",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę konfiguracji witryny"
+  },
+  "nav.locale": {
+    "message": "Ustawienia języka",
+    "description": "Tekst w pasku nawigacyjnym strony, który służy do zmiany języka"
+  },
+  "nav.support": {
+    "message": "Wsparcie klienta",
+    "description": "Tekst w pasku nawigacyjnym strony, który wyświetla stronę wsparcia"
+  },
+  "nav.darkMode": {
+    "message": "Tryb ciemny",
+    "description": "Tekst w pasku nawigacyjnym strony, który służy do przełączania na ciemny motyw"
+  },
+  "title.alert": {
+    "message": "Alarm",
+    "description": "Tytuł wiadomości alarmowej"
+  },
+  "title.placeholderOfSelect": {
+    "message": "Proszę wybrać",
+    "description": "Placeholder dla pola wyboru"
+  },
+  "title.placeholderOfInput": {
+    "message": "Proszę wpisać",
+    "description": "Placeholder dla pola tekstowego"
+  },
+  "title.allApplications": {
+    "message": "Wszystkie aplikacje",
+    "description": "Tytuł strony wyświetlającej wszystkie aplikacje"
+  },
+  "title.allOrders": {
+    "message": "Wszystkie zamówienia",
+    "description": "Tytuł strony wyświetlającej wszystkie zamówienia"
+  },
+  "title.orderInfo": {
+    "message": "Informacje o zamówieniu",
+    "description": "Tytuł strony wyświetlającej informacje o zamówieniu"
+  },
+  "title.buyMore": {
+    "message": "Kup więcej",
+    "description": "Tytuł strony, która pozwala użytkownikowi kupić więcej"
+  },
+  "title.distribution": {
+    "message": "Zyski z poleceń",
+    "description": "Tytuł strony wyświetlającej zyski z poleceń, wskazujący, że użytkownik może zarabiać, zapraszając innych do korzystania z usługi"
+  },
+  "title.site": {
+    "message": "Konfiguracja witryny",
+    "description": "Tytuł strony wyświetlającej konfigurację witryny"
+  },
+  "title.distributionHistory": {
+    "message": "Historia poleceń",
+    "description": "Tytuł strony wyświetlającej historię poleceń"
+  },
+  "title.invitee": {
+    "message": "Osoba zapraszająca",
+    "description": "Tytuł strony wyświetlającej osobę zapraszającą"
+  },
+  "title.allUsages": {
+    "message": "Historia użycia",
+    "description": "Tytuł strony wyświetlającej wszystkie rekordy użycia usługi API"
+  },
+  "title.allCredentials": {
+    "message": "Poświadczenia",
+    "description": "Tytuł strony wyświetlającej wszystkie poświadczenia, które służą do uzyskania dostępu do API"
+  },
+  "about.title1": {
+    "message": "Skontaktuj się z nami",
+    "description": "Tytuł sekcji wyświetlającej informacje kontaktowe"
+  },
+  "about.title2": {
+    "message": "Zasoby",
+    "description": "Tytuł sekcji wyświetlającej linki"
+  },
+  "about.title3": {
+    "message": "Linki",
+    "description": "Wyświetla tytuł sekcji z informacjami wsparcia"
+  },
+  "about.address": {
+    "message": "USA, Delaware, Middletown, N Broad St, biuro 201",
+    "description": "Adres firmy"
+  },
+  "about.email": {
+    "message": "office@acedata.cloud",
+    "description": "E-mail firmy"
+  },
+  "about.link1": {
+    "message": "Usługi",
+    "description": "Link do strony usług"
+  },
+  "about.link2": {
+    "message": "Dokumentacja",
+    "description": "Link do strony dokumentacji"
+  },
+  "about.link3": {
+    "message": "Konsola",
+    "description": "Link do strony konsoli"
+  },
+  "about.link4": {
+    "message": "Profil",
+    "description": "Link do strony profilu"
+  },
+  "about.link5": {
+    "message": "Centrum",
+    "description": "Link do strony centrum"
+  },
+  "about.link6": {
+    "message": "Zyski z polecenia",
+    "description": "Link do strony zysków z polecenia"
+  },
+  "about.link7": {
+    "message": "Wsparcie",
+    "description": "Link do strony wsparcia"
+  },
+  "about.link8": {
+    "message": "Warunki usługi",
+    "description": "Link do strony warunków usługi"
+  },
+  "about.link9": {
+    "message": "Polityka prywatności",
+    "description": "Link do strony polityki prywatności"
+  },
+  "theme.light": {
+    "message": "Jasny",
+    "description": "Nazwa jasnego motywu"
+  },
+  "theme.dark": {
+    "message": "Ciemny",
+    "description": "Nazwa ciemnego motywu"
+  },
+  "theme.system": {
+    "message": "Systemowy",
+    "description": "Nazwa motywu systemowego, oznaczająca automatyczne przełączanie motywu w zależności od ustawień systemowych"
+  },
+  "settings.general": {
+    "message": "Ustawienia ogólne",
+    "description": "Tytuł sekcji ustawień ogólnych na stronie ustawień"
+  },
+  "settings.language": {
+    "message": "Język",
+    "description": "Tytuł sekcji ustawień językowych na stronie ustawień"
+  },
+  "settings.theme": {
+    "message": "Motyw",
+    "description": "Tytuł sekcji ustawień motywu na stronie ustawień"
+  },
+  "settings.seo": {
+    "message": "Ustawienia SEO",
+    "description": "Tytuł sekcji ustawień SEO na stronie ustawień"
+  },
+  "settings.site": {
+    "message": "Ustawienia witryny",
+    "description": "Tytuł sekcji ustawień witryny na stronie ustawień"
+  },
+  "settings.distribution": {
+    "message": "Ustawienia dystrybucji",
+    "description": "Tytuł sekcji ustawień dystrybucji na stronie ustawień"
+  },
+  "settings.function": {
+    "message": "Ustawienia funkcji",
+    "description": "Tytuł sekcji ustawień funkcji na stronie ustawień"
+  },
+  "nav.gemini": {
+    "message": "Gemini",
+    "description": "Tekst w pasku nawigacyjnym strony internetowej, aby wyświetlić stronę Gemini, musi pozostać jako 'Gemini'"
+  },
+  "nav.claude": {
+    "message": "Claude",
+    "description": "Tekst w pasku nawigacyjnym strony internetowej, aby wyświetlić stronę Claude, musi pozostać jako 'Claude'"
+  }
+}

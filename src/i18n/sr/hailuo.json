@@ -1,0 +1,234 @@
+{
+  "name.taskId": {
+    "message": "ID zadatka",
+    "description": "ID zadatka"
+  },
+  "name.type": {
+    "message": "Tip",
+    "description": "Tip sadržaja Hailuo videa koji treba generisati, kao što su 'link', 'tekst' itd."
+  },
+  "name.failure": {
+    "message": "Neuspeh",
+    "description": "Status neuspeha zadatka"
+  },
+  "name.failureReason": {
+    "message": "Razlog neuspeha",
+    "description": "Razlog neuspeha zadatka"
+  },
+  "name.status": {
+    "message": "Status",
+    "description": "Status zadatka"
+  },
+  "name.traceId": {
+    "message": "ID praćenja",
+    "description": "ID praćenja zadatka"
+  },
+  "name.createdAt": {
+    "message": "Datum kreiranja",
+    "description": "Datum i vreme generisanja Hailuo videa"
+  },
+  "name.imageUrl": {
+    "message": "Referentna slika",
+    "description": "Referentna slika za video koji treba generisati"
+  },
+  "name.videoUrl": {
+    "message": "Prilagođeni video",
+    "description": "Prilagođeni video"
+  },
+  "name.prompt": {
+    "message": "Video prompt",
+    "description": "Prompt za unos sadržaja"
+  },
+  "name.ingredients": {
+    "message": "Video sa više slika",
+    "description": "Prilagođeni prošireni video"
+  },
+  "name.model": {
+    "message": "Model",
+    "description": "Verzija modela koja se koristi za generisanje videa"
+  },
+  "name.startImageUrl": {
+    "message": "Prva slika",
+    "description": "Semenski QR kod koji treba generisati"
+  },
+  "name.ingredientsModel": {
+    "message": "Model sastojaka",
+    "description": "Verzija modela koja se koristi za generisanje videa"
+  },
+  "name.hailuoBot": {
+    "message": "Hailuo Bot",
+    "description": "Ime Hailuo generatora videa"
+  },
+  "description.ingredients": {
+    "message": "Ako želite da otpremite više slika za generisanje svog videa, uključite ovu opciju.",
+    "description": "Opis parametra 'ingredients'"
+  },
+  "description.startImageUrl": {
+    "message": "Prva slika koja će biti prva slika generisanog videa.",
+    "description": "Opis parametra 'startImageUrl'"
+  },
+  "description.prompt": {
+    "message": "Prompt reči za generisanje Hailuo videa",
+    "description": "Opis parametra 'prompt'"
+  },
+  "status.pending": {
+    "message": "Na čekanju",
+    "description": "Status čekanja zadatka"
+  },
+  "status.processing": {
+    "message": "Obrada",
+    "description": "Status obrade zadatka"
+  },
+  "placeholder.paddingNoise": {
+    "message": "Molimo izaberite...",
+    "description": "Placeholder za unos šuma popunjavanja"
+  },
+  "placeholder.select": {
+    "message": "Izaberite",
+    "description": "Placeholder za tekst u polju izbora"
+  },
+  "placeholder.paddingLevel": {
+    "message": "Molimo izaberite...",
+    "description": "Placeholder za nivo popunjavanja"
+  },
+  "placeholder.prompt": {
+    "message": "Unesite prompt reči za stil videa koji želite da generišete, na primer: vatra",
+    "description": "Placeholder za tekst u polju prompt"
+  },
+  "placeholder.position": {
+    "message": "Molimo izaberite...",
+    "description": "Placeholder za unos pozicije"
+  },
+  "placeholder.aspectRatio": {
+    "message": "Molimo izaberite...",
+    "description": "Placeholder za unos odnosa širine i visine"
+  },
+  "placeholder.preset": {
+    "message": "Molimo izaberite...",
+    "description": "Placeholder za unos unapred definisanih postavki"
+  },
+  "placeholder.markerShape": {
+    "message": "Molimo izaberite...",
+    "description": "Placeholder za unos oblika oznake"
+  },
+  "placeholder.rotate": {
+    "message": "Molimo izaberite...",
+    "description": "Placeholder za unos rotacije"
+  },
+  "placeholder.subMarker": {
+    "message": "Molimo izaberite...",
+    "description": "Placeholder za unos podoznake"
+  },
+  "button.model1": {
+    "message": "Video iz teksta",
+    "description": "Tekst dugmeta za generisanje Hailuo videa"
+  },
+  "button.model2": {
+    "message": "Video iz slike",
+    "description": "Tekst dugmeta za generisanje Hailuo videa"
+  },
+  "button.generate": {
+    "message": "Generiši",
+    "description": "Tekst dugmeta za generisanje Hailuo videa"
+  },
+  "button.extend": {
+    "message": "Proširi video",
+    "description": "Tekst dugmeta za proširenje videa"
+  },
+  "button.download": {
+    "message": "Preuzmi video",
+    "description": "Tekst dugmeta za preuzimanje videa"
+  },
+  "button.uploadStartImageUrl": {
+    "message": "Otpremi sliku",
+    "description": "Tekst dugmeta za otpremanje QR koda"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "Možete otpremiti najviše 5 slika",
+    "description": "Poruka o grešci kada je broj otpremljenih slika premašio limit"
+  },
+  "message.uploadReferencesSuccess": {
+    "message": "Uspešno otpremljene slike",
+    "description": "Poruka o uspehu kada su slike uspešno otpremljene"
+  },
+  "message.uploadReferencesError": {
+    "message": "Neuspešno otpremanje slika, molimo pokušajte ponovo kasnije",
+    "description": "Poruka o grešci kada otpremanje slika nije uspelo"
+  },
+  "message.startingTask": {
+    "message": "Pokreće se zadatak...",
+    "description": "Poruka kada se zadatak za crtanje pokreće"
+  },
+  "message.startTaskSuccess": {
+    "message": "Uspešno pokrenut zadatak za generisanje",
+    "description": "Poruka o uspehu kada je zadatak uspešno pokrenut"
+  },
+  "message.startTaskFailed": {
+    "message": "Pokretanje zadatka nije uspelo, molimo kontaktirajte administratora",
+    "description": "Poruka o grešci kada pokretanje zadatka za crtanje nije uspelo"
+  },
+  "message.usedUp": {
+    "message": "Vaši bodovi su potrošeni, molimo kupite više bodova da biste nastavili sa korišćenjem",
+    "description": "Poruka kada su bodovi potrošeni"
+  },
+  "message.generating": {
+    "message": "Generiše se...",
+    "description": "Poruka kada se slika generiše"
+  },
+  "message.downloadVideo": {
+    "message": "Preuzmi ovaj video",
+    "description": "Poruka kada se slika generiše"
+  },
+  "message.extendVideo": {
+    "message": "Nastavi sa generisanjem ovog videa",
+    "description": "Poruka kada se slika generiše"
+  },
+  "message.generateFailed": {
+    "message": "Generisanje slike nije uspelo",
+    "description": "Poruka kada generisanje slike nije uspelo"
+  },
+  "message.uploadVideoExceed": {
+    "message": "Broj slika prvog okvira premašuje ograničenje",
+    "description": "Greška kada broj slika prvog okvira premašuje ograničenje"
+  },
+  "message.uploadVideoSizeExceed": {
+    "message": "Veličina datoteke ne može biti veća od 10MB!",
+    "description": "Greška kada veličina datoteke ne može biti veća od 10MB!"
+  },
+  "message.uploadVideoTypeFailed": {
+    "message": "Uploaded file must be in MP4 format!",
+    "description": "Greška kada datoteka mora biti u MP4 formatu!"
+  },
+  "message.uploadStartImageExceed": {
+    "message": "Broj slika prvog okvira premašuje ograničenje",
+    "description": "Greška kada broj slika prvog okvira premašuje ograničenje"
+  },
+  "message.uploadEndImageExceed": {
+    "message": "Broj slika poslednjeg okvira premašuje ograničenje",
+    "description": "Greška kada broj slika poslednjeg okvira premašuje ograničenje"
+  },
+  "message.uploadStartImageError": {
+    "message": "Greška prilikom učitavanja slike prvog okvira",
+    "description": "Greška kada učitavanje slike prvog okvira ne uspe"
+  },
+  "message.uploadVideoError": {
+    "message": "Greška prilikom učitavanja videa",
+    "description": "Greška kada učitavanje videa ne uspe"
+  },
+  "message.uploadEndImageError": {
+    "message": "Greška prilikom učitavanja slike poslednjeg okvira",
+    "description": "Greška kada učitavanje slike poslednjeg okvira ne uspe"
+  },
+  "message.uploadDocumentsError": {
+    "message": "Greška prilikom učitavanja dokumenata",
+    "description": "Greška kada učitavanje dokumenata ne uspe"
+  },
+  "message.noOperations": {
+    "message": "Nema dostupnih operacija",
+    "description": "Poruka kada nema dostupnih operacija"
+  },
+  "message.noTasks": {
+    "message": "Nema istorijskih zadataka, molimo kliknite na generisanje videa s leve strane",
+    "description": "Poruka kada nema zadataka"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "type.period": {
+    "message": "Période",
+    "description": "Service de la période."
+  },
+  "type.usage": {
+    "message": "Quota",
+    "description": "Quota du service."
+  },
+  "field.expiredAt": {
+    "message": "Date d'expiration",
+    "description": "Date d'expiration de la demande."
+  },
+  "button.goDocument": {
+    "message": "Documentation",
+    "description": "Texte du bouton, cliquer sur ce bouton vous amènera à la page de documentation."
+  },
+  "button.goCredentials": {
+    "message": "Identifiants",
+    "description": "Texte du bouton, cliquer sur ce bouton vous amènera à la page des identifiants."
+  },
+  "button.buyMore": {
+    "message": "Acheter plus",
+    "description": "Texte du bouton, cliquer sur ce bouton vous amènera à la page d'achat supplémentaire."
+  },
+  "button.createOrder": {
+    "message": "Créer une commande",
+    "description": "Texte du bouton, cliquer sur ce bouton vous amènera à la page de création de commande."
+  },
+  "button.custom": {
+    "message": "Personnaliser",
+    "description": "Texte du bouton, cliquer sur ce bouton vous amènera à la page de personnalisation."
+  },
+  "button.query": {
+    "message": "Interroger",
+    "description": "Texte du bouton, cliquer sur ce bouton vous amènera à la page d'interrogation."
+  },
+  "button.usage": {
+    "message": "Historique d'utilisation",
+    "description": "Texte du bouton, cliquer sur ce bouton vous amènera à la page de l'historique d'utilisation."
+  },
+  "field.serviceName": {
+    "message": "Nom du service",
+    "description": "Nom du service."
+  },
+  "field.application": {
+    "message": "Demande",
+    "description": "Demande de service."
+  },
+  "field.status": {
+    "message": "Statut",
+    "description": "Statut de la demande."
+  },
+  "field.id": {
+    "message": "ID de la demande",
+    "description": "ID de la demande."
+  },
+  "field.remainingAmount": {
+    "message": "Montant restant",
+    "description": "Montant restant de la demande."
+  },
+  "field.usedAmount": {
+    "message": "Montant utilisé",
+    "description": "Montant utilisé de la demande."
+  },
+  "field.apiKey": {
+    "message": "Clé API",
+    "description": "Clé API."
+  },
+  "field.service": {
+    "message": "Service",
+    "description": "Service de la demande."
+  },
+  "field.operation": {
+    "message": "Opération",
+    "description": "Opération de la demande."
+  },
+  "field.allowConsumeGlobal": {
+    "message": "Utiliser le solde global",
+    "description": "Si l'utilisation du solde global est autorisée lorsque le solde dédié est insuffisant."
+  },
+  "field.amount": {
+    "message": "Quantité",
+    "description": "Quantité de la demande."
+  },
+  "field.scope": {
+    "message": "Portée",
+    "description": "Portée de la demande."
+  },
+  "field.traceId": {
+    "message": "Trace ID",
+    "description": "Trace ID d'un appel API de la demande de service, ne pas traduire, garder comme 'Trace ID'."
+  },
+  "field.shouldPayPrice": {
+    "message": "Prix final",
+    "description": "Prix final de la demande."
+  },
+  "field.api": {
+    "message": "API",
+    "description": "C'est un service en ligne qui fournit des services aux utilisateurs via une API."
+  },
+  "field.proxy": {
+    "message": "Proxy",
+    "description": "C'est un service en ligne qui fournit des services aux utilisateurs via un proxy HTTP (pour le transfert de données)."
+  },
+  "field.credential": {
+    "message": "Identifiant",
+    "description": "Identifiant de la demande."
+  },
+  "field.name": {
+    "message": "Nom",
+    "description": "Nom de la demande."
+  },
+  "field.package": {
+    "message": "Forfait",
+    "description": "Le forfait représente différents forfaits de prix, par exemple, 100 dollars pour 10 000 points, 200 dollars pour 20 000 points."
+  },
+  "field.type": {
+    "message": "Type",
+    "description": "Type de la demande."
+  },
+  "field.freeAmount": {
+    "message": "Quantité gratuite",
+    "description": "Quantité gratuite de la demande."
+  },
+  "field.extraPrice": {
+    "message": "Prix",
+    "description": "Prix supplémentaire que l'utilisateur doit payer pour la demande."
+  },
+  "message.alreadyApplied": {
+    "message": "Vous avez déjà demandé ce service, veuillez consulter le tableau de bord",
+    "description": "Message affiché à l'utilisateur lorsque celui-ci a déjà demandé ce service."
+  },
+  "message.applySuccessfully": {
+    "message": "Demande réussie",
+    "description": "Message affiché à l'utilisateur lorsque celui-ci a réussi à demander ce service."
+  },
+  "message.notApplied": {
+    "message": "Bienvenue dans notre service, nous vous offrons un quota d'essai gratuit, veuillez cliquer sur le bouton ci-dessous pour commencer immédiatement.",
+    "description": "Message affiché à l'utilisateur lorsqu'il n'a pas encore demandé ce service."
+  },
+  "message.globalBalanceBuyDescription": {
+    "message": "Les points de ce rechargement sont un solde global, pouvant être utilisés pour n'importe quel service.",
+    "description": "Message affiché à l'utilisateur lorsqu'il recharge un solde global."
+  },
+  "message.yourApplication": {
+    "message": "Votre demande",
+    "description": "Message affiché à l'utilisateur concernant sa demande."
+  },
+  "message.unverified": {
+    "message": "Vous devez compléter la vérification d'identité avant de pouvoir demander ce service",
+    "description": "Message affiché à l'utilisateur lorsqu'il n'a pas encore complété la vérification d'identité."
+  },
+  "message.goVerify": {
+    "message": "Aller à la vérification d'identité",
+    "description": "Message affiché à l'utilisateur lorsqu'il n'a pas encore complété la vérification d'identité."
+  },
+  "message.requiredParameter": {
+    "message": "Paramètre requis",
+    "description": "Message affiché à l'utilisateur lorsqu'il n'a pas encore saisi les paramètres requis."
+  },
+  "message.example": {
+    "message": "Exemple",
+    "description": "Message affiché à l'utilisateur lorsqu'il n'a pas encore saisi les paramètres requis."
+  },
+  "message.applicationSelection": {
+    "message": "Voici les forfaits que vous avez actuellement demandés ou achetés, vous pouvez en choisir un pour continuer à utiliser le service.",
+    "description": "Message affiché à l'utilisateur lorsqu'il doit choisir une demande."
+  },
+  "message.createCredentialSuccessfully": {
+    "message": "Création de l'identifiant réussie",
+    "description": "Message affiché à l'utilisateur lorsque l'identifiant est créé avec succès."
+  },
+  "message.readPolicy": {
+    "message": "J'ai lu et j'accepte",
+    "description": "Message affiché à l'utilisateur lorsqu'il a lu et accepté la politique."
+  },
+  "message.policy": {
+    "message": "Accord d'utilisation des services technologiques de données",
+    "description": "Message affiché à l'utilisateur lorsqu'il a lu et accepté la politique."
+  },
+  "message.notAgreePolicy": {
+    "message": "Vous n'avez pas encore accepté l'accord d'utilisation des services technologiques de données",
+    "description": "Message affiché à l'utilisateur lorsqu'il n'a pas encore accepté la politique."
+  },
+  "message.welcome": {
+    "message": "Bienvenue",
+    "description": "Message affiché à l'utilisateur lorsqu'il confirme la demande de service."
+  },
+  "message.rotateCredential": {
+    "message": "Réinitialiser la clé",
+    "description": "Message affiché à l'utilisateur lorsqu'il réinitialise la clé."
+  },
+  "message.rotateCredentialConfirm": {
+    "message": "Êtes-vous sûr de vouloir réinitialiser la clé ? Elle ne pourra pas être récupérée après la réinitialisation.",
+    "description": "Message affiché à l'utilisateur lorsqu'il confirme la réinitialisation de la clé."
+  },
+  "message.idDoesNotExist": {
+    "message": "La demande n'existe pas",
+    "description": "Message affiché à l'utilisateur lorsque la demande n'existe pas."
+  },
+  "message.rotateCredentialSuccessfully": {
+    "message": "Réinitialisation de la clé réussie",
+    "description": "Message affiché à l'utilisateur lorsque la réinitialisation de la clé est réussie."
+  },
+  "message.rotateCredentialFailed": {
+    "message": "Échec de la réinitialisation de la clé, veuillez contacter le support.",
+    "description": "Message affiché à l'utilisateur lorsque la réinitialisation de la clé échoue."
+  },
+  "message.fetchFailed": {
+    "message": "Échec de la récupération de l'application, veuillez réessayer plus tard.",
+    "description": "Message d'alerte lorsque la liste des applications échoue à se récupérer."
+  },
+  "message.updateFailed": {
+    "message": "Échec de la modification",
+    "description": "Message affiché à l'utilisateur lorsque la modification échoue."
+  },
+  "message.updateSuccessfully": {
+    "message": "Modification réussie",
+    "description": "Message affiché à l'utilisateur lorsque la modification est réussie."
+  },
+  "message.neverExpire": {
+    "message": "Jamais expiré",
+    "description": "Message affiché à l'utilisateur lorsque la demande n'expire jamais."
+  },
+  "title.buyService": {
+    "message": "Acheter un service",
+    "description": "Titre de la page lorsque l'utilisateur souhaite acheter un service."
+  },
+  "title.globalBuy": {
+    "message": "Recharge de solde général",
+    "description": "Titre de la page lorsque l'utilisateur souhaite recharger son solde général."
+  },
+  "title.applicationRemainingCount": {
+    "message": "Modifier la quantité",
+    "description": "Titre de la page lorsque l'utilisateur souhaite modifier la quantité de la demande."
+  },
+  "title.manageApplication": {
+    "message": "Gestion des demandes",
+    "description": "Titre de la page lorsque l'utilisateur souhaite gérer ses demandes."
+  },
+  "title.applicationBalance": {
+    "message": "Points exclusifs - {service}",
+    "description": "Message affiché à l'utilisateur lorsqu'il consulte le solde de la demande."
+  },
+  "title.count": {
+    "message": "Nombre d'applications",
+    "description": "Titre de la carte de résumé du nombre d'applications."
+  },
+  "message.countDescription": {
+    "message": "Gérez ici vos applications exclusives et votre solde général.",
+    "description": "Texte d'explication sous la carte du nombre d'applications."
+  },
+  "title.globalBalance": {
+    "message": "Solde général",
+    "description": "Message affiché à l'utilisateur lorsqu'il consulte son solde général."
+  },
+  "message.globalBalanceDescription": {
+    "message": "Le solde général peut être utilisé par les applications éligibles.",
+    "description": "Texte explicatif sur la carte du solde général."
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "type.period": {
+    "message": "Period",
+    "description": "The period of the service."
+  },
+  "type.usage": {
+    "message": "Quota",
+    "description": "The quota of the service."
+  },
+  "field.expiredAt": {
+    "message": "Expiration Time",
+    "description": "The expiration time of the application."
+  },
+  "button.goDocument": {
+    "message": "Document",
+    "description": "Button text that takes the user to the document page when clicked."
+  },
+  "button.goCredentials": {
+    "message": "Credentials",
+    "description": "Button text that takes the user to the credentials page when clicked."
+  },
+  "button.buyMore": {
+    "message": "Buy More",
+    "description": "Button text that takes the user to the buy more page when clicked."
+  },
+  "button.createOrder": {
+    "message": "Create Order",
+    "description": "Button text that takes the user to the create order page when clicked."
+  },
+  "button.custom": {
+    "message": "Custom",
+    "description": "Button text that takes the user to the custom page when clicked."
+  },
+  "button.query": {
+    "message": "Query",
+    "description": "Button text that takes the user to the query page when clicked."
+  },
+  "button.usage": {
+    "message": "Usage Records",
+    "description": "Button text that takes the user to the usage records page when clicked."
+  },
+  "field.serviceName": {
+    "message": "Service Name",
+    "description": "The name of the service."
+  },
+  "field.application": {
+    "message": "Application",
+    "description": "The application for the service."
+  },
+  "field.status": {
+    "message": "Status",
+    "description": "The status of the application."
+  },
+  "field.id": {
+    "message": "Application ID",
+    "description": "The ID of the application."
+  },
+  "field.remainingAmount": {
+    "message": "Remaining Quota",
+    "description": "The remaining quota of the application."
+  },
+  "field.usedAmount": {
+    "message": "Used Quota",
+    "description": "The used quota of the application."
+  },
+  "field.apiKey": {
+    "message": "API Key",
+    "description": "The API key."
+  },
+  "field.service": {
+    "message": "Service",
+    "description": "The service applied for."
+  },
+  "field.operation": {
+    "message": "Operation",
+    "description": "The operation of the application."
+  },
+  "field.allowConsumeGlobal": {
+    "message": "Use Global Balance",
+    "description": "Whether to allow the consumption of global balance when the exclusive balance is insufficient."
+  },
+  "field.amount": {
+    "message": "Amount",
+    "description": "The amount applied for."
+  },
+  "field.scope": {
+    "message": "Scope",
+    "description": "The scope of the application."
+  },
+  "field.traceId": {
+    "message": "Trace ID",
+    "description": "The trace ID of an API call for the application of the API service, do not translate, keep as 'Trace ID'."
+  },
+  "field.shouldPayPrice": {
+    "message": "Final Price",
+    "description": "The final price of the application."
+  },
+  "field.api": {
+    "message": "API",
+    "description": "This is an online service that provides services to users through an API."
+  },
+  "field.proxy": {
+    "message": "Proxy",
+    "description": "This is an online service that provides services to users through an HTTP proxy (for data transmission)."
+  },
+  "field.credential": {
+    "message": "Credential",
+    "description": "The credential of the application."
+  },
+  "field.name": {
+    "message": "Name",
+    "description": "The name of the application."
+  },
+  "field.package": {
+    "message": "Package",
+    "description": "The package represents different pricing packages, such as $100 for 10,000 points, $200 for 20,000 points."
+  },
+  "field.type": {
+    "message": "Type",
+    "description": "The type of the application."
+  },
+  "field.freeAmount": {
+    "message": "Free Amount",
+    "description": "The free amount applied for."
+  },
+  "field.extraPrice": {
+    "message": "Price",
+    "description": "The additional price that the user should pay for the application."
+  },
+  "message.alreadyApplied": {
+    "message": "You have already applied for this service, please check the console.",
+    "description": "Message displayed to the user when they have already applied for this service."
+  },
+  "message.applySuccessfully": {
+    "message": "Application Successful",
+    "description": "Message displayed to the user when they have successfully applied for this service."
+  },
+  "message.notApplied": {
+    "message": "Welcome to use our service, we will give you free trial quota, please click the button below to start immediately.",
+    "description": "Message displayed to the user when they have not yet applied for this service."
+  },
+  "message.globalBalanceBuyDescription": {
+    "message": "The points from this recharge are global balance and can be used for any service.",
+    "description": "Message displayed to the user when they recharge global balance."
+  },
+  "message.yourApplication": {
+    "message": "Your Application",
+    "description": "Message displayed to the user regarding their application."
+  },
+  "message.unverified": {
+    "message": "You need to complete real-name authentication before you can apply for this service.",
+    "description": "Message displayed to the user when they have not completed real-name authentication."
+  },
+  "message.goVerify": {
+    "message": "Go to Real-name Authentication",
+    "description": "Message displayed to the user when they have not completed real-name authentication."
+  },
+  "message.requiredParameter": {
+    "message": "Required Parameter",
+    "description": "Message displayed to the user when they have not entered required parameters."
+  },
+  "message.example": {
+    "message": "Example",
+    "description": "Message displayed to the user when they have not entered required parameters."
+  },
+  "message.applicationSelection": {
+    "message": "Here are the packages you are currently applying for or have purchased. You can choose any package to continue using the service.",
+    "description": "Message displayed to the user when they need to select an application."
+  },
+  "message.createCredentialSuccessfully": {
+    "message": "Credential created successfully",
+    "description": "Message displayed to the user when they successfully create a credential."
+  },
+  "message.readPolicy": {
+    "message": "I have read and agree",
+    "description": "Message displayed to the user when they have read and agreed to the policy."
+  },
+  "message.policy": {
+    "message": "Data Technology Service Usage Agreement",
+    "description": "Message displayed to the user when they have read and agreed to the policy."
+  },
+  "message.notAgreePolicy": {
+    "message": "You have not agreed to the Data Technology Service Usage Agreement",
+    "description": "Message displayed to the user when they have not agreed to the policy."
+  },
+  "message.welcome": {
+    "message": "Welcome",
+    "description": "Message displayed to the user when they confirm the service application."
+  },
+  "message.rotateCredential": {
+    "message": "Reset Key",
+    "description": "Message displayed to the user when they reset the key."
+  },
+  "message.rotateCredentialConfirm": {
+    "message": "Are you sure you want to reset the key? It cannot be recovered after resetting.",
+    "description": "Message displayed to the user when they confirm the key reset."
+  },
+  "message.idDoesNotExist": {
+    "message": "Application does not exist",
+    "description": "Message displayed to the user when the application does not exist."
+  },
+  "message.rotateCredentialSuccessfully": {
+    "message": "Key reset successfully",
+    "description": "Message displayed to the user when the key reset is successful."
+  },
+  "message.rotateCredentialFailed": {
+    "message": "Key reset failed, please contact support",
+    "description": "Message displayed to the user when the key reset fails."
+  },
+  "message.fetchFailed": {
+    "message": "Failed to fetch applications, please try again later.",
+    "description": "Prompt when fetching the application list fails."
+  },
+  "message.updateFailed": {
+    "message": "Update failed",
+    "description": "Message displayed to the user when the update fails."
+  },
+  "message.updateSuccessfully": {
+    "message": "Update successful",
+    "description": "Message displayed to the user when the update is successful."
+  },
+  "message.neverExpire": {
+    "message": "Never expires",
+    "description": "Message displayed to the user when the application never expires."
+  },
+  "title.buyService": {
+    "message": "Purchase Service",
+    "description": "Title of the page when the user wants to purchase a service."
+  },
+  "title.globalBuy": {
+    "message": "Universal Balance Recharge",
+    "description": "Title of the page when the user wants to recharge the universal balance."
+  },
+  "title.applicationRemainingCount": {
+    "message": "Modify Quantity",
+    "description": "Title of the page when the user wants to modify the application quantity."
+  },
+  "title.manageApplication": {
+    "message": "Application Management",
+    "description": "Title of the page when the user wants to manage applications."
+  },
+  "title.applicationBalance": {
+    "message": "Exclusive Points - {service}",
+    "description": "Message displayed to the user when they view the application balance."
+  },
+  "title.count": {
+    "message": "Application Count",
+    "description": "Title of the summary card for application count."
+  },
+  "message.countDescription": {
+    "message": "Manage your exclusive applications and universal balance here.",
+    "description": "Auxiliary description under the application count card."
+  },
+  "title.globalBalance": {
+    "message": "Universal Balance",
+    "description": "Message displayed to the user when they view the universal balance."
+  },
+  "message.globalBalanceDescription": {
+    "message": "The universal balance is available for consumption by eligible applications.",
+    "description": "Description text for the universal balance card."
+  }
+}

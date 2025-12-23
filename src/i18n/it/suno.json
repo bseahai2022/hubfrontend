@@ -1,0 +1,238 @@
+{
+  "button.extend": {
+    "message": "Continua a generare",
+    "description": "Testo del pulsante per continuare a generare"
+  },
+  "button.download": {
+    "message": "Scarica",
+    "description": "Testo del pulsante di download"
+  },
+  "button.more": {
+    "message": "Altre azioni",
+    "description": "Testo del pulsante di download"
+  },
+  "button.uploadAudios": {
+    "message": "Carica",
+    "description": "Testo del pulsante che consente all'utente di caricare un riferimento"
+  },
+  "button.video": {
+    "message": "Video",
+    "description": "Testo del pulsante video"
+  },
+  "button.download_video": {
+    "message": "Scarica video",
+    "description": "Testo del pulsante per scaricare video"
+  },
+  "button.get_stems": {
+    "message": "Separazione delle tracce",
+    "description": "Testo del pulsante per scaricare video"
+  },
+  "button.cover_music": {
+    "message": "Cover musicale",
+    "description": "Testo del pulsante per scaricare video"
+  },
+  "button.concat_music": {
+    "message": "Unisci musica",
+    "description": "Testo del pulsante per scaricare video"
+  },
+  "button.download_audio": {
+    "message": "Scarica musica",
+    "description": "Testo del pulsante per scaricare musica"
+  },
+  "model.model1": {
+    "message": "v2",
+    "description": "Modello utilizzato per generare musica"
+  },
+  "model.model2": {
+    "message": "v3",
+    "description": "Modello utilizzato per generare musica"
+  },
+  "name.instrumental": {
+    "message": "Senza parole",
+    "description": "Descrizione del parametro 'instrumental'"
+  },
+  "name.referenceAudios": {
+    "message": "Musica di riferimento",
+    "description": "Nome della musica di riferimento"
+  },
+  "model.model3": {
+    "message": "v3.5",
+    "description": "Modello utilizzato per generare musica"
+  },
+  "model.model4": {
+    "message": "v4.0",
+    "description": "Modello utilizzato per generare musica"
+  },
+  "model.model45": {
+    "message": "v4.5",
+    "description": "Modello utilizzato per generare musica"
+  },
+  "model.model5": {
+    "message": "v5",
+    "description": "Modello utilizzato per generare musica"
+  },
+  "model.model45plus": {
+    "message": "v4.5-plus",
+    "description": "Modello utilizzato per generare musica"
+  },
+  "name.taskId": {
+    "message": "ID attività",
+    "description": "ID dell'attività"
+  },
+  "name.type": {
+    "message": "Modalità personalizzata",
+    "description": "Nome della modalità personalizzata"
+  },
+  "name.prompt": {
+    "message": "Descrizione della canzone",
+    "description": "Suggerimento per l'input del contenuto"
+  },
+  "name.extend": {
+    "message": "Estendi la canzone da",
+    "description": "Suggerimento per l'input del contenuto"
+  },
+  "name.cover": {
+    "message": "Cover musicale da",
+    "description": "Suggerimento per l'input del contenuto"
+  },
+  "name.lyrics": {
+    "message": "Contenuto del testo",
+    "description": "Suggerimento per l'input del contenuto del testo"
+  },
+  "name.style": {
+    "message": "Stile della canzone",
+    "description": "Suggerimento per l'input del contenuto dello stile"
+  },
+  "name.title": {
+    "message": "Titolo della canzone",
+    "description": "Suggerimento per l'input del contenuto del titolo"
+  },
+  "name.failureReason": {
+    "message": "Motivo del fallimento",
+    "description": "Motivo del fallimento dell'attività"
+  },
+  "name.status": {
+    "message": "Stato",
+    "description": "Stato dell'attività"
+  },
+  "name.traceId": {
+    "message": "ID di tracciamento",
+    "description": "ID di tracciamento dell'attività"
+  },
+  "name.sunoBot": {
+    "message": "Suno Bot",
+    "description": "Nome del generatore Suno"
+  },
+  "description.prompt": {
+    "message": "Compila lo stile e il tema della musica che desideri generare, ad esempio pop acustico sulle vacanze",
+    "description": "Descrizione del parametro 'prompt'"
+  },
+  "description.lyrics": {
+    "message": "Contenuto del testo",
+    "description": "Descrizione del parametro 'lyrics'"
+  },
+  "description.style": {
+    "message": "Contenuto dello stile della canzone",
+    "description": "Descrizione del parametro 'style'"
+  },
+  "description.title": {
+    "message": "Contenuto del titolo della canzone",
+    "description": "Descrizione del parametro 'title'"
+  },
+  "description.uploadAudios": {
+    "message": "Carica musica come riferimento per la generazione, il processo di caricamento richiede un po' di tempo, dopo un caricamento riuscito puoi generare in base alla musica caricata",
+    "description": "Descrizione del parametro di caricamento di riferimento"
+  },
+  "status.pending": {
+    "message": "In attesa",
+    "description": "Stato di attesa dell'attività"
+  },
+  "placeholder.prompt": {
+    "message": "Inserisci la parola chiave della canzone...",
+    "description": "Segnaposto per l'input del rumore"
+  },
+  "placeholder.lyrics": {
+    "message": "Inserisci il testo...",
+    "description": "Segnaposto per il livello di riempimento"
+  },
+  "placeholder.extend.lyrics": {
+    "message": "Inserisci il testo da estendere...",
+    "description": "Segnaposto per il livello di riempimento"
+  },
+  "placeholder.extend.continue_at": {
+    "message": "Inserisci da quale secondo della canzone estendere...",
+    "description": "Segnaposto per il livello di riempimento"
+  },
+  "placeholder.style": {
+    "message": "Inserisci la parola chiave dello stile della canzone da generare, ad esempio pop acustico",
+    "description": "Testo segnaposto nel campo di suggerimento"
+  },
+  "placeholder.title": {
+    "message": "Inserisci la parola chiave del titolo della canzone da generare, ad esempio canzone delle vacanze",
+    "description": "Segnaposto per l'input del seme"
+  },
+  "placeholder.select": {
+    "message": "Seleziona un modello...",
+    "description": "Segnaposto per l'input della posizione"
+  },
+  "placeholder.position": {
+    "message": "Seleziona...",
+    "description": "Segnaposto per l'input della posizione"
+  },
+  "button.generate": {
+    "message": "Genera",
+    "description": "Testo del pulsante di generazione"
+  },
+  "message.startingTask": {
+    "message": "Avvio del compito in corso...",
+    "description": "Messaggio all'inizio del compito di generazione musicale"
+  },
+  "message.startingUploadAudio": {
+    "message": "Caricamento della musica personalizzata in corso...",
+    "description": "Messaggio all'inizio del compito di generazione musicale"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "La musica caricata supera il numero massimo",
+    "description": "Messaggio di errore quando la musica caricata supera il numero massimo"
+  },
+  "message.uploadReferencesError": {
+    "message": "Errore nel caricamento della musica",
+    "description": "Messaggio di errore quando il caricamento della musica fallisce"
+  },
+  "message.startTaskSuccess": {
+    "message": "Attività di generazione musicale avviata con successo",
+    "description": "Messaggio di successo quando l'attività di generazione musicale viene avviata con successo"
+  },
+  "message.startUploadAudioSuccess": {
+    "message": "Musica personalizzata caricata con successo",
+    "description": "Messaggio di successo quando la musica personalizzata viene caricata con successo"
+  },
+  "message.startUploadAudioFailed": {
+    "message": "Errore nel caricamento della musica personalizzata",
+    "description": "Messaggio di errore quando il caricamento della musica personalizzata fallisce"
+  },
+  "message.startTaskFailed": {
+    "message": "Errore nell'avvio dell'attività di generazione musicale",
+    "description": "Messaggio di errore quando l'attività di generazione musicale fallisce"
+  },
+  "message.getVideoUrlFailed": {
+    "message": "Errore nel recupero del video musicale, riprovare più tardi",
+    "description": "Messaggio di errore quando il recupero del video musicale fallisce"
+  },
+  "message.generating": {
+    "message": "Generazione in corso...",
+    "description": "Messaggio quando la musica è in fase di generazione"
+  },
+  "message.generateFailed": {
+    "message": "Errore nella generazione della musica",
+    "description": "Messaggio quando la generazione della musica fallisce"
+  },
+  "message.noOperations": {
+    "message": "Nessuna operazione disponibile",
+    "description": "Messaggio quando non ci sono operazioni disponibili"
+  },
+  "message.noTasks": {
+    "message": "Nessun compito storico, si prega di generare musica nel pannello di configurazione a sinistra",
+    "description": "Messaggio quando non ci sono compiti"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "button.extend": {
+    "message": "Fortfahren",
+    "description": "Text des Fortfahren-Buttons"
+  },
+  "button.download": {
+    "message": "Herunterladen",
+    "description": "Text des Herunterladen-Buttons"
+  },
+  "button.more": {
+    "message": "Weitere Aktionen",
+    "description": "Text des Herunterladen-Buttons"
+  },
+  "button.uploadAudios": {
+    "message": "Hochladen",
+    "description": "Button-Text, der es dem Benutzer ermöglicht, Referenzen hochzuladen"
+  },
+  "button.video": {
+    "message": "Video",
+    "description": "Text des Video-Buttons"
+  },
+  "button.download_video": {
+    "message": "Video herunterladen",
+    "description": "Text des Video herunterladen-Buttons"
+  },
+  "button.get_stems": {
+    "message": "Stimmen trennen",
+    "description": "Text des Video herunterladen-Buttons"
+  },
+  "button.cover_music": {
+    "message": "Musikcover",
+    "description": "Text des Video herunterladen-Buttons"
+  },
+  "button.concat_music": {
+    "message": "Musik zusammenfügen",
+    "description": "Text des Video herunterladen-Buttons"
+  },
+  "button.download_audio": {
+    "message": "Musik herunterladen",
+    "description": "Text des Musik herunterladen-Buttons"
+  },
+  "model.model1": {
+    "message": "v2",
+    "description": "Modell zur Musikgenerierung"
+  },
+  "model.model2": {
+    "message": "v3",
+    "description": "Modell zur Musikgenerierung"
+  },
+  "name.instrumental": {
+    "message": "Instrumental",
+    "description": "Beschreibung des Parameters 'instrumental'"
+  },
+  "name.referenceAudios": {
+    "message": "Referenzmusik",
+    "description": "Name der Referenzmusik"
+  },
+  "model.model3": {
+    "message": "v3.5",
+    "description": "Modell zur Musikgenerierung"
+  },
+  "model.model4": {
+    "message": "v4.0",
+    "description": "Modell zur Musikgenerierung"
+  },
+  "model.model45": {
+    "message": "v4.5",
+    "description": "Modell zur Musikgenerierung"
+  },
+  "model.model5": {
+    "message": "v5",
+    "description": "Modell zur Musikgenerierung"
+  },
+  "model.model45plus": {
+    "message": "v4.5-plus",
+    "description": "Modell zur Musikgenerierung"
+  },
+  "name.taskId": {
+    "message": "Aufgaben-ID",
+    "description": "ID der Aufgabe"
+  },
+  "name.type": {
+    "message": "Benutzerdefinierter Modus",
+    "description": "Name des benutzerdefinierten Modus"
+  },
+  "name.prompt": {
+    "message": "Songbeschreibung",
+    "description": "Eingabeaufforderung für den Inhalt"
+  },
+  "name.extend": {
+    "message": "Erweiterung des Songs von",
+    "description": "Eingabeaufforderung für den Inhalt"
+  },
+  "name.cover": {
+    "message": "Musikcover-Song von",
+    "description": "Eingabeaufforderung für den Inhalt"
+  },
+  "name.lyrics": {
+    "message": "Textinhalt",
+    "description": "Eingabeaufforderung für den Textinhalt"
+  },
+  "name.style": {
+    "message": "Songstil",
+    "description": "Eingabeaufforderung für den Songstil"
+  },
+  "name.title": {
+    "message": "Songtitel",
+    "description": "Eingabeaufforderung für den Songtitel"
+  },
+  "name.failureReason": {
+    "message": "Fehlerursache",
+    "description": "Grund für das Scheitern der Aufgabe"
+  },
+  "name.status": {
+    "message": "Status",
+    "description": "Status der Aufgabe"
+  },
+  "name.traceId": {
+    "message": "Verfolgungs-ID",
+    "description": "Verfolgungs-ID der Aufgabe"
+  },
+  "name.sunoBot": {
+    "message": "Suno Bot",
+    "description": "Name des Suno-Generators"
+  },
+  "description.prompt": {
+    "message": "Geben Sie den Stil und das Thema der Musik ein, die Sie generieren möchten, z. B. akustischer Pop über die Feiertage",
+    "description": "Beschreibung des Parameters 'prompt'"
+  },
+  "description.lyrics": {
+    "message": "Inhalt des Textes",
+    "description": "Beschreibung des Parameters 'lyrics'"
+  },
+  "description.style": {
+    "message": "Inhalt des Songstils",
+    "description": "Beschreibung des Parameters 'style'"
+  },
+  "description.title": {
+    "message": "Inhalt des Songtitels",
+    "description": "Beschreibung des Parameters 'title'"
+  },
+  "description.uploadAudios": {
+    "message": "Laden Sie Musik als Referenz für die Generierung hoch. Der Upload-Prozess benötigt etwas Zeit. Nach erfolgreicher Generierung können Sie basierend auf der hochgeladenen Musik generieren.",
+    "description": "Beschreibung des Upload-Referenzparameters"
+  },
+  "status.pending": {
+    "message": "Warten",
+    "description": "Wartezustand der Aufgabe"
+  },
+  "placeholder.prompt": {
+    "message": "Bitte geben Sie den Songprompt ein...",
+    "description": "Platzhalter für die Eingabe des Prompts"
+  },
+  "placeholder.lyrics": {
+    "message": "Bitte geben Sie den Text ein...",
+    "description": "Platzhalter für den Textinhalt"
+  },
+  "placeholder.extend.lyrics": {
+    "message": "Bitte geben Sie den zu erweiternden Text ein...",
+    "description": "Platzhalter für den Textinhalt"
+  },
+  "placeholder.extend.continue_at": {
+    "message": "Bitte geben Sie ein, ab welcher Sekunde des Songs Sie erweitern möchten...",
+    "description": "Platzhalter für die Eingabe"
+  },
+  "placeholder.style": {
+    "message": "Bitte geben Sie den Stil des zu generierenden Songs ein, z. B. akustischer Pop",
+    "description": "Platzhaltertext im Eingabefeld"
+  },
+  "placeholder.title": {
+    "message": "Bitte geben Sie den Titel des zu generierenden Songs ein, z. B. Feiertagslied",
+    "description": "Platzhalter für die Eingabe"
+  },
+  "placeholder.select": {
+    "message": "Bitte wählen Sie ein Modell...",
+    "description": "Platzhalter für die Eingabe"
+  },
+  "placeholder.position": {
+    "message": "Bitte wählen Sie...",
+    "description": "Platzhalter für die Eingabe"
+  },
+  "button.generate": {
+    "message": "Generieren",
+    "description": "Text des Generieren-Buttons"
+  },
+  "message.startingTask": {
+    "message": "Starte Aufgabe...",
+    "description": "Nachricht beim Start der Musikgenerierungsaufgabe"
+  },
+  "message.startingUploadAudio": {
+    "message": "Lade benutzerdefinierte Musik hoch...",
+    "description": "Nachricht beim Start der Musikgenerierungsaufgabe"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "Die hochgeladene Musik überschreitet die maximale Anzahl",
+    "description": "Fehlermeldung, wenn die hochgeladene Musik die maximale Anzahl überschreitet"
+  },
+  "message.uploadReferencesError": {
+    "message": "Fehler beim Hochladen der Musik",
+    "description": "Fehlermeldung, wenn das Hochladen der Musik fehlschlägt"
+  },
+  "message.startTaskSuccess": {
+    "message": "Musikgenerierungsaufgabe erfolgreich gestartet",
+    "description": "Erfolgreiche Meldung, wenn die Musikgenerierungsaufgabe gestartet wird"
+  },
+  "message.startUploadAudioSuccess": {
+    "message": "Benutzerdefinierte Musik erfolgreich hochgeladen",
+    "description": "Erfolgreiche Meldung, wenn die Musikgenerierungsaufgabe gestartet wird"
+  },
+  "message.startUploadAudioFailed": {
+    "message": "Fehler beim Hochladen der benutzerdefinierten Musik",
+    "description": "Fehlermeldung, wenn das Starten der Musikgenerierungsaufgabe fehlschlägt"
+  },
+  "message.startTaskFailed": {
+    "message": "Fehler beim Starten der Musikgenerierungsaufgabe",
+    "description": "Fehlermeldung, wenn das Starten der Musikgenerierungsaufgabe fehlschlägt"
+  },
+  "message.getVideoUrlFailed": {
+    "message": "Fehler beim Abrufen des Musikvideos, bitte später erneut versuchen",
+    "description": "Fehlermeldung, wenn das Starten der Musikgenerierungsaufgabe fehlschlägt"
+  },
+  "message.generating": {
+    "message": "Wird generiert...",
+    "description": "Meldung, wenn die Musik generiert wird"
+  },
+  "message.generateFailed": {
+    "message": "Fehler bei der Musikgenerierung",
+    "description": "Meldung, wenn die Musikgenerierung fehlschlägt"
+  },
+  "message.noOperations": {
+    "message": "Keine verfügbaren Operationen",
+    "description": "Meldung, wenn keine verfügbaren Operationen vorhanden sind"
+  },
+  "message.noTasks": {
+    "message": "Keine historischen Aufgaben, bitte Musik im linken Konfigurationsbereich generieren",
+    "description": "Meldung, wenn keine Aufgaben vorhanden sind"
+  }
+}

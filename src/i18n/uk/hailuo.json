@@ -1,0 +1,234 @@
+{
+  "name.taskId": {
+    "message": "ID завдання",
+    "description": "ID завдання"
+  },
+  "name.type": {
+    "message": "Тип",
+    "description": "Тип контенту Hailuo відео, що генерується, наприклад, 'посилання', 'текст' тощо"
+  },
+  "name.failure": {
+    "message": "Не вдалося",
+    "description": "Статус невдачі завдання"
+  },
+  "name.failureReason": {
+    "message": "Причина невдачі",
+    "description": "Причина невдачі завдання"
+  },
+  "name.status": {
+    "message": "Статус",
+    "description": "Статус завдання"
+  },
+  "name.traceId": {
+    "message": "ID відстеження",
+    "description": "ID відстеження завдання"
+  },
+  "name.createdAt": {
+    "message": "Дата створення",
+    "description": "Дата та час створення Hailuo відео"
+  },
+  "name.imageUrl": {
+    "message": "Зображення для посилання",
+    "description": "Зображення для посилання, яке буде використано для генерації відео"
+  },
+  "name.videoUrl": {
+    "message": "Користувацьке відео",
+    "description": "Користувацьке відео"
+  },
+  "name.prompt": {
+    "message": "Підказка для відео",
+    "description": "Підказка для введення контенту"
+  },
+  "name.ingredients": {
+    "message": "Відео з кількома зображеннями",
+    "description": "Користувацьке розширене відео"
+  },
+  "name.model": {
+    "message": "Модель",
+    "description": "Версія моделі, що використовується для генерації відео"
+  },
+  "name.startImageUrl": {
+    "message": "Зображення першого кадру",
+    "description": "Сид для QR-коду, що генерується"
+  },
+  "name.ingredientsModel": {
+    "message": "Модель інгредієнтів",
+    "description": "Версія моделі, що використовується для генерації відео"
+  },
+  "name.hailuoBot": {
+    "message": "Hailuo Bot",
+    "description": "Назва генератора Hailuo відео"
+  },
+  "description.ingredients": {
+    "message": "Якщо ви хочете завантажити кілька зображень для створення власного відео, будь ласка, активуйте цю кнопку.",
+    "description": "Опис параметра 'ingredients'"
+  },
+  "description.startImageUrl": {
+    "message": "Зображення першого кадру, яке буде першим кадром згенерованого відео.",
+    "description": "Опис параметра 'startImageUrl'"
+  },
+  "description.prompt": {
+    "message": "Підказка для генерації Hailuo відео",
+    "description": "Опис параметра 'prompt'"
+  },
+  "status.pending": {
+    "message": "Очікування",
+    "description": "Статус очікування завдання"
+  },
+  "status.processing": {
+    "message": "Обробка",
+    "description": "Статус обробки завдання"
+  },
+  "placeholder.paddingNoise": {
+    "message": "Будь ласка, виберіть...",
+    "description": "Заповнювальний текст для введення шуму"
+  },
+  "placeholder.select": {
+    "message": "Вибрати",
+    "description": "Заповнювальний текст у полі вибору"
+  },
+  "placeholder.paddingLevel": {
+    "message": "Будь ласка, виберіть...",
+    "description": "Заповнювальний текст для рівня заповнення"
+  },
+  "placeholder.prompt": {
+    "message": "Введіть підказку для стилю відео, наприклад: вогонь",
+    "description": "Заповнювальний текст у полі підказки"
+  },
+  "placeholder.position": {
+    "message": "Будь ласка, виберіть...",
+    "description": "Заповнювальний текст для введення позиції"
+  },
+  "placeholder.aspectRatio": {
+    "message": "Будь ласка, виберіть...",
+    "description": "Заповнювальний текст для введення співвідношення сторін"
+  },
+  "placeholder.preset": {
+    "message": "Будь ласка, виберіть...",
+    "description": "Заповнювальний текст для введення пресету"
+  },
+  "placeholder.markerShape": {
+    "message": "Будь ласка, виберіть...",
+    "description": "Заповнювальний текст для введення форми маркера"
+  },
+  "placeholder.rotate": {
+    "message": "Будь ласка, виберіть...",
+    "description": "Заповнювальний текст для введення обертання"
+  },
+  "placeholder.subMarker": {
+    "message": "Будь ласка, виберіть...",
+    "description": "Заповнювальний текст для введення підмаркера"
+  },
+  "button.model1": {
+    "message": "Відео з тексту",
+    "description": "Текст кнопки для генерації Hailuo відео"
+  },
+  "button.model2": {
+    "message": "Відео з зображення",
+    "description": "Текст кнопки для генерації Hailuo відео"
+  },
+  "button.generate": {
+    "message": "Генерувати",
+    "description": "Текст кнопки для генерації Hailuo відео"
+  },
+  "button.extend": {
+    "message": "Розширити відео",
+    "description": "Текст кнопки для розширення відео"
+  },
+  "button.download": {
+    "message": "Завантажити відео",
+    "description": "Текст кнопки для завантаження відео"
+  },
+  "button.uploadStartImageUrl": {
+    "message": "Завантажити зображення",
+    "description": "Текст кнопки для завантаження QR-коду"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "Максимум можна завантажити 5 зображень",
+    "description": "Повідомлення про помилку, коли кількість завантажених зображень перевищує ліміт"
+  },
+  "message.uploadReferencesSuccess": {
+    "message": "Зображення успішно завантажено",
+    "description": "Повідомлення про успіх при успішному завантаженні зображення"
+  },
+  "message.uploadReferencesError": {
+    "message": "Не вдалося завантажити зображення, будь ласка, спробуйте ще раз",
+    "description": "Повідомлення про помилку при невдалому завантаженні зображення"
+  },
+  "message.startingTask": {
+    "message": "Запуск завдання...",
+    "description": "Повідомлення на початку завдання малювання"
+  },
+  "message.startTaskSuccess": {
+    "message": "Завдання успішно ініційовано",
+    "description": "Повідомлення про успіх при успішному запуску завдання"
+  },
+  "message.startTaskFailed": {
+    "message": "Не вдалося ініціювати завдання, будь ласка, зв'яжіться з адміністратором",
+    "description": "Повідомлення про помилку при невдалому запуску завдання малювання"
+  },
+  "message.usedUp": {
+    "message": "Ваші бали вичерпані, будь ласка, купіть більше балів для продовження використання",
+    "description": "Повідомлення при вичерпанні балів"
+  },
+  "message.generating": {
+    "message": "Генерація...",
+    "description": "Повідомлення під час генерації зображення"
+  },
+  "message.downloadVideo": {
+    "message": "Завантажити це відео",
+    "description": "Повідомлення під час генерації зображення"
+  },
+  "message.extendVideo": {
+    "message": "Продовжити генерацію цього відео",
+    "description": "Повідомлення під час генерації зображення"
+  },
+  "message.generateFailed": {
+    "message": "Не вдалося згенерувати зображення",
+    "description": "Повідомлення при невдалому генеруванні зображення"
+  },
+  "message.uploadVideoExceed": {
+    "message": "Кількість завантажених зображень першого кадру перевищує обмеження",
+    "description": "Помилка, коли кількість завантажених зображень першого кадру перевищує обмеження"
+  },
+  "message.uploadVideoSizeExceed": {
+    "message": "Розмір завантаженого файлу не може перевищувати 10 МБ!",
+    "description": "Помилка, коли розмір завантаженого файлу не може перевищувати 10 МБ!"
+  },
+  "message.uploadVideoTypeFailed": {
+    "message": "Завантажений файл повинен бути у форматі MP4!",
+    "description": "Помилка, коли завантажений файл повинен бути у форматі MP4!"
+  },
+  "message.uploadStartImageExceed": {
+    "message": "Кількість завантажених зображень першого кадру перевищує обмеження",
+    "description": "Помилка, коли кількість завантажених зображень першого кадру перевищує обмеження"
+  },
+  "message.uploadEndImageExceed": {
+    "message": "Кількість завантажених зображень останнього кадру перевищує обмеження",
+    "description": "Помилка, коли кількість завантажених зображень останнього кадру перевищує обмеження"
+  },
+  "message.uploadStartImageError": {
+    "message": "Не вдалося завантажити зображення першого кадру",
+    "description": "Помилка, коли не вдалося завантажити зображення першого кадру"
+  },
+  "message.uploadVideoError": {
+    "message": "Не вдалося завантажити відео",
+    "description": "Помилка, коли не вдалося завантажити відео"
+  },
+  "message.uploadEndImageError": {
+    "message": "Не вдалося завантажити зображення останнього кадру",
+    "description": "Помилка, коли не вдалося завантажити зображення останнього кадру"
+  },
+  "message.uploadDocumentsError": {
+    "message": "Не вдалося завантажити документ",
+    "description": "Помилка, коли не вдалося завантажити документ"
+  },
+  "message.noOperations": {
+    "message": "Немає доступних операцій",
+    "description": "Повідомлення, коли немає доступних операцій"
+  },
+  "message.noTasks": {
+    "message": "Немає історичних завдань, будь ласка, натисніть ліворуч для генерації відео",
+    "description": "Повідомлення, коли немає завдань"
+  }
+}

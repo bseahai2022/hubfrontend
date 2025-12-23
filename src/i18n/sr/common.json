@@ -1,0 +1,582 @@
+{
+  "button.setup": {
+    "message": "Podešavanje",
+    "description": "Tekst na dugmetu, koji se koristi za podešavanje nekih stvari"
+  },
+  "button.start": {
+    "message": "Početak",
+    "description": "Tekst na dugmetu, koji se koristi za započinjanje nekih operacija"
+  },
+  "button.copy": {
+    "message": "Kopiraj",
+    "description": "Tekst na dugmetu, koji se koristi za podešavanje nekih stvari"
+  },
+  "button.copied": {
+    "message": "Kopirano",
+    "description": "Tekst na dugmetu, koji se koristi za označavanje da je sadržaj kopiran"
+  },
+  "button.restart": {
+    "message": "Ponovno generisanje",
+    "description": "Tekst na dugmetu, koji se koristi za podešavanje nekih stvari"
+  },
+  "button.preview": {
+    "message": "Pregled",
+    "description": "Tekst na dugmetu, koji se koristi za otvaranje pregleda nekog fajla putem URL-a"
+  },
+  "button.seeRawImage": {
+    "message": "Pogledaj izvornu sliku",
+    "description": "Tekst na dugmetu, koji se koristi za pregled originalne slike"
+  },
+  "button.seeRawVideo": {
+    "message": "Pogledaj video",
+    "description": "Tekst na dugmetu, koji se koristi za pregled originalnog videa"
+  },
+  "button.edit": {
+    "message": "Uredi",
+    "description": "Tekst na dugmetu, koji se koristi za uređivanje nekih stvari"
+  },
+  "button.login": {
+    "message": "Prijavi se",
+    "description": "Tekst na dugmetu, koji se koristi za prijavu"
+  },
+  "button.logout": {
+    "message": "Odjavi se",
+    "description": "Tekst na dugmetu, koji se koristi za odjavu"
+  },
+  "button.new": {
+    "message": "Novi",
+    "description": "Tekst na dugmetu, koji se koristi za kreiranje novog projekta"
+  },
+  "button.delete": {
+    "message": "Obriši",
+    "description": "Tekst na dugmetu, koji se koristi za brisanje nekih stvari"
+  },
+  "button.confirm": {
+    "message": "Potvrdi",
+    "description": "Tekst na dugmetu, koji se koristi za potvrđivanje nekih stvari"
+  },
+  "button.cancel": {
+    "message": "Otkaži",
+    "description": "Tekst na dugmetu, koji se koristi za otkazivanje nekih operacija"
+  },
+  "button.alert": {
+    "message": "Upozorenje",
+    "description": "Tekst na dugmetu, koji se koristi za upozoravanje na neke stvari"
+  },
+  "button.info": {
+    "message": "Informacije",
+    "description": "Tekst na dugmetu, koji se koristi za prikazivanje informacija"
+  },
+  "button.publish": {
+    "message": "Objavi",
+    "description": "Tekst na dugmetu, koji se koristi za objavljivanje nekih stvari"
+  },
+  "button.watch": {
+    "message": "Gledaj",
+    "description": "Tekst na dugmetu, koji se koristi za gledanje nekih stvari"
+  },
+  "button.verify": {
+    "message": "Verifikacija identiteta",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da izvrši verifikaciju identiteta"
+  },
+  "button.profile": {
+    "message": "Profil",
+    "description": "Tekst na dugmetu, koji se koristi za prikazivanje profila"
+  },
+  "button.console": {
+    "message": "Konzola",
+    "description": "Tekst na dugmetu, koji se koristi za prikazivanje stranice konzole za kontrolu nekih sadržaja na vebu"
+  },
+  "button.learn": {
+    "message": "Uči",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da uči neke stvari"
+  },
+  "button.buy": {
+    "message": "Kupi",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da kupi neke stvari"
+  },
+  "button.try": {
+    "message": "Pokušaj",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da pokuša neke stvari"
+  },
+  "button.startForFree": {
+    "message": "Započni besplatno",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da besplatno započne korišćenje"
+  },
+  "button.apply": {
+    "message": "Prijavi se",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da se prijavi za API uslugu"
+  },
+  "button.refresh": {
+    "message": "Osveži",
+    "description": "Tekst na dugmetu, koji se koristi za osvežavanje stranice"
+  },
+  "button.pay": {
+    "message": "Plati",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da plati troškove usluge"
+  },
+  "button.repay": {
+    "message": "Nastavi plaćanje",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da nastavi plaćanje troškova usluge"
+  },
+  "button.applied": {
+    "message": "Prijavljeno",
+    "description": "Tekst na dugmetu, koji se koristi za prikazivanje da je korisnik već prijavio ovu uslugu"
+  },
+  "button.acquire": {
+    "message": "Dobij",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da dobije token ili ključ za API uslugu"
+  },
+  "button.fillExample": {
+    "message": "Popuni primer",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da popuni primer podataka"
+  },
+  "button.buyMore": {
+    "message": "Kupi više",
+    "description": "Tekst na dugmetu, koji se koristi za omogućavanje korisniku da kupi više sadržaja"
+  },
+  "button.update": {
+    "message": "Ažuriraj",
+    "description": "Tekst na dugmetu, koji se koristi za ažuriranje nekih stvari"
+  },
+  "button.view": {
+    "message": "Pogledaj",
+    "description": "Tekst na dugmetu, koji se koristi za pregled nekih stvari"
+  },
+  "button.create": {
+    "message": "Kreiraj",
+    "description": "Tekst na dugmetu, koji se koristi za kreiranje nekih stvari"
+  },
+  "button.referralEarnings": {
+    "message": "Preporučene zarade",
+    "description": "Tekst na dugmetu, koji se koristi za prikazivanje preporučenih zarada, što znači da korisnik može zaraditi pozivanjem drugih da koriste uslugu"
+  },
+  "button.finish": {
+    "message": "Završi",
+    "description": "Tekst na dugmetu, koji se koristi za završavanje nekih stvari"
+  },
+  "entity.id": {
+    "message": "ID",
+    "description": "Koristi se za prikazivanje jedinstvenog identifikatora entiteta"
+  },
+  "entity.type": {
+    "message": "Tip",
+    "description": "Koristi se za prikazivanje tipa entiteta"
+  },
+  "entity.website": {
+    "message": "Ace Data Cloud",
+    "description": "Ime sajta, ne treba prevoditi, ostaviti kao 'Ace Data Cloud'"
+  },
+  "entity.copyright": {
+    "message": "Autorska prava",
+    "description": "Koristi se za prikazivanje teksta o autorskim pravima"
+  },
+  "entity.platform": {
+    "message": "Platforma",
+    "description": "Tekst koji označava da je ovo platforma API usluge"
+  },
+  "entity.title": {
+    "message": "Naslov",
+    "description": "Naslov entiteta"
+  },
+  "entity.icon": {
+    "message": "Ikona",
+    "description": "Ikona entiteta"
+  },
+  "entity.status": {
+    "message": "Status",
+    "description": "Status entiteta"
+  },
+  "status.loading": {
+    "message": "Učitavanje...",
+    "description": "Statusni tekst koji se prikazuje dok se sadržaj učitava"
+  },
+  "entity.operation": {
+    "message": "Operacija",
+    "description": "Operacija entiteta"
+  },
+  "entity.description": {
+    "message": "Opis",
+    "description": "Opis entiteta"
+  },
+  "entity.createdAt": {
+    "message": "Vreme kreiranja",
+    "description": "Vreme kada je entitet kreiran"
+  },
+  "entity.updatedAt": {
+    "message": "Vreme ažuriranja",
+    "description": "Vreme kada je entitet ažuriran"
+  },
+  "entity.order": {
+    "message": "Porudžbina",
+    "description": "Porudžbina entiteta, porudžbina sadrži iznos, informacije o usluzi, korisnik treba da plati za to"
+  },
+  "message.noTasks": {
+    "message": "Nema istorijskih zadataka, molimo započnite novi zadatak～",
+    "description": "Poruka kada nema zadataka"
+  },
+  "message.usedAmount": {
+    "message": "Iskorišćen iznos",
+    "description": "Koristi se za prikazivanje iznosa koji je usluga već iskoristila"
+  },
+  "message.remainingAmount": {
+    "message": "Preostali iznos",
+    "description": "Koristi se za prikazivanje preostalog iznosa usluge"
+  },
+  "message.copied": {
+    "message": "Uspešno kopirano",
+    "description": "Koristi se za prikazivanje poruke da je sadržaj uspešno kopiran"
+  },
+  "message.restart": {
+    "message": "Ponovo generiši",
+    "description": "Koristi se za prikazivanje poruke da je sadržaj uspešno kopiran"
+  },
+  "message.confirmDelete": {
+    "message": "Da li ste sigurni da želite da obrišete?",
+    "description": "Koristi se za potvrdu da li korisnik želi da obriše neki sadržaj"
+  },
+  "message.expiredAt": {
+    "message": "Vreme isteka",
+    "description": "Koristi se za prikazivanje vremena isteka usluge"
+  },
+  "message.alert": {
+    "message": "Upozorenje",
+    "description": "Koristi se za upozoravanje korisnika"
+  },
+  "message.info": {
+    "message": "Prijateljska napomena",
+    "description": "Koristi se za prikazivanje informacija"
+  },
+  "message.free": {
+    "message": "Besplatno",
+    "description": "Koristi se za prikazivanje poruke da je usluga besplatna, što znači da korisnik ne mora da plaća"
+  },
+  "message.startPrice": {
+    "message": "Početna cena",
+    "description": "Koristi se za prikazivanje najniže cene usluge"
+  },
+  "message.joinDiscord": {
+    "message": "Pridružite se Discord-u",
+    "description": "Koristi se za pozivanje korisnika da se pridruže Discord kanalu"
+  },
+  "message.addWeChat": {
+    "message": "Dodajte WeChat",
+    "description": "Koristi se za pozivanje korisnika da dodaju WeChat"
+  },
+  "message.serviceTech": {
+    "message": "Tehnička podrška",
+    "description": "Koristi se za prikazivanje poruke o tehničkoj podršci usluge"
+  },
+  "message.businessCooperation": {
+    "message": "Poslovna saradnja",
+    "description": "Koristi se za prikazivanje poruke o poslovnoj saradnji"
+  },
+  "message.noData": {
+    "message": "Nema podataka",
+    "description": "Koristi se za prikazivanje poruke kada u tabeli ili listi nema podataka"
+  },
+  "nav.home": {
+    "message": "Početna stranica",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje početne stranice"
+  },
+  "nav.content": {
+    "message": "Sadržaj",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice sa sadržajem"
+  },
+  "nav.category": {
+    "message": "Kategorija",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice sa kategorijama"
+  },
+  "nav.service": {
+    "message": "Usluga",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice sa uslugama"
+  },
+  "nav.profile": {
+    "message": "Moj profil",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice sa ličnim podacima"
+  },
+  "nav.products": {
+    "message": "Proizvodi",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice sa proizvodima"
+  },
+  "nav.referral": {
+    "message": "Preporučeni prihodi",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice sa preporukama"
+  },
+  "nav.apiPlatform": {
+    "message": "API platforma",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice API platforme"
+  },
+  "nav.document": {
+    "message": "Dokumentacija",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice sa dokumentacijom"
+  },
+  "nav.console": {
+    "message": "Konzola",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice sa konzolom"
+  },
+  "nav.chatgpt": {
+    "message": "ChatGPT",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice ChatGPT, ne prevoditi ovo polje, mora ostati 'ChatGPT'"
+  },
+  "nav.deepseek": {
+    "message": "DeepSeek",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice DeepSeek, ne prevoditi ovo polje, mora ostati 'DeepSeek'"
+  },
+  "nav.grok": {
+    "message": "Grok",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice Grok, ne prevoditi ovo polje, mora ostati 'Grok'"
+  },
+  "nav.chat": {
+    "message": "Chat",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice za chat, ne prevoditi ovo polje, mora ostati 'Chat'"
+  },
+  "nav.veo": {
+    "message": "Veo",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice za chat, ne prevoditi ovo polje, mora ostati 'Veo'"
+  },
+  "nav.sora": {
+    "message": "Sora",
+    "description": "Tekst u navigacionoj traci sajta, koristi se za prikazivanje stranice za chat, ne prevoditi ovo polje, mora ostati 'Sora'"
+  },
+  "nav.midjourney": {
+    "message": "Midjourney",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu Midjourney, ne prevoditi, mora ostati 'Midjourney'"
+  },
+  "nav.qrart": {
+    "message": "QRArt",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu QRArt, ne prevoditi, mora ostati 'QRArt'"
+  },
+  "nav.suno": {
+    "message": "Suno",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu Suno, ne prevoditi, mora ostati 'Suno'"
+  },
+  "nav.pixverse": {
+    "message": "Pixverse",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu Pixverse, ne prevoditi, mora ostati 'Pixverse'"
+  },
+  "nav.flux": {
+    "message": "Flux",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu Flux, ne prevoditi, mora ostati 'Flux'"
+  },
+  "nav.nanobanana": {
+    "message": "Nano Banana",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu Nano Banana, ne prevoditi, mora ostati 'Nano Banana'"
+  },
+  "nav.luma": {
+    "message": "Luma",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu Luma, ne prevoditi, mora ostati 'Luma'"
+  },
+  "nav.pika": {
+    "message": "Pika",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu Pika, ne prevoditi, mora ostati 'Pika'"
+  },
+  "nav.kling": {
+    "message": "Kling",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu Kling, ne prevoditi, mora ostati 'Kling'"
+  },
+  "nav.hailuo": {
+    "message": "Hailuo",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu Hailuo, ne prevoditi, mora ostati 'Hailuo'"
+  },
+  "nav.image": {
+    "message": "Slika",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu sa slikama"
+  },
+  "nav.music": {
+    "message": "Muzika",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu sa muzikom"
+  },
+  "nav.video": {
+    "message": "Video",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu sa video zapisima"
+  },
+  "nav.distribution": {
+    "message": "Preporučena dobit",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu sa preporučenom dobiti"
+  },
+  "nav.logOut": {
+    "message": "Odjavi se",
+    "description": "Tekst u navigacionoj traci sajta koji se koristi za odjavu"
+  },
+  "nav.site": {
+    "message": "Podešavanje sajta",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu za podešavanje sajta"
+  },
+  "nav.setting": {
+    "message": "Podešavanja",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu sa podešavanjima"
+  },
+  "nav.headshots": {
+    "message": "AI identifikacione fotografije",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu sa AI identifikacionim fotografijama"
+  },
+  "nav.locale": {
+    "message": "Podešavanje jezika",
+    "description": "Tekst u navigacionoj traci sajta koji se koristi za promenu jezika"
+  },
+  "nav.support": {
+    "message": "Korisnička podrška",
+    "description": "Tekst u navigacionoj traci sajta koji prikazuje stranicu sa podrškom"
+  },
+  "nav.darkMode": {
+    "message": "Tamni režim",
+    "description": "Tekst u navigacionoj traci sajta koji se koristi za prebacivanje na tamnu temu"
+  },
+  "title.alert": {
+    "message": "Upozorenje",
+    "description": "Naslov upozorenja"
+  },
+  "title.placeholderOfSelect": {
+    "message": "Molimo izaberite",
+    "description": "Placeholder za izborni unos"
+  },
+  "title.placeholderOfInput": {
+    "message": "Molimo unesite",
+    "description": "Placeholder za unos"
+  },
+  "title.allApplications": {
+    "message": "Sve prijave",
+    "description": "Naslov stranice koja prikazuje sve prijave"
+  },
+  "title.allOrders": {
+    "message": "Sve narudžbine",
+    "description": "Naslov stranice koja prikazuje sve narudžbine"
+  },
+  "title.orderInfo": {
+    "message": "Informacije o narudžbini",
+    "description": "Naslov stranice koja prikazuje informacije o narudžbini"
+  },
+  "title.buyMore": {
+    "message": "Kupite više",
+    "description": "Naslov stranice koja omogućava korisnicima da kupe više"
+  },
+  "title.distribution": {
+    "message": "Preporučena dobit",
+    "description": "Naslov stranice koja prikazuje preporučenu dobit, što znači da korisnici mogu zarađivati pozivanjem drugih da koriste uslugu"
+  },
+  "title.site": {
+    "message": "Podešavanje sajta",
+    "description": "Naslov stranice koja prikazuje podešavanje sajta"
+  },
+  "title.distributionHistory": {
+    "message": "Istorija preporuka",
+    "description": "Naslov stranice koja prikazuje istoriju preporuka"
+  },
+  "title.invitee": {
+    "message": "Pozvani",
+    "description": "Naslov stranice koja prikazuje pozvane"
+  },
+  "title.allUsages": {
+    "message": "Istorija korišćenja",
+    "description": "Naslov stranice koja prikazuje sve zapise korišćenja API usluga"
+  },
+  "title.allCredentials": {
+    "message": "Akreditivi",
+    "description": "Naslov stranice koja prikazuje sve akreditive koji se koriste za pristup API-ju"
+  },
+  "about.title1": {
+    "message": "Kontaktirajte nas",
+    "description": "Naslov dela koji prikazuje kontakt informacije"
+  },
+  "about.title2": {
+    "message": "Resursi",
+    "description": "Naslov dela koji prikazuje linkove"
+  },
+  "about.title3": {
+    "message": "Linkovi",
+    "description": "Naslov dela koji prikazuje informacije o podršci"
+  },
+  "about.address": {
+    "message": "Sjedinjene Američke Države, Delaware, Middletown, N Broad St, kancelarija 201",
+    "description": "Adresa kompanije"
+  },
+  "about.email": {
+    "message": "office@acedata.cloud",
+    "description": "Elektronska pošta kompanije"
+  },
+  "about.link1": {
+    "message": "Usluge",
+    "description": "Link ka stranici sa uslugama"
+  },
+  "about.link2": {
+    "message": "Dokumentacija",
+    "description": "Link ka stranici sa dokumentacijom"
+  },
+  "about.link3": {
+    "message": "Konzola",
+    "description": "Link ka stranici sa konzolom"
+  },
+  "about.link4": {
+    "message": "Profil",
+    "description": "Link ka stranici sa profilom"
+  },
+  "about.link5": {
+    "message": "Centar",
+    "description": "Link ka stranici sa centrom"
+  },
+  "about.link6": {
+    "message": "Preporučeni prihodi",
+    "description": "Link ka stranici sa preporučenim prihodima"
+  },
+  "about.link7": {
+    "message": "Podrška",
+    "description": "Link ka stranici sa podrškom"
+  },
+  "about.link8": {
+    "message": "Uslovi korišćenja",
+    "description": "Link ka stranici sa uslovima korišćenja"
+  },
+  "about.link9": {
+    "message": "Politika privatnosti",
+    "description": "Link ka stranici sa politikom privatnosti"
+  },
+  "theme.light": {
+    "message": "Svetla tema",
+    "description": "Naziv svetle teme"
+  },
+  "theme.dark": {
+    "message": "Tamna tema",
+    "description": "Naziv tamne teme"
+  },
+  "theme.system": {
+    "message": "Sistem",
+    "description": "Naziv sistemske teme, koja označava automatsko prebacivanje teme prema sistemskim podešavanjima"
+  },
+  "settings.general": {
+    "message": "Opšta podešavanja",
+    "description": "Naslov dela sa opštim podešavanjima na stranici sa podešavanjima"
+  },
+  "settings.language": {
+    "message": "Jezik",
+    "description": "Naslov dela sa podešavanjima jezika na stranici sa podešavanjima"
+  },
+  "settings.theme": {
+    "message": "Tema",
+    "description": "Naslov dela sa podešavanjima teme na stranici sa podešavanjima"
+  },
+  "settings.seo": {
+    "message": "SEO podešavanja",
+    "description": "Naslov dela sa SEO podešavanjima na stranici sa podešavanjima"
+  },
+  "settings.site": {
+    "message": "Podešavanja sajta",
+    "description": "Naslov dela sa podešavanjima sajta na stranici sa podešavanjima"
+  },
+  "settings.distribution": {
+    "message": "Podešavanja distribucije",
+    "description": "Naslov dela sa podešavanjima distribucije na stranici sa podešavanjima"
+  },
+  "settings.function": {
+    "message": "Podešavanja funkcija",
+    "description": "Naslov dela sa podešavanjima funkcija na stranici sa podešavanjima"
+  },
+  "nav.gemini": {
+    "message": "Gemini",
+    "description": "Tekst u navigacionoj traci sajta za prikaz Gemini stranice, mora ostati kao 'Gemini'"
+  },
+  "nav.claude": {
+    "message": "Claude",
+    "description": "Tekst u navigacionoj traci sajta za prikaz Claude stranice, mora ostati kao 'Claude'"
+  }
+}

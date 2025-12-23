@@ -1,0 +1,562 @@
+{
+  "name.taskId": {
+    "message": "ID da tarefa",
+    "description": "ID da tarefa"
+  },
+  "name.type": {
+    "message": "Tipo",
+    "description": "Tipo de conteúdo do QR code a ser gerado, como 'link', 'texto', etc."
+  },
+  "name.failure": {
+    "message": "Falha",
+    "description": "Estado de falha da tarefa"
+  },
+  "name.failureReason": {
+    "message": "Razão da falha",
+    "description": "Razão pela qual a tarefa falhou"
+  },
+  "name.status": {
+    "message": "Status",
+    "description": "Estado da tarefa"
+  },
+  "name.traceId": {
+    "message": "ID de rastreamento",
+    "description": "ID de rastreamento da tarefa"
+  },
+  "name.size": {
+    "message": "Tamanho",
+    "description": "Tamanho do QR code a ser gerado"
+  },
+  "name.createdAt": {
+    "message": "Data de criação",
+    "description": "Data e hora em que o QR code foi gerado"
+  },
+  "name.pixelStyle": {
+    "message": "Estilo de pixel",
+    "description": "Estilo de pixel do QR code a ser gerado"
+  },
+  "name.startImageUrl": {
+    "message": "Imagem inicial",
+    "description": "Semente do QR code a ser gerado"
+  },
+  "name.videoUrl": {
+    "message": "Vídeo personalizado",
+    "description": "Semente do QR code a ser gerado"
+  },
+  "name.endImageUrl": {
+    "message": "Imagem final",
+    "description": "Semente do QR code a ser gerado"
+  },
+  "name.paddingLevel": {
+    "message": "Nível de preenchimento",
+    "description": "Nível de preenchimento do QR code a ser gerado"
+  },
+  "name.paddingNoise": {
+    "message": "Ruído de preenchimento",
+    "description": "Ruído de preenchimento do QR code a ser gerado"
+  },
+  "name.content": {
+    "message": "Conteúdo",
+    "description": "Conteúdo do QR code a ser gerado"
+  },
+  "name.ecl": {
+    "message": "Nível de correção de erros",
+    "description": "Nível de correção de erros do QR code a ser gerado"
+  },
+  "name.position": {
+    "message": "Posição",
+    "description": "Posição do QR code a ser gerado"
+  },
+  "name.prompt": {
+    "message": "Dica de vídeo",
+    "description": "Dica para entrada de conteúdo"
+  },
+  "name.rotate": {
+    "message": "Ângulo de rotação",
+    "description": "Rotação do QR code a ser gerado"
+  },
+  "name.enhancement": {
+    "message": "Aprimoramento de dicas",
+    "description": "Configurações avançadas do QR code a ser gerado"
+  },
+  "name.custom": {
+    "message": "Carregar vídeo personalizado",
+    "description": "Vídeo personalizado para extensão"
+  },
+  "name.extend": {
+    "message": "Vídeo estendido de",
+    "description": "Dica para entrada de conteúdo"
+  },
+  "name.loop": {
+    "message": "Repetição de vídeo",
+    "description": "Configurações avançadas do QR code a ser gerado"
+  },
+  "name.aspectRatio": {
+    "message": "Proporção",
+    "description": "Proporção do QR code a ser gerado"
+  },
+  "name.markerShape": {
+    "message": "Forma do marcador",
+    "description": "Forma do marcador do QR code a ser gerado"
+  },
+  "name.subMarker": {
+    "message": "Submarcador",
+    "description": "Submarcador do QR code a ser gerado"
+  },
+  "name.qrw": {
+    "message": "Visibilidade",
+    "description": "Nome do gerador de QR code"
+  },
+  "name.steps": {
+    "message": "Número de etapas",
+    "description": "Número de etapas para gerar o QR code"
+  },
+  "name.preset": {
+    "message": "Estilo predefinido",
+    "description": "Predefinição do QR code a ser gerado"
+  },
+  "name.lumaBot": {
+    "message": "Luma Bot",
+    "description": "Nome do gerador de vídeo Luma"
+  },
+  "name.contentImageUrl": {
+    "message": "Link da imagem de conteúdo",
+    "description": "URL da imagem de conteúdo do QR code a ser gerado"
+  },
+  "inputWay.input": {
+    "message": "Inserir conteúdo",
+    "description": "Método de entrada"
+  },
+  "inputWay.upload": {
+    "message": "Carregar QR code",
+    "description": "Método de entrada"
+  },
+  "description.loop": {
+    "message": "Ativar repetição para o vídeo gerado.",
+    "description": "Descrição do parâmetro 'qrw'"
+  },
+  "description.enhancement": {
+    "message": "Se você não tiver certeza de como escrever a dica, ative o aprimoramento de dicas de entrada.",
+    "description": "Descrição do parâmetro 'qrw'"
+  },
+  "description.custom": {
+    "message": "Se você deseja carregar seu próprio vídeo para estender o vídeo, ative este botão.",
+    "description": "Descrição do parâmetro 'qrw'"
+  },
+  "description.startImageUrl": {
+    "message": "URL da imagem inicial, que será o primeiro quadro do vídeo gerado.",
+    "description": "Descrição do parâmetro 'steps'"
+  },
+  "description.videoUrl": {
+    "message": "URL do vídeo personalizado carregado, que será o vídeo estendido.",
+    "description": "Descrição do parâmetro 'steps'"
+  },
+  "description.endImageUrl": {
+    "message": "URL da imagem final, que será o último quadro do vídeo gerado.",
+    "description": "Descrição do parâmetro 'steps'"
+  },
+  "description.prompt": {
+    "message": "Dicas para gerar vídeos Luma",
+    "description": "Descrição do parâmetro 'prompt'"
+  },
+  "status.pending": {
+    "message": "Aguardando",
+    "description": "Estado de espera da tarefa"
+  },
+  "status.processing": {
+    "message": "Processando",
+    "description": "Estado de espera da tarefa"
+  },
+  "placeholder.paddingNoise": {
+    "message": "Selecione...",
+    "description": "Placeholder para entrada de ruído de preenchimento"
+  },
+  "placeholder.paddingLevel": {
+    "message": "Selecione...",
+    "description": "Placeholder para nível de preenchimento"
+  },
+  "placeholder.prompt": {
+    "message": "Insira a dica para o estilo do vídeo a ser gerado, por exemplo: Astronautas se deslocando do espaço para o vulcão",
+    "description": "Texto de placeholder no campo de dica"
+  },
+  "placeholder.startImageUrl": {
+    "message": "Link da imagem inicial",
+    "description": "Placeholder para entrada de semente"
+  },
+  "placeholder.endImageUrl": {
+    "message": "Link da imagem final",
+    "description": "Placeholder para entrada de semente"
+  },
+  "placeholder.position": {
+    "message": "Selecione...",
+    "description": "Placeholder para entrada de posição"
+  },
+  "placeholder.content": {
+    "message": "Insira o conteúdo do QR code a ser gerado, por exemplo: https://www.google.com",
+    "description": "Texto de placeholder no campo de conteúdo"
+  },
+  "placeholder.aspectRatio": {
+    "message": "Selecione...",
+    "description": "Placeholder para a entrada da proporção da largura e altura"
+  },
+  "placeholder.preset": {
+    "message": "Selecione...",
+    "description": "Placeholder para a entrada de predefinição"
+  },
+  "placeholder.markerShape": {
+    "message": "Selecione...",
+    "description": "Placeholder para a entrada da forma do marcador"
+  },
+  "placeholder.rotate": {
+    "message": "Selecione...",
+    "description": "Placeholder para a entrada de rotação"
+  },
+  "placeholder.subMarker": {
+    "message": "Selecione...",
+    "description": "Placeholder para a entrada do sub-marcador"
+  },
+  "button.generate": {
+    "message": "Gerar",
+    "description": "Texto do botão para gerar vídeo Luma"
+  },
+  "button.extend": {
+    "message": "Expandir vídeo",
+    "description": "Texto do botão para expandir vídeo"
+  },
+  "button.download": {
+    "message": "Baixar vídeo",
+    "description": "Texto do botão para baixar vídeo"
+  },
+  "button.uploadStartImageUrl": {
+    "message": "Carregar imagem",
+    "description": "Texto do botão para carregar código QR"
+  },
+  "button.uploadVideoUrl": {
+    "message": "Carregar vídeo",
+    "description": "Texto do botão para carregar código QR"
+  },
+  "button.uploadEndImageUrl": {
+    "message": "Carregar imagem",
+    "description": "Texto do botão para carregar código QR"
+  },
+  "preset.sunset": {
+    "message": "Pôr do sol",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.floral": {
+    "message": "Floral",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.snowflakes": {
+    "message": "Flocos de neve",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.feathers": {
+    "message": "Penas",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.raindrops": {
+    "message": "Gotas de chuva",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.ultraRealism": {
+    "message": "Ultra-realismo",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.epicRealms": {
+    "message": "Reinos épicos",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.intricateStudio": {
+    "message": "Estúdio intricado",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.symmetricMasterpiece": {
+    "message": "Obra-prima simétrica",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.luminousHighway": {
+    "message": "Estrada luminosa",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.celestialJourney": {
+    "message": "Jornada celestial",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.neonMech": {
+    "message": "Mecânica neon",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.etherealLowPoly": {
+    "message": "Baixo polígono etéreo",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.goldenVista": {
+    "message": "Vista dourada",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.cinematicExpanse": {
+    "message": "Extensão cinematográfica",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.cinematicWarm": {
+    "message": "Aconchego cinematográfico",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.desolateWilderness": {
+    "message": "Deserto desolado",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.vibrantPalette": {
+    "message": "Paleta vibrante",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.enigmaticJourney": {
+    "message": "Jornada enigmática",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.timelessCinematic": {
+    "message": "Cinemática atemporal",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.regalGalaxy": {
+    "message": "Galáxia régia",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.illustriousCanvas": {
+    "message": "Tela ilustre",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.expressiveMural": {
+    "message": "Mural expressivo",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "preset.sereneHaze": {
+    "message": "Névoa serena",
+    "description": "Estilo predefinido para gerar o código QR"
+  },
+  "message.uploadQr": {
+    "message": "Carregue a imagem do código QR para gerar um código QR artístico que corresponda ao conteúdo do código QR",
+    "description": "Instrução para carregar o código QR"
+  },
+  "message.promptPlaceholder": {
+    "message": "Digite uma frase descrevendo a imagem a ser gerada, por exemplo: um gato adorável. Parâmetros adicionais substituirão os parâmetros predefinidos",
+    "description": "Texto de placeholder no campo de prompt"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "Você pode carregar no máximo 5 imagens",
+    "description": "Mensagem de erro quando o número de imagens carregadas excede o limite"
+  },
+  "message.uploadReferencesSuccess": {
+    "message": "Imagem carregada com sucesso",
+    "description": "Mensagem de sucesso ao carregar a imagem com sucesso"
+  },
+  "message.uploadReferencesError": {
+    "message": "Falha ao carregar a imagem, por favor, tente novamente mais tarde",
+    "description": "Mensagem de erro quando o carregamento da imagem falha"
+  },
+  "message.startingTask": {
+    "message": "Iniciando tarefa...",
+    "description": "Mensagem ao iniciar a tarefa de desenho"
+  },
+  "message.startTaskSuccess": {
+    "message": "Tarefa de geração iniciada com sucesso",
+    "description": "Mensagem de sucesso ao iniciar a tarefa com sucesso"
+  },
+  "message.startTaskFailed": {
+    "message": "Falha ao iniciar a tarefa, por favor, contate o administrador",
+    "description": "Mensagem de erro ao falhar ao iniciar a tarefa de desenho"
+  },
+  "message.usedUp": {
+    "message": "Seus créditos acabaram, por favor, compre mais créditos para continuar usando",
+    "description": "Mensagem quando os créditos se esgotam"
+  },
+  "message.generating": {
+    "message": "Gerando...",
+    "description": "Mensagem enquanto a imagem está sendo gerada"
+  },
+  "message.downloadVideo": {
+    "message": "Baixar este vídeo",
+    "description": "Mensagem enquanto a imagem está sendo gerada"
+  },
+  "message.extendVideo": {
+    "message": "Continuar gerando este vídeo",
+    "description": "Mensagem enquanto a imagem está sendo gerada"
+  },
+  "message.generateFailed": {
+    "message": "Falha ao gerar a imagem",
+    "description": "Mensagem quando a geração da imagem falha"
+  },
+  "message.uploadVideoExceed": {
+    "message": "Número de imagens da primeira frame excede o limite",
+    "description": "Mensagem de erro quando o número de imagens da primeira frame excede o limite"
+  },
+  "message.uploadVideoSizeExceed": {
+    "message": "O tamanho do arquivo não pode exceder 10MB!",
+    "description": "Mensagem de erro quando o tamanho do arquivo excede 10MB!"
+  },
+  "message.uploadVideoTypeFailed": {
+    "message": "O arquivo enviado deve estar no formato MP4!",
+    "description": "Mensagem de erro quando o arquivo enviado não está no formato MP4!"
+  },
+  "message.uploadStartImageExceed": {
+    "message": "Número de imagens da primeira frame excede o limite",
+    "description": "Mensagem de erro quando o número de imagens da primeira frame excede o limite"
+  },
+  "message.uploadEndImageExceed": {
+    "message": "Número de imagens da última frame excede o limite",
+    "description": "Mensagem de erro quando o número de imagens da última frame excede o limite"
+  },
+  "message.uploadStartImageError": {
+    "message": "Falha ao enviar a imagem da primeira frame",
+    "description": "Mensagem de erro quando falha ao enviar a imagem da primeira frame"
+  },
+  "message.uploadVideoError": {
+    "message": "Falha ao enviar o vídeo",
+    "description": "Mensagem de erro quando falha ao enviar a imagem da primeira frame"
+  },
+  "message.uploadEndImageError": {
+    "message": "Falha ao enviar a imagem da última frame",
+    "description": "Mensagem de erro quando falha ao enviar a imagem da última frame"
+  },
+  "message.uploadDocumentsError": {
+    "message": "Falha ao enviar o documento",
+    "description": "Mensagem de erro quando falha ao enviar o documento"
+  },
+  "message.noOperations": {
+    "message": "Nenhuma operação disponível",
+    "description": "Mensagem quando não há operações disponíveis"
+  },
+  "message.noTasks": {
+    "message": "Nenhuma tarefa histórica, por favor clique à esquerda para gerar vídeo",
+    "description": "Mensagem quando não há tarefas"
+  },
+  "markerShape.square": {
+    "message": "Quadrado",
+    "description": "Forma do marcador usada para gerar QR Code"
+  },
+  "markerShape.circle": {
+    "message": "Círculo",
+    "description": "Forma do marcador usada para gerar QR Code"
+  },
+  "markerShape.plus": {
+    "message": "Sinal de mais",
+    "description": "Forma do marcador usada para gerar QR Code"
+  },
+  "markerShape.box": {
+    "message": "Caixa",
+    "description": "Forma do marcador usada para gerar QR Code"
+  },
+  "markerShape.octagon": {
+    "message": "Octógono",
+    "description": "Forma do marcador usada para gerar QR Code"
+  },
+  "markerShape.tinyPlus": {
+    "message": "Micro sinal de mais",
+    "description": "Forma do marcador usada para gerar QR Code"
+  },
+  "markerShape.random": {
+    "message": "Aleatório",
+    "description": "Forma do marcador usada para gerar QR Code"
+  },
+  "subMarker.square": {
+    "message": "Quadrado",
+    "description": "Forma do sub-marcador usada para gerar QR Code"
+  },
+  "subMarker.circle": {
+    "message": "Círculo",
+    "description": "Forma do sub-marcador usada para gerar QR Code"
+  },
+  "subMarker.plus": {
+    "message": "Sinal de mais",
+    "description": "Forma do sub-marcador usada para gerar QR Code"
+  },
+  "subMarker.box": {
+    "message": "Caixa",
+    "description": "Forma do sub-marcador usada para gerar QR Code"
+  },
+  "subMarker.random": {
+    "message": "Aleatório",
+    "description": "Forma do sub-marcador usada para gerar QR Code"
+  },
+  "position.center": {
+    "message": "Centro",
+    "description": "Posição usada para gerar QR Code"
+  },
+  "position.topLeft": {
+    "message": "Canto superior esquerdo",
+    "description": "Posição usada para gerar QR Code"
+  },
+  "position.topRight": {
+    "message": "Canto superior direito",
+    "description": "Posição usada para gerar QR Code"
+  },
+  "position.bottomLeft": {
+    "message": "Canto inferior esquerdo",
+    "description": "Posição usada para gerar QR Code"
+  },
+  "position.bottomRight": {
+    "message": "Canto inferior direito",
+    "description": "Posição usada para gerar QR Code"
+  },
+  "position.top": {
+    "message": "Topo",
+    "description": "Posição usada para gerar QR Code"
+  },
+  "position.bottom": {
+    "message": "Base",
+    "description": "Posição usada para gerar QR Code"
+  },
+  "position.left": {
+    "message": "Esquerda",
+    "description": "Posição usada para gerar QR Code"
+  },
+  "position.right": {
+    "message": "Direita",
+    "description": "Posição usada para gerar QR Code"
+  },
+  "pixelStyle.row": {
+    "message": "Linha",
+    "description": "Estilo de pixel usado para gerar QR Code"
+  },
+  "pixelStyle.column": {
+    "message": "Coluna",
+    "description": "Estilo de pixel usado para gerar QR Code"
+  },
+  "pixelStyle.square": {
+    "message": "Quadrado",
+    "description": "Estilo de pixel usado para gerar QR Code"
+  },
+  "pixelStyle.rounded": {
+    "message": "Arredondado",
+    "description": "Estilo de pixel usado para gerar QR Code"
+  },
+  "pixelStyle.dot": {
+    "message": "Ponto",
+    "description": "Estilo de pixel usado para gerar QR Code"
+  },
+  "pixelStyle.squircle": {
+    "message": "Retângulo arredondado",
+    "description": "Estilo de pixel usado para gerar QR Code"
+  },
+  "type.text": {
+    "message": "Texto",
+    "description": "Tipo de conteúdo usado para gerar QR Code"
+  },
+  "type.link": {
+    "message": "Link",
+    "description": "Tipo de conteúdo usado para gerar QR Code"
+  },
+  "type.email": {
+    "message": "Email",
+    "description": "Tipo de conteúdo usado para gerar QR Code"
+  },
+  "type.phone": {
+    "message": "Telefone",
+    "description": "Tipo de conteúdo usado para gerar QR Code"
+  },
+  "type.sms": {
+    "message": "SMS",
+    "description": "Tipo de conteúdo usado para gerar QR Code"
+  }
+}

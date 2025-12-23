@@ -1,0 +1,2050 @@
+{
+  "style.cute": {
+    "message": "かわいい",
+    "description": "ボタンのテキストで、'かわいい'スタイルを表します"
+  },
+  "style.expressive": {
+    "message": "表現豊か",
+    "description": "ボタンのテキストで、'表現豊か'スタイルを表します"
+  },
+  "style.original": {
+    "message": "オリジナル",
+    "description": "ボタンのテキストで、'オリジナル'スタイルを表します"
+  },
+  "style.scenic": {
+    "message": "風景",
+    "description": "ボタンのテキストで、'風景'スタイルを表します"
+  },
+  "style.raw": {
+    "message": "生",
+    "description": "ボタンのテキストで、'生'スタイルを表します"
+  },
+  "styleCategory.special": {
+    "message": "特別",
+    "description": "画像を説明し生成するためのカテゴリ用語で、生成された画像にはこのタグのカテゴリが含まれるべきです"
+  },
+  "styleCategory.chinese": {
+    "message": "中国風",
+    "description": "画像を説明し生成するためのカテゴリ用語で、生成された画像にはこのタグのカテゴリが含まれるべきです"
+  },
+  "styleCategory.emotion": {
+    "message": "感情",
+    "description": "画像を説明し生成するためのカテゴリ用語で、生成された画像にはこのタグのカテゴリが含まれるべきです"
+  },
+  "styleCategory.camera": {
+    "message": "カメラ",
+    "description": "画像を説明し生成するためのカテゴリ用語で、生成された画像にはこのタグのカテゴリが含まれるべきです"
+  },
+  "styleCategory.styles": {
+    "message": "スタイル",
+    "description": "画像を説明し生成するためのカテゴリ用語で、生成された画像にはこのタグのカテゴリが含まれるべきです"
+  },
+  "styleCategory.lighting": {
+    "message": "ライティング",
+    "description": "画像を説明し生成するためのカテゴリ用語で、生成された画像にはこのタグのカテゴリが含まれるべきです"
+  },
+  "styleCategory.painters": {
+    "message": "画家",
+    "description": "画像を説明し生成するためのカテゴリ用語で、生成された画像にはこのタグのカテゴリが含まれるべきです"
+  },
+  "styleCategory.material": {
+    "message": "素材",
+    "description": "画像を説明し生成するためのカテゴリ用語で、生成された画像にはこのタグのカテゴリが含まれるべきです"
+  },
+  "styleCategory.artists": {
+    "message": "アーティスト",
+    "description": "画像を説明し生成するためのカテゴリ用語で、生成された画像にはこのタグのカテゴリが含まれるべきです"
+  },
+  "styleTag.watercolour": {
+    "message": "水彩画",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.oilPainting": {
+    "message": "油絵",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.oldPhotograph": {
+    "message": "古い写真",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.oneLineDrawing": {
+    "message": "一筆描き",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.sketchDrawing": {
+    "message": "スケッチ",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.gouache": {
+    "message": "グワッシュ",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.filmStyle": {
+    "message": "フィルムスタイル",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.photorealistic": {
+    "message": "フォトリアリスティック",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.logo": {
+    "message": "ロゴ",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.cartoon": {
+    "message": "カートゥーン",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.marbleStatue": {
+    "message": "大理石の彫像",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.1800S": {
+    "message": "1800年代",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.1980S": {
+    "message": "1980年代",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.isometricAnime": {
+    "message": "等角アニメ",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.analyticDrawing": {
+    "message": "分析的な描画",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.coloringBook": {
+    "message": "塗り絵",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.infographicDrawing": {
+    "message": "インフォグラフィック描画",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.doubleExposure": {
+    "message": "ダブルエクスポージャー",
+    "description": "画像のスタイルを説明し生成するための用語で、生成された画像にはこのタグのスタイルが含まれるべきです"
+  },
+  "styleTag.diagrammaticDrawing": {
+    "message": "図解描画",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.2DIllustration": {
+    "message": "2Dイラスト",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.diagrammaticPortrait": {
+    "message": "図解ポートレート",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.pixelArt": {
+    "message": "ピクセルアート",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.darkFantasy": {
+    "message": "ダークファンタジー",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.ukiyoEArt": {
+    "message": "浮世絵アート",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.paperQuilling": {
+    "message": "ペーパーアート",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.paperCutCraft": {
+    "message": "切り絵工芸",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.iridescent": {
+    "message": "虹色",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.patchworkCollage": {
+    "message": "パッチワークコラージュ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.opArt": {
+    "message": "オプアート",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.japaneseInk": {
+    "message": "日本の水墨画",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.pastelDrawing": {
+    "message": "パステル画",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.drippingArt": {
+    "message": "滴り落ちるアート",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.tattooArt": {
+    "message": "タトゥーアート",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.16Bit": {
+    "message": "16ビット",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.8Bit": {
+    "message": "8ビット",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.amber": {
+    "message": "琥珀色",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.anatomicalDrawing": {
+    "message": "解剖図",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.ancient": {
+    "message": "古代",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.anime": {
+    "message": "アニメ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.arabic": {
+    "message": "アラビア",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.blocky": {
+    "message": "ブロック状",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.blueprint": {
+    "message": "設計図",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.comicbook": {
+    "message": "コミックブック",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.caribbean": {
+    "message": "カリブ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.celestial": {
+    "message": "天体",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.cellulose": {
+    "message": "セルロース",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.charcoalStyle": {
+    "message": "木炭スタイル",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.chromatic": {
+    "message": "色彩",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.coral": {
+    "message": "サンゴ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります"
+  },
+  "styleTag.conceptArt": {
+    "message": "コンセプトアート",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.fibonacci": {
+    "message": "フィボナッチ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.cyberpunk": {
+    "message": "サイバーパンク",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.diabolic": {
+    "message": "悪魔的",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.diffractionGrading": {
+    "message": "回折グレーディング",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.lightspeed": {
+    "message": "光速",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.liquid": {
+    "message": "液体",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.dots": {
+    "message": "ドット",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.dune": {
+    "message": "砂丘",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.drippingPaint": {
+    "message": "滴るペイント",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.electronicCircuitry": {
+    "message": "電子回路",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.electrical": {
+    "message": "電気",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.futuristic": {
+    "message": "未来的",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.etching": {
+    "message": "エッチング",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.extraterrestrial": {
+    "message": "地球外",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.glitchart": {
+    "message": "グリッチアート",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.floral": {
+    "message": "フローラル",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.fractal": {
+    "message": "フラクタル",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.preHistoric": {
+    "message": "先史",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.prokaryotic": {
+    "message": "原核生物",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.horror": {
+    "message": "ホラー",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.iceAge": {
+    "message": "氷河期",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.jurassic": {
+    "message": "ジュラ紀",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.knitted": {
+    "message": "編み物",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.polka": {
+    "message": "ポルカドット",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.latex": {
+    "message": "ラテックス",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.pastel": {
+    "message": "パステル",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.mandala": {
+    "message": "マンダラ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.molecular": {
+    "message": "分子",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.merkaba": {
+    "message": "メルカバ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.mitochondria": {
+    "message": "ミトコンドリア",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.graffiti": {
+    "message": "グラフィティ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.graphicNovel": {
+    "message": "グラフィックノベル",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.multidimensional": {
+    "message": "多次元",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.nasa": {
+    "message": "NASA",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.nebula": {
+    "message": "星雲",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.neon": {
+    "message": "ネオン",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.nuclear": {
+    "message": "核",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.orbital": {
+    "message": "軌道",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.rayTracing": {
+    "message": "レイトレーシング",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.realistic": {
+    "message": "リアル",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.renaissance": {
+    "message": "ルネサンス",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.retro": {
+    "message": "レトロ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.risograph": {
+    "message": "リソグラフ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.origami": {
+    "message": "折り紙",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.ornamental": {
+    "message": "装飾的",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.space": {
+    "message": "宇宙",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.splatterPaint": {
+    "message": "飛び散るペイント",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.sprayPaint": {
+    "message": "スプレーペイント",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.squiggles": {
+    "message": "うねり",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.stitching": {
+    "message": "ステッチ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.veins": {
+    "message": "静脈",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.streetArt": {
+    "message": "ストリートアート",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.surreal": {
+    "message": "シュール",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.symmetric": {
+    "message": "対称",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.synthWave": {
+    "message": "シンセウェーブ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.technological": {
+    "message": "テクノロジー感",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.tron": {
+    "message": "トロン",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.tropical": {
+    "message": "トロピカル",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.ultraModern": {
+    "message": "ウルトラモダン",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.wormhole": {
+    "message": "ワームホール",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.wrinkled": {
+    "message": "しわ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.volcanic": {
+    "message": "火山",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.wetPaint": {
+    "message": "湿ったペイント",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.wildWest": {
+    "message": "西部の雰囲気",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.wind": {
+    "message": "風景",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.miniatureFaking": {
+    "message": "ミニチュアフェイキング",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.accentLighting": {
+    "message": "アクセント照明",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.backlight": {
+    "message": "逆光",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.blacklight": {
+    "message": "ブラックライト",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.goldenHourLight": {
+    "message": "ゴールデンアワーの光",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.candlelight": {
+    "message": "キャンドルライト",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.concertLighting": {
+    "message": "コンサート照明",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.crepuscularRays": {
+    "message": "薄明光線",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.directSunlight": {
+    "message": "直射日光",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.dust": {
+    "message": "ほこり",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.studioLighting": {
+    "message": "スタジオ照明",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.rimLight": {
+    "message": "リムライト",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.volumetricLighting": {
+    "message": "ボリュメトリック照明",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.fluorescent": {
+    "message": "蛍光灯",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.glowing": {
+    "message": "光る",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.glowStick": {
+    "message": "グロースティック",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.glowRadioactive": {
+    "message": "放射性発光",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.lavaGlow": {
+    "message": "溶岩の光",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.moonlight": {
+    "message": "月明かり",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.naturalLighting": {
+    "message": "自然光",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.neonLamp": {
+    "message": "ネオンランプ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.nightclubLighting": {
+    "message": "ナイトクラブ照明",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.nuclearWasteGlo": {
+    "message": "核廃棄物の光",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.quantumDot": {
+    "message": "量子ドット",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.spotlight": {
+    "message": "スポットライト",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.edgeLight": {
+    "message": "エッジライト",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.coldLight": {
+    "message": "冷たい光",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.keyLighting": {
+    "message": "キーボードライティング",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.ambientLight": {
+    "message": "アンビエントライト",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.highKeyLighting": {
+    "message": "ハイキーライティング",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.lowKeyLighting": {
+    "message": "ローキーライティング",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.motivatedLighting": {
+    "message": "モチベーションライティング",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.3PointLighting": {
+    "message": "三点ライティング",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.strobeLight": {
+    "message": "ストロボライト",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.sunLight": {
+    "message": "日光",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.ultraviolet": {
+    "message": "紫外線",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.beautifulLighting": {
+    "message": "美しいライティング",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.moodyLighting": {
+    "message": "ムーディライティング",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.softLighting": {
+    "message": "ソフトライティング",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.michelangelo": {
+    "message": "ミケランジェロ",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.monet": {
+    "message": "モネ",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.paulCezanne": {
+    "message": "ポール・セザンヌ",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.markRothko": {
+    "message": "マーク・ロスコ",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.paulKlee": {
+    "message": "パウル・クレー",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.picasso": {
+    "message": "ピカソ",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.pietMondrian": {
+    "message": "ピエト・モンドリアン",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.pierreAugusteRer": {
+    "message": "ピエール・オーギュスト・ルーラン",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.rembrandt": {
+    "message": "レンブラント",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.reneMagritte": {
+    "message": "ルネ・マグリット",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.royLichtenstein": {
+    "message": "ロイ・リキテンスタイン",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.salvadorDali": {
+    "message": "サルバドール・ダリ",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.sandroBotticelli": {
+    "message": "サンドロ・ボッティチェリ",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.takashiMurakami": {
+    "message": "村上隆",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.vanGogh": {
+    "message": "ゴッホ",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.wassilyKandinsky": {
+    "message": "ワシリー・カンディンスキー",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.matCollishaw": {
+    "message": "マット・コリショー",
+    "description": "画像のスタイルを説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.yayoiKusama": {
+    "message": "草間彌生",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.igorMorski": {
+    "message": "イゴール・モルスキー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.shinkaiMakoto": {
+    "message": "新海誠",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.pixar": {
+    "message": "ピクサー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.kyotoAnime": {
+    "message": "京都アニメーション",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.jerryPinkney": {
+    "message": "ジェリー・ピンクニー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.hayaoMiyazaki": {
+    "message": "宮崎駿",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.beatrixPotter": {
+    "message": "ビアトリクス・ポッター",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.jonKlassen": {
+    "message": "ジョン・クラスセン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.kaySage": {
+    "message": "ケイ・セージ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.jeffreyCatherineJones": {
+    "message": "ジェフリー・キャサリン・ジョーンズ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.yaacovAgam": {
+    "message": "ヤーコフ・アガム",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.davidHockney": {
+    "message": "デイヴィッド・ホックニー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.victorMoscoso": {
+    "message": "ビクター・モスコソ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.raphaelite": {
+    "message": "ラファエル派",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.stefanKoidl": {
+    "message": "ステファン・コイドル",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.suiIshida": {
+    "message": "石田水",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.swoon": {
+    "message": "陶酔",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.tashaTudor": {
+    "message": "タシャ・チューダー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.tintoretto": {
+    "message": "ティントレット",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.theodoreRobinsor": {
+    "message": "セオドア・ロビンソン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.titian": {
+    "message": "ティツィアーノ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.wlop": {
+    "message": "WLOP",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.yanjunCheng": {
+    "message": "成延君",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.yojiShinkawa": {
+    "message": "新川洋司",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.zhelongXu": {
+    "message": "徐哲龍",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.alenaAenami": {
+    "message": "アレナ・アエナミ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.anntonFadeevi": {
+    "message": "アントン・ファデーエビ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.charlieBowater": {
+    "message": "チャーリー・ボウウォーター",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.coryLoftis": {
+    "message": "コリー・ロフティス",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.fenghuaZhong": {
+    "message": "冯华忠",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.gregRutkowski": {
+    "message": "グレッグ・ルトコウスキー",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.hongSoonsang": {
+    "message": "洪順相",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.dennisStock": {
+    "message": "デニス・ストック",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.michalLisowski": {
+    "message": "ミハル・リソフスキー",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.paulLehr": {
+    "message": "ポール・レア",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.rossTran": {
+    "message": "ロス・トラン",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.antonPieck": {
+    "message": "アントン・ピーク",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.carlBarks": {
+    "message": "カール・バークス",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.alphonseMucha": {
+    "message": "アルフォンス・ミュシャ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.andyWarhol": {
+    "message": "アンディ・ウォーホル",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.banksy": {
+    "message": "バンクシー",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.franciscoDeGoya": {
+    "message": "フランシスコ・ゴヤ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.caravaggio": {
+    "message": "カラヴァッジョ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.diegoRivera": {
+    "message": "ディエゴ・リベラ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.marcChagall": {
+    "message": "マルク・シャガール",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.edgarDegas": {
+    "message": "エドガー・ドガ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.eugeneDelacroix": {
+    "message": "ユージン・ドラクロワ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.francisBacon": {
+    "message": "フランシス・ベーコン",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.fridaKahlo": {
+    "message": "フリーダ・カーロ",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.garaldBrom": {
+    "message": "ガラルド・ブロム",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.gustavKlimt": {
+    "message": "グスタフ・クリムト",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.henriMatisse": {
+    "message": "アンリ・マティス",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.jackKirby": {
+    "message": "ジャック・カービー",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.jacksonPollock": {
+    "message": "ジャクソン・ポロック",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.johannesVermeer": {
+    "message": "ヨハネス・フェルメール",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.jeanMichelBasquiat": {
+    "message": "ジャン＝ミシェル・バスキア",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.marcelDuchamp": {
+    "message": "マルセル・デュシャン",
+    "description": "画像を説明し生成するためのスタイル用語で、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.aluminum": {
+    "message": "アルミニウム",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.brick": {
+    "message": "レンガ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.bronze": {
+    "message": "青銅",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.carbonFiber": {
+    "message": "カーボンファイバー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.cardboard": {
+    "message": "段ボール",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.ceramic": {
+    "message": "セラミック",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.cotton": {
+    "message": "コットン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.fabric": {
+    "message": "生地",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.fiberOptic": {
+    "message": "光ファイバー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.foil": {
+    "message": "ホイル",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.yarn": {
+    "message": "糸",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.glass": {
+    "message": "ガラス",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.gold": {
+    "message": "金",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.gummies": {
+    "message": "グミ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.leather": {
+    "message": "革",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.magma": {
+    "message": "マグマ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.metallic": {
+    "message": "金属的",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.nickel": {
+    "message": "ニッケル",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.nylon": {
+    "message": "ナイロン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.paper": {
+    "message": "紙",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.plastic": {
+    "message": "プラスチック",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.quartz": {
+    "message": "クォーツ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.wrap": {
+    "message": "ラップ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.wooden": {
+    "message": "木製",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.slime": {
+    "message": "スライム",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.engraving": {
+    "message": "彫刻",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.ivory": {
+    "message": "象牙",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.basalt": {
+    "message": "玄武岩",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.pine": {
+    "message": "松",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.diamond": {
+    "message": "ダイヤモンド",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.amethyst": {
+    "message": "アメジスト",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.ruby": {
+    "message": "ルビー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.highPolished": {
+    "message": "高光沢",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.brushed": {
+    "message": "ブラシ仕上げ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.matte": {
+    "message": "マット",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.satin": {
+    "message": "サテン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.sandblasted": {
+    "message": "サンドブラスト",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.ebony": {
+    "message": "エボニー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.bokeh": {
+    "message": "ボケ効果",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.aerialView": {
+    "message": "空撮視点",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.shotByDslr": {
+    "message": "デジタル一眼レフ撮影",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.360Panorama": {
+    "message": "360度パノラマ",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.panorama": {
+    "message": "パノラマ写真",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.telephotoLens": {
+    "message": "望遠レンズ撮影",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.macroShot": {
+    "message": "マクロ撮影",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.microscopy": {
+    "message": "顕微鏡観察",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.magnification": {
+    "message": "拡大鏡観察",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.closeUp": {
+    "message": "クローズアップ撮影",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.fullBody": {
+    "message": "全身写真",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.portrait": {
+    "message": "ポートレート",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.profile": {
+    "message": "プロフィール写真",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.pinholeLens": {
+    "message": "ピンホールレンズ撮影",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.wideView": {
+    "message": "広角視点",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.telescopeLens": {
+    "message": "望遠鏡レンズ撮影",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.satelliteImagery": {
+    "message": "衛星画像撮影",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.headshot": {
+    "message": "ヘッドショット",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.extremeCloseup": {
+    "message": "極端なクローズアップ撮影",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.ultrawideShot": {
+    "message": "超広角撮影",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.birdView": {
+    "message": "バードアイビュー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.topView": {
+    "message": "トップビュー",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像にはこのタグのスタイルが含まれるべきです。"
+  },
+  "styleTag.frontView": {
+    "message": "正面ビュー",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.sideView": {
+    "message": "側面ビュー",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.backView": {
+    "message": "背面ビュー",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.faceShot": {
+    "message": "顔のクローズアップ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.chestShot": {
+    "message": "胸のクローズアップ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.waistShot": {
+    "message": "腰のクローズアップ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.extraLongShot": {
+    "message": "超ロングショット",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.lookUp": {
+    "message": "仰視角",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.isometricview": {
+    "message": "等角投影",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.highAngleView": {
+    "message": "高角度ビュー",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.lowAngleView": {
+    "message": "低角度ビュー",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.happy": {
+    "message": "幸せ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.excited": {
+    "message": "興奮",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.angry": {
+    "message": "怒り",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.ped": {
+    "message": "怒り",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.disgusted": {
+    "message": "嫌悪",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.supnned": {
+    "message": "驚き",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.hopeful": {
+    "message": "希望に満ちた",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.anxious": {
+    "message": "不安",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.elated": {
+    "message": "大喜び",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.fearful": {
+    "message": "恐れ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.hateful": {
+    "message": "憎しみ",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.apoow": {
+    "message": "憤慨",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.dark": {
+    "message": "暗い",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.brutal": {
+    "message": "残酷",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.hanfu": {
+    "message": "漢服",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.cheongsam": {
+    "message": "チャイナドレス",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.chineseCostume": {
+    "message": "中国の衣装",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.chineseDress": {
+    "message": "中国の服",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.wuxia": {
+    "message": "武侠",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.chinesePhoenix": {
+    "message": "鳳凰",
+    "description": "画像を説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.kungfu": {
+    "message": "功夫",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.kunquOpera": {
+    "message": "昆曲",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.cloisonne": {
+    "message": "景泰蓝",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.porcelain": {
+    "message": "瓷器",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.embroidered": {
+    "message": "刺繍",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.jade": {
+    "message": "玉石",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.chinesePavilion": {
+    "message": "中国亭台",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.plumFlower": {
+    "message": "梅花",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.forbiddenCity": {
+    "message": "紫禁城",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.peony": {
+    "message": "牡丹",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.unrealEngine": {
+    "message": "虚幻引擎",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.octaneRender": {
+    "message": "Octane渲染",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.maxonCinema4D": {
+    "message": "Maxon Cinema 4D",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.quixelMegascansRender": {
+    "message": "Quixel Megascans渲染",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.coronaRender": {
+    "message": "Corona渲染",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.vRay": {
+    "message": "V-ray",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.architecturalVisualisation": {
+    "message": "建築可視化",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.dramaticContrast": {
+    "message": "ドラマティックコントラスト",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.goldAndBlackTone": {
+    "message": "金色と黒色のトーン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.whiteAndPinkTone": {
+    "message": "白色とピンク色のトーン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.redAndBlackTone": {
+    "message": "赤色と黒色のトーン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.neonShades": {
+    "message": "ネオン色調",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.richColor": {
+    "message": "豊かな色彩",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.monotone": {
+    "message": "モノトーン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.theLowPurityTone": {
+    "message": "低純度トーン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "styleTag.theHighPurityTone": {
+    "message": "高純度トーン",
+    "description": "画像のスタイルを説明し生成するためのスタイルワードで、生成される画像はこのタグのスタイルを含む必要があります。"
+  },
+  "button.low": {
+    "message": "普通",
+    "description": "ボタンのテキストで、'低'画像品質を示します"
+  },
+  "button.uploadImageUrl": {
+    "message": "画像をアップロード",
+    "description": "画像をアップロードするためのボタンのテキスト"
+  },
+  "button.extend": {
+    "message": "拡張",
+    "description": "ビデオを拡張することを示すボタンのテキスト"
+  },
+  "button.medium": {
+    "message": "清晰",
+    "description": "ボタンのテキストで、'中'画像品質を示します"
+  },
+  "button.high": {
+    "message": "高清",
+    "description": "ボタンのテキストで、'高'画像品質を示します"
+  },
+  "button.buyMore": {
+    "message": "もっと購入",
+    "description": "ユーザーがより多くのポイントを購入できるようにするボタンのテキスト"
+  },
+  "button.select": {
+    "message": "選択",
+    "description": "ボタンのテキストで、ユーザーがオプションを選択できるようにします"
+  },
+  "button.uploadReferences": {
+    "message": "アップロード",
+    "description": "ボタンのテキストで、ユーザーが参照をアップロードできるようにします"
+  },
+  "button.success": {
+    "message": "成功",
+    "description": "ボタンのテキストで、操作が成功したことを示します"
+  },
+  "button.generating": {
+    "message": "生成中",
+    "description": "ボタンのテキストで、操作が進行中であることを示します"
+  },
+  "button.failed": {
+    "message": "失敗",
+    "description": "ボタンのテキストで、操作が失敗したことを示します"
+  },
+  "button.download": {
+    "message": "ダウンロード",
+    "description": "ボタンのテキストで、ユーザーが結果をダウンロードできるようにします"
+  },
+  "button.fast": {
+    "message": "高速モード",
+    "description": "ボタンのテキストで、ユーザーが'高速モード'を設定して画像を生成できるようにします"
+  },
+  "button.relax": {
+    "message": "慢速モード",
+    "description": "ボタンのテキストで、ユーザーが'慢速モード'を設定して画像を生成できるようにします"
+  },
+  "button.turbo": {
+    "message": "超高速モード",
+    "description": "ボタンのテキストで、ユーザーが'超高速モード'を設定して画像を生成できるようにします"
+  },
+  "button.more": {
+    "message": "もっと見る",
+    "description": "ボタンのテキストで、ユーザーがさらに多くのオプションを表示できるようにします"
+  },
+  "button.generate": {
+    "message": "生成",
+    "description": "ボタンのテキストで、ユーザーが画像を生成できるようにします"
+  },
+  "button.history": {
+    "message": "履歴",
+    "description": "ボタンのテキストで、ユーザーが生成した画像の履歴を表示できるようにします"
+  },
+  "button.generateNew": {
+    "message": "新しい画像を生成",
+    "description": "ボタンのテキストで、ユーザーが新しい画像を描画できるようにします"
+  },
+  "field.taskId": {
+    "message": "タスクID",
+    "description": "タスクID"
+  },
+  "field.imageId": {
+    "message": "画像ID",
+    "description": "画像ID"
+  },
+  "field.videoId": {
+    "message": "動画ID",
+    "description": "動画ID"
+  },
+  "field.finalPrompt": {
+    "message": "最終プロンプト",
+    "description": "画像生成に使用される最終的な描画プロンプト"
+  },
+  "field.elements": {
+    "message": "スタイル",
+    "description": "画像生成に使用される描画スタイル"
+  },
+  "field.failureReason": {
+    "message": "失敗理由",
+    "description": "失敗理由"
+  },
+  "field.traceId": {
+    "message": "トレースID",
+    "description": "生成画像リクエストを追跡するためのトレースID、翻訳せずに'トレースID'のままにします"
+  },
+  "description.model": {
+    "message": "生成する画像のモデルを選択します。一般的なモデルはほとんどのシーンに適しており、Nijiはアニメスタイルに適しています。",
+    "description": "モデルパラメータの説明"
+  },
+  "description.loop": {
+    "message": "生成する動画にループを有効にします。",
+    "description": "パラメータ'loop'の説明"
+  },
+  "description.aspect": {
+    "message": "--aspect、生成する画像のアスペクト比を変更します。デフォルト値はモデルとモードによって異なります。",
+    "description": "アスペクト比パラメータの説明"
+  },
+  "description.elements": {
+    "message": "生成する画像のスタイル要素を選択します。",
+    "description": "要素パラメータの説明"
+  },
+  "description.chaos": {
+    "message": "--chaos、生成する画像の変化の程度を調整します。数字が大きいほど、生成される画像はよりユニークで予測不可能になります。範囲は0-100で、デフォルトは1です。",
+    "description": "混乱パラメータの説明"
+  },
+  "description.fast": {
+    "message": "現在の設定を無視し、'高速モード'で単一の生成タスクを実行します。デフォルト値はありません。",
+    "description": "高速パラメータの説明"
+  },
+  "description.iw": {
+    "message": "--iw、生成プロセスにおける画像プロンプトの重要性をテキストプロンプトに対して設定します。範囲は0-2で、デフォルトは1です。",
+    "description": "iwパラメータの説明"
+  },
+  "description.no": {
+    "message": "--no、生成システムに特定の要素を排除するよう指示します。例えば、'--no plants'は植物のない画像を生成しようとします。デフォルト値はありません。",
+    "description": "排除パラメータの説明、'排除'に翻訳します"
+  },
+  "description.quality": {
+    "message": "--quality、生成する画像の品質とレンダリング時間を設定します。範囲は.25、.5、または1で、デフォルトは1です。",
+    "description": "品質パラメータの説明"
+  },
+  "description.random": {
+    "message": "プロンプトにランダムな基本スタイルコードを追加します。'--style random-16'、'--style random-64'、または'--style random-128'を使用して異なる長さのランダムスタイル効果を得ることができます。デフォルト値はありません。",
+    "description": "ランダムパラメータの説明"
+  },
+  "description.relax": {
+    "message": "現在の設定を上書きし、'慢速モード'で単一のタスクを実行します。デフォルト値はありません。",
+    "description": "リラックスパラメータの説明"
+  },
+  "description.repeat": {
+    "message": "--repeat、1つのプロンプトから複数のタスクを作成します。範囲は1-40で、デフォルトは1です。",
+    "description": "繰り返しパラメータの説明"
+  },
+  "description.seed": {
+    "message": "--seed、生成する画像の初期視覚ノイズを設定します。範囲は0-4294967295で、デフォルトはランダム生成です。",
+    "description": "シードパラメータの説明"
+  },
+  "description.stop": {
+    "message": "--stop、生成プロセスの任意の段階でタスクを停止します。範囲は10-100で、デフォルトは100（すなわち完全生成）です。",
+    "description": "停止パラメータの説明"
+  },
+  "description.style": {
+    "message": "--style、MidjourneyまたはNijiモデルの異なるバージョンやスタイルの間で切り替えます。例：raw、cute、expressive、original、scenic。デフォルト値はモデルとモードによって異なります。",
+    "description": "スタイルパラメータの説明"
+  },
+  "description.stylize": {
+    "message": "--stylize、生成タスクに適用されるMidjourneyのデフォルトの美的スタイルの強度を調整します。範囲は0-1000で、デフォルトは100です。",
+    "description": "美化パラメータの説明"
+  },
+  "description.tile": {
+    "message": "--tile、シームレスなタイルを作成するために使用できる画像を生成します。デフォルト値はありません。",
+    "description": "タイルパラメータの説明"
+  },
+  "description.turbo": {
+    "message": "現在の設定を上書きし、'ターボモード'で単一のタスクを実行します。デフォルト値はありません。",
+    "description": "ターボパラメータの説明"
+  },
+  "description.weird": {
+    "message": "--weird、実験的な性質を持つ異常な美的スタイルを探求します。範囲は0-3000で、デフォルトは0です。",
+    "description": "奇妙なパラメータの説明"
+  },
+  "description.imageUrl": {
+    "message": "ビデオを作成するタスクでは、画像をアップロードする必要があります。",
+    "description": "パラメータ'imageUrl'の説明"
+  },
+  "description.endImageUrl": {
+    "message": "ビデオを作成するタスクでは、生成される最後のフレームとして画像を指定できます。",
+    "description": "パラメータ'endImageUrl'の説明"
+  },
+  "description.imageUrl2": {
+    "message": "画像を説明するタスクでは、画像をアップロードする必要があります。",
+    "description": "パラメータ'imageUrl'の説明"
+  },
+  "description.translation": {
+    "message": "生成プロセス中に自動翻訳を有効にします。中国語以外のコンテンツはMidjourneyの英語入力に自動翻訳されます。",
+    "description": "翻訳パラメータの説明"
+  },
+  "description.imageWeight": {
+    "message": "--iw、画像プロンプトのテキストプロンプトに対する重みを調整します。範囲は0-2で、デフォルトは1です。",
+    "description": "画像重みパラメータの説明"
+  },
+  "description.niji": {
+    "message": "--nijiを有効にすると、生成される画像はNijiモデルを使用し、アニメスタイルの画像が生成されます。",
+    "description": "nijiパラメータの説明"
+  },
+  "description.uploadReferences": {
+    "message": "生成の参考として画像をアップロードします。最大5枚の画像をサポートしています。1枚以上の画像をアップロードすると、自動的に統合されます。",
+    "description": "アップロード参照パラメータの説明"
+  },
+  "description.raw": {
+    "message": "--rawを有効にすると、生成される画像はMidjourneyモデルを使用し、オリジナルスタイルの画像が生成されます。",
+    "description": "オリジナルパラメータの説明"
+  },
+  "description.prompt": {
+    "message": "コマンドを入力します。追加のパラメータを追加すると、それらはデフォルトのプリセットパラメータを上書きします。例えば、'--stylize 200'を追加すると、最終コマンドは'--stylize 200'を使用します。",
+    "description": "プロンプトフィールドの説明"
+  },
+  "action.generate": {
+    "message": "このボタンをクリックして画像の生成を開始します。",
+    "description": "生成ボタンの説明"
+  },
+  "action.upscale1": {
+    "message": "最初の画像を拡大します。",
+    "description": "upscale1ボタンの説明"
+  },
+  "action.upscale2": {
+    "message": "2番目の画像を拡大します。",
+    "description": "upscale2ボタンの説明"
+  },
+  "action.upscale3": {
+    "message": "3番目の画像を拡大します。",
+    "description": "upscale3ボタンの説明"
+  },
+  "action.upscale4": {
+    "message": "4番目の画像を拡大します。",
+    "description": "upscale4ボタンの説明"
+  },
+  "action.variation1": {
+    "message": "最初の画像のバリエーションを調整します。",
+    "description": "variation1ボタンの説明"
+  },
+  "action.variation2": {
+    "message": "2番目の画像のバリエーションを調整します。",
+    "description": "variation2ボタンの説明"
+  },
+  "action.variation3": {
+    "message": "3番目の画像のバリエーションを調整します。",
+    "description": "variation3ボタンの説明"
+  },
+  "action.variation4": {
+    "message": "4番目の画像のバリエーションを調整します。",
+    "description": "variation4ボタンの説明"
+  },
+  "action.reroll": {
+    "message": "再生成します。",
+    "description": "rerollボタンの説明"
+  },
+  "action.variation_strong": {
+    "message": "バリエーション（強い）",
+    "description": "高バリエーションボタンの説明"
+  },
+  "action.variation_subtle": {
+    "message": "バリエーション（微妙）",
+    "description": "低バリエーションボタンの説明"
+  },
+  "action.upscale_creative": {
+    "message": "拡大（クリエイティブ）",
+    "description": "高バリエーションボタンの説明"
+  },
+  "action.upscale_subtle": {
+    "message": "拡大（微妙）",
+    "description": "低バリエーションボタンの説明"
+  },
+  "action.redo_upscale_creative": {
+    "message": "再拡大（クリエイティブ）",
+    "description": "高バリエーションボタンの説明"
+  },
+  "action.redo_upscale_subtle": {
+    "message": "再拡大（微妙）",
+    "description": "低バリエーションボタンの説明"
+  },
+  "action.zoom_out_2x": {
+    "message": "2倍縮小",
+    "description": "2倍縮小ボタンの説明"
+  },
+  "action.zoom_out_1_5x": {
+    "message": "1.5倍縮小",
+    "description": "1.5倍縮小ボタンの説明"
+  },
+  "action.square": {
+    "message": "正方形",
+    "description": "正方形ボタンの説明"
+  },
+  "action.pan_left": {
+    "message": "左にパンします。",
+    "description": "左にパンボタンの説明"
+  },
+  "action.pan_up": {
+    "message": "上にパンします。",
+    "description": "上にパンボタンの説明"
+  },
+  "action.pan_down": {
+    "message": "下にパンします。",
+    "description": "下にパンボタンの説明"
+  },
+  "action.pan_right": {
+    "message": "右にパンします。",
+    "description": "右にパンボタンの説明"
+  },
+  "action.zoom_in_2x": {
+    "message": "2倍ズーム",
+    "description": "2倍ズームボタンの説明"
+  },
+  "action.zoom_in_1_5x": {
+    "message": "1.5倍ズーム",
+    "description": "1.5倍ズームボタンの説明"
+  },
+  "action.upscale_2x": {
+    "message": "2倍拡大",
+    "description": "2倍拡大ボタンの説明"
+  },
+  "action.upscale_4x": {
+    "message": "4倍拡大",
+    "description": "4倍拡大ボタンの説明"
+  },
+  "action.redo_upscale_2x": {
+    "message": "2倍拡大をやり直す",
+    "description": "2倍拡大をやり直すボタンの説明"
+  },
+  "action.redo_upscale_4x": {
+    "message": "4倍拡大をやり直す",
+    "description": "4倍拡大をやり直すボタンの説明"
+  },
+  "message.imageUrlRequired": {
+    "message": "画像をアップロードしてください",
+    "description": "最初のフレーム画像が欠落しているときのエラーメッセージ"
+  },
+  "message.promptPlaceholder": {
+    "message": "生成したい画像や動画の説明を入力してください。例：かわいい猫。追加のパラメータはデフォルトのプリセットパラメータを上書きします。",
+    "description": "プロンプトフィールドのプレースホルダーテキスト"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "最大5枚の画像しかアップロードできません",
+    "description": "アップロードした画像の数が制限を超えたときのエラーメッセージ"
+  },
+  "message.uploadReferencesSuccess": {
+    "message": "画像のアップロードに成功しました",
+    "description": "画像のアップロードに成功したときの成功メッセージ"
+  },
+  "message.uploadReferencesError": {
+    "message": "画像のアップロードに失敗しました。後で再試行してください",
+    "description": "画像のアップロードに失敗したときのエラーメッセージ"
+  },
+  "message.startingTask": {
+    "message": "タスクを開始しています...",
+    "description": "描画タスクが開始されるときのメッセージ"
+  },
+  "message.startTaskSuccess": {
+    "message": "描画タスクの開始に成功しました",
+    "description": "描画タスクの開始に成功したときの成功メッセージ"
+  },
+  "message.startVideosTaskSuccess": {
+    "message": "動画生成タスクの開始に成功しました",
+    "description": "動画生成タスクの開始に成功したときの成功メッセージ"
+  },
+  "message.startDescribeTaskSuccess": {
+    "message": "画像説明生成タスクの開始に成功しました",
+    "description": "画像説明生成タスクの開始に成功したときの成功メッセージ"
+  },
+  "message.promptRequired": {
+    "message": "プロンプトを入力してください",
+    "description": "プロンプトが欠落しているときのエラーメッセージ"
+  },
+  "message.startTaskFailed": {
+    "message": "描画タスクを開始できませんでした",
+    "description": "描画タスクを開始できなかったときのエラーメッセージ"
+  },
+  "message.startVideosTaskFailed": {
+    "message": "動画生成タスクを開始できませんでした",
+    "description": "動画生成タスクを開始できなかったときのエラーメッセージ"
+  },
+  "message.startDescribeTaskFailed": {
+    "message": "画像説明生成タスクを開始できませんでした",
+    "description": "画像説明生成タスクを開始できなかったときのエラーメッセージ"
+  },
+  "message.generating": {
+    "message": "生成中...",
+    "description": "画像生成中のメッセージ"
+  },
+  "message.uploadStartImageExceed": {
+    "message": "最初のフレーム画像のアップロード数が制限を超えました",
+    "description": "最初のフレーム画像のアップロード数が制限を超えたときのエラーメッセージ"
+  },
+  "message.uploadEndImageExceed": {
+    "message": "最後のフレーム画像のアップロード数が制限を超えました",
+    "description": "最後のフレーム画像のアップロード数が制限を超えたときのエラーメッセージ"
+  },
+  "message.uploadStartImageError": {
+    "message": "最初のフレーム画像のアップロードに失敗しました",
+    "description": "最初のフレーム画像のアップロードに失敗したときのエラーメッセージ"
+  },
+  "message.uploadEndImageError": {
+    "message": "最後のフレーム画像のアップロードに失敗しました",
+    "description": "最後のフレーム画像のアップロードに失敗したときのエラーメッセージ"
+  },
+  "message.noOperations": {
+    "message": "利用可能な操作はありません",
+    "description": "利用可能な操作がないときのメッセージ"
+  },
+  "message.noTasks": {
+    "message": "履歴タスクがありません。新しいタスクを開始してください",
+    "description": "履歴タスクがないときのメッセージ"
+  },
+  "message.usedUp": {
+    "message": "ポイントが使い切れました。追加のポイントを購入して続行してください",
+    "description": "使い切れたときのメッセージ"
+  },
+  "message.operation": {
+    "message": "設定オプション",
+    "description": "設定オプションの詳細"
+  },
+  "model.general": {
+    "message": "一般",
+    "description": "一般的な画像生成に使用されるモデル名"
+  },
+  "model.niji": {
+    "message": "Niji",
+    "description": "アニメスタイルの画像生成に使用されるモデル名。翻訳せずに'Niji'のままにしてください"
+  },
+  "tab.images": {
+    "message": "画像生成",
+    "description": "画像生成の名称"
+  },
+  "tab.videos": {
+    "message": "動画生成",
+    "description": "動画生成の名称"
+  },
+  "tab.describe": {
+    "message": "画像説明",
+    "description": "画像説明の名称"
+  },
+  "name.referenceImage": {
+    "message": "参考画像",
+    "description": "参考画像の名称"
+  },
+  "name.resolution": {
+    "message": "動画品質",
+    "description": "生成する動画の品質"
+  },
+  "name.extend": {
+    "message": "拡張された動画の元",
+    "description": "参考画像の名称"
+  },
+  "name.imageUrl": {
+    "message": "最初のフレーム画像",
+    "description": "最初のフレーム画像の名称"
+  },
+  "name.endImageUrl": {
+    "message": "最後のフレーム画像",
+    "description": "最後のフレーム画像の名称"
+  },
+  "name.imageUrl2": {
+    "message": "画像",
+    "description": "画像の名称"
+  },
+  "name.isVideos": {
+    "message": "動画生成",
+    "description": "動画生成のスイッチ"
+  },
+  "name.midjourneyBot": {
+    "message": "Midjourney Bot",
+    "description": "Midjourneyモデルの名称"
+  },
+  "name.model": {
+    "message": "モデル",
+    "description": "モデル名。モデルは機械学習で画像を生成するための用語"
+  },
+  "name.aspect": {
+    "message": "アスペクト比",
+    "description": "アスペクト比パラメータの名前"
+  },
+  "name.ratio": {
+    "message": "比率",
+    "description": "比率パラメータの名前"
+  },
+  "name.chaos": {
+    "message": "混沌度",
+    "description": "混沌度パラメータの名前、翻訳は'混沌度'"
+  },
+  "name.fast": {
+    "message": "高速",
+    "description": "高速モードの名前、画像を迅速に生成するための翻訳は'高速モード'"
+  },
+  "name.nijiStyle": {
+    "message": "Niji",
+    "description": "nijiStyleパラメータの名前、翻訳しないで'Niji'のままにしてください"
+  },
+  "name.version": {
+    "message": "バージョン",
+    "description": "バージョンパラメータの名前"
+  },
+  "name.imageWeight": {
+    "message": "画像の重み",
+    "description": "画像の重みパラメータの名前"
+  },
+  "name.no": {
+    "message": "除外",
+    "description": "除外パラメータの名前、特定の要素を除外するための翻訳は'除外'"
+  },
+  "name.quality": {
+    "message": "画質",
+    "description": "画質パラメータの名前、生成される画像の品質を設定するため"
+  },
+  "name.mode": {
+    "message": "速度",
+    "description": "速度パラメータの名前、生成される画像の速度を設定するため"
+  },
+  "name.random": {
+    "message": "ランダム",
+    "description": "ランダムパラメータの名前、ランダムなスタイル効果を追加するため"
+  },
+  "name.relax": {
+    "message": "スローモード",
+    "description": "リラックスモードの名前、'スローモード'で画像を生成するための翻訳は'スローモード'"
+  },
+  "name.repeat": {
+    "message": "繰り返し",
+    "description": "繰り返しパラメータの名前、1つのプロンプトから複数のタスクを作成するため"
+  },
+  "name.seed": {
+    "message": "シード",
+    "description": "シードパラメータの名前、初期視覚ノイズを設定するため"
+  },
+  "name.stop": {
+    "message": "停止",
+    "description": "停止パラメータの名前、任意の段階でタスクを停止するため"
+  },
+  "name.style": {
+    "message": "スタイル",
+    "description": "スタイルパラメータの名前、異なるバージョンやスタイルのモデル間で切り替えるため"
+  },
+  "name.stylize": {
+    "message": "スタイル化",
+    "description": "スタイル化パラメータの名前、デフォルトの美的スタイルの強度を調整するため"
+  },
+  "name.tile": {
+    "message": "タイル",
+    "description": "タイルパラメータの名前、タイル可能な画像を生成するため"
+  },
+  "name.turbo": {
+    "message": "超高速",
+    "description": "超高速モードの名前、'超高速'で画像を生成するための翻訳は'超高速モード'"
+  },
+  "name.weird": {
+    "message": "奇妙度",
+    "description": "奇妙度パラメータの名前、珍しい美的スタイルを探求するための翻訳は'奇妙度'"
+  },
+  "name.translation": {
+    "message": "翻訳",
+    "description": "翻訳パラメータの名前、生成プロセス中に自動翻訳を有効にするため"
+  },
+  "name.advanced": {
+    "message": "高度",
+    "description": "高度モードの名前、高度モードを有効にするため"
+  },
+  "name.loop": {
+    "message": "ビデオループ再生",
+    "description": "生成するビデオの高度な設定"
+  },
+  "name.niji": {
+    "message": "Niji",
+    "description": "nijiパラメータの名前、Nijiモデルを有効にするため、翻訳しないで'Niji'のままにしてください"
+  },
+  "name.ignore": {
+    "message": "無視",
+    "description": "無視パラメータの名前、特定の要素を無視するため"
+  },
+  "name.prompt": {
+    "message": "プロンプト",
+    "description": "プロンプトパラメータの名前、描画指示を入力するため"
+  },
+  "name.raw": {
+    "message": "生",
+    "description": "生パラメータの名前、Midjourneyモデルを有効にするため"
+  },
+  "placeholder.prompt": {
+    "message": "生成したい画像やビデオを説明する文を入力してください。例：かわいい猫。追加のパラメータはデフォルトのプリセットパラメータを上書きします。",
+    "description": "プロンプトフィールドのプレースホルダーテキスト"
+  },
+  "placeholder.ignore": {
+    "message": "無視する要素を入力してください。例えば、画面に車が表示されないようにしたい場合は'車'と入力します。",
+    "description": "無視フィールドのプレースホルダーテキスト"
+  },
+  "placeholder.select": {
+    "message": "選択",
+    "description": "選択フィールドのプレースホルダーテキスト"
+  },
+  "status.pending": {
+    "message": "待機中",
+    "description": "タスクのある種の状態 - まだ開始されていない"
+  },
+  "status.describePending": {
+    "message": "画像の説明を取得中",
+    "description": "タスクのある種の状態 - まだ開始されていない"
+  },
+  "status.describeComplete": {
+    "message": "画像の説明取得完了",
+    "description": "タスクのある種の状態 - まだ開始されていない"
+  }
+}

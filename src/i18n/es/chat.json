@@ -1,0 +1,418 @@
+{
+  "button.thinkDeeper": {
+    "message": "Pensar más profundamente",
+    "description": "Botón para pensar más profundamente"
+  },
+  "button.deepsearch": {
+    "message": "Búsqueda profunda",
+    "description": "Botón para búsqueda profunda"
+  },
+  "button.search": {
+    "message": "Buscar",
+    "description": "Botón para buscar"
+  },
+  "button.edit": {
+    "message": "Editar mensaje",
+    "description": "Editar el mensaje enviado"
+  },
+  "modelGroup.chatgpt": {
+    "message": "ChatGPT",
+    "description": "Nombre del modelo del servicio, es decir, GPT"
+  },
+  "modelGroup.chatgptDescription": {
+    "message": "Modelo de IA desarrollado por OpenAI",
+    "description": "Descripción del modelo ChatGPT"
+  },
+  "modelGroup.deepseek": {
+    "message": "DeepSeek",
+    "description": "Nombre del modelo del servicio, es decir, DeepSeek"
+  },
+  "modelGroup.deepseekDescription": {
+    "message": "Modelo de IA desarrollado por DeepSeek",
+    "description": "Descripción del modelo DeepSeek"
+  },
+  "modelGroup.grok": {
+    "message": "Grok",
+    "description": "Nombre del modelo del servicio, es decir, Grok"
+  },
+  "modelGroup.grokDescription": {
+    "message": "Modelo de IA desarrollado por xAI",
+    "description": "Descripción del modelo Grok3"
+  },
+  "model.5All": {
+    "message": "gpt-5",
+    "description": "Nombre del modelo del servicio, es decir, GPT 5 All"
+  },
+  "model.5AllDescription": {
+    "message": "El modelo más avanzado actualmente",
+    "description": "Descripción del modelo GPT 5"
+  },
+  "model.5": {
+    "message": "gpt-5",
+    "description": "Nombre del modelo del servicio, es decir, GPT 5"
+  },
+  "model.5Description": {
+    "message": "El modelo más avanzado actualmente",
+    "description": "Descripción del modelo GPT 5"
+  },
+  "model.5Mini": {
+    "message": "gpt-5-mini",
+    "description": "Nombre del modelo del servicio, es decir, GPT 5 Mini"
+  },
+  "model.5MiniDescription": {
+    "message": "Modelo GPT 5 más rápido y ligero",
+    "description": "Descripción del modelo GPT 5 Mini"
+  },
+  "model.4O": {
+    "message": "gpt-4o",
+    "description": "Nombre del modelo del servicio, es decir, GPT 4.0 visual"
+  },
+  "model.4OMini": {
+    "message": "gpt-4o-mini",
+    "description": "Nombre del modelo del servicio, es decir, GPT 4.0 Mini"
+  },
+  "model.4OMiniDescription": {
+    "message": "Modelo más ligero y rápido",
+    "description": "Descripción del modelo 4.0 Mini"
+  },
+  "model.4OImage": {
+    "message": "gpt-4o-image",
+    "description": "Nombre del modelo del servicio, es decir, GPT 4.0 visual"
+  },
+  "model.4OImageDescription": {
+    "message": "Soporte para generación de imágenes",
+    "description": "Descripción del modelo 4.0 visual"
+  },
+  "model.4ODescription": {
+    "message": "Adecuado para la mayoría de las tareas",
+    "description": "Descripción del modelo 4.0 visual"
+  },
+  "model.4OAll": {
+    "message": "gpt-4o",
+    "description": "Nombre del modelo del servicio, es decir, GPT 4O All"
+  },
+  "model.4OAllDescription": {
+    "message": "Modelo versátil",
+    "description": "Descripción del modelo 4O versátil"
+  },
+  "model.4All": {
+    "message": "gpt-4-all",
+    "description": "Nombre del modelo del servicio, es decir, GPT 4.0 All"
+  },
+  "model.4AllDescription": {
+    "message": "Modelo versátil",
+    "description": "Descripción del modelo 4.0 versátil"
+  },
+  "model.deepseekChat": {
+    "message": "Estándar 3.0",
+    "description": "Nombre del modelo del servicio, es decir, DeepSeek chat"
+  },
+  "model.deepseekChat32": {
+    "message": "Estándar 3.2",
+    "description": "Nombre del modelo del servicio, es decir, DeepSeek chat"
+  },
+  "model.deepseekChatDescription": {
+    "message": "Adecuado para tareas diarias",
+    "description": "Descripción del modelo de chat DeepSeek"
+  },
+  "model.deepseekChat32Description": {
+    "message": "Adecuado para tareas multimodales",
+    "description": "Descripción del modelo de chat DeepSeek"
+  },
+  "model.deepseekReasoner": {
+    "message": "R1 Inferencia",
+    "description": "Nombre del modelo del servicio, es decir, DeepSeek inferencia"
+  },
+  "model.deepseekReasonerDescription": {
+    "message": "Adecuado para inferencias y problemas de pensamiento profundo",
+    "description": "Descripción del modelo de inferencia DeepSeek"
+  },
+  "model.grok4": {
+    "message": "grok-4",
+    "description": "Nombre del modelo del servicio"
+  },
+  "model.grok4Description": {
+    "message": "Modelo más avanzado",
+    "description": "Descripción del modelo Grok4"
+  },
+  "model.grok3": {
+    "message": "grok-3",
+    "description": "Nombre del modelo del servicio"
+  },
+  "model.grok3Description": {
+    "message": "Adecuado para la mayoría de las tareas",
+    "description": "Descripción del modelo Grok3"
+  },
+  "model.grok3Reasoner": {
+    "message": "grok-3 Inferencia",
+    "description": "Nombre del modelo del servicio, es decir, Grok3 inferencia"
+  },
+  "model.grok3ReasonerDescription": {
+    "message": "Adecuado para inferencias y problemas de pensamiento profundo",
+    "description": "Descripción del modelo de inferencia Grok3"
+  },
+  "model.grok3Deepsearch": {
+    "message": "grok-3 Búsqueda profunda",
+    "description": "Nombre del modelo del servicio, es decir, Grok3 búsqueda profunda"
+  },
+  "model.grok3DeepsearchDescription": {
+    "message": "Adecuado para investigaciones profundas y problemas complejos",
+    "description": "Descripción del modelo de búsqueda profunda Grok3"
+  },
+  "model.o1": {
+    "message": "o1",
+    "description": "Nombre del modelo del servicio, es decir, O1"
+  },
+  "model.o1Description": {
+    "message": "Adecuado para tareas de inferencia más avanzadas",
+    "description": "Descripción del modelo O1"
+  },
+  "model.o1Mini": {
+    "message": "ChatGPT - Inferencia o1-mini",
+    "description": "Nombre del modelo del servicio, es decir, O1-Mini"
+  },
+  "model.o1MiniDescription": {
+    "message": "Realiza tareas de inferencia más rápido.",
+    "description": "Descripción del modelo O1-Mini"
+  },
+  "model.o3": {
+    "message": "o3",
+    "description": "Nombre del modelo del servicio, es decir, O3"
+  },
+  "model.o3Description": {
+    "message": "Adecuado para tareas de inferencia más avanzadas",
+    "description": "Descripción del modelo O3"
+  },
+  "model.o4Mini": {
+    "message": "o4-mini",
+    "description": "Nombre del modelo del servicio, es decir, O4-Mini"
+  },
+  "model.o4MiniDescription": {
+    "message": "Especializado en codificación y razonamiento visual",
+    "description": "Descripción del modelo O4"
+  },
+  "message.startNewChat": {
+    "message": "Iniciar nueva conversación",
+    "description": "Mensaje en la página web que indica al usuario que inicie una nueva conversación"
+  },
+  "message.uploadFile": {
+    "message": "Subir archivo",
+    "description": "Mensaje en la página web que indica al usuario que suba un archivo"
+  },
+  "message.noToken": {
+    "message": "Por favor, solicite el servicio correspondiente primero",
+    "description": "Mensaje en la página web que indica al usuario que debe solicitar el servicio correspondiente primero"
+  },
+  "message.newMessagePlaceholder": {
+    "message": "Por favor, ingrese su pregunta...",
+    "description": "Marcador de posición en la página web que indica al usuario que ingrese una pregunta"
+  },
+  "message.noInput": {
+    "message": "La pregunta no puede estar vacía",
+    "description": "Mensaje en la página web que indica al usuario que la pregunta no puede estar vacía"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "Solo se puede subir 1 archivo como máximo",
+    "description": "Mensaje en la página web que indica al usuario que solo se puede subir 1 archivo como máximo"
+  },
+  "message.uploadReferencesError": {
+    "message": "Error al subir el archivo, por favor intente de nuevo más tarde",
+    "description": "Mensaje en la página web que indica al usuario que hubo un error al subir el archivo, por favor intente de nuevo más tarde"
+  },
+  "message.notApplied": {
+    "message": "No ha solicitado este servicio, por favor solicítelo primero",
+    "description": "Mensaje en la página web que indica al usuario que no ha solicitado este servicio, por favor solicítelo primero"
+  },
+  "message.tryForFree": {
+    "message": "Prueba gratuita",
+    "description": "Mensaje en la página web que indica al usuario que puede probar de forma gratuita"
+  },
+  "message.question1": {
+    "message": "Crear un plan de entrenamiento",
+    "description": "Ejemplo de pregunta para iniciar una conversación, pidiendo al usuario que escriba un código JavaScript que imprima 'Hello World'"
+  },
+  "message.question2": {
+    "message": "Hacer una página web personal",
+    "description": "Ejemplo de pregunta para iniciar una conversación, pidiendo al usuario que escriba un correo electrónico a Mike informándole que se acaba de mudar"
+  },
+  "message.question3": {
+    "message": "Diseñar un juego de programación interesante",
+    "description": "Ejemplo de pregunta para iniciar una conversación, pidiendo al usuario que explique los principios básicos de la computación cuántica en un lenguaje sencillo"
+  },
+  "message.question4": {
+    "message": "Experimentar Seúl como un local",
+    "description": "Ejemplo de pregunta para iniciar una conversación, pidiendo al usuario que explique el impacto de la realidad virtual en la creación artística"
+  },
+  "message.question5": {
+    "message": "¿Cuál es mayor, 9.8 o 9.11?",
+    "description": "Ejemplo de pregunta para iniciar una conversación, pidiendo comparar el tamaño de dos números"
+  },
+  "message.question6": {
+    "message": "¿Qué impacto tiene la IA en el futuro?",
+    "description": "Ejemplo de pregunta para iniciar una conversación, preguntando sobre el impacto de la IA en el futuro"
+  },
+  "message.question7": {
+    "message": "¿Cómo mejorar la eficiencia del aprendizaje?",
+    "description": "Ejemplo de pregunta para iniciar una conversación, preguntando cómo mejorar la propia eficiencia de aprendizaje"
+  },
+  "message.question8": {
+    "message": "¿Cómo mejorar la concentración?",
+    "description": "Ejemplo de pregunta para iniciar una conversación, preguntando cómo mejorar la propia concentración"
+  },
+  "message.errorApiError": {
+    "message": "Error en la respuesta, por favor intente de nuevo más tarde",
+    "description": "Mensaje en la página web que indica al usuario que hubo un error en la respuesta, por favor intente de nuevo más tarde"
+  },
+  "message.errorBadRequest": {
+    "message": "El contenido de la solicitud no es válido, por favor reformule su pregunta",
+    "description": "Mensaje en la página web que indica al usuario que el contenido de la solicitud no es válido, por favor reformule su pregunta"
+  },
+  "message.errorNoConversation": {
+    "message": "La conversación no existe o ha expirado, por favor inicie una nueva conversación",
+    "description": "Mensaje en la página web que indica al usuario que la conversación no existe o ha expirado, por favor inicie una nueva conversación"
+  },
+  "message.errorContentTooLarge": {
+    "message": "El contenido de la pregunta es demasiado largo, por favor acórtelo y vuelva a intentarlo",
+    "description": "Mensaje en la página web que indica al usuario que el contenido de la pregunta es demasiado largo, por favor acórtelo y vuelva a intentarlo"
+  },
+  "message.errorTooManyRequests": {
+    "message": "Sus acciones son demasiado frecuentes, por favor intente de nuevo más tarde",
+    "description": "Mensaje en la página web que indica al usuario que sus acciones son demasiado frecuentes, por favor intente de nuevo más tarde"
+  },
+  "message.errorBusy": {
+    "message": "El servidor está ocupado, por favor intente de nuevo más tarde",
+    "description": "Mensaje en la página web que indica al usuario que el servidor está ocupado, por favor intente de nuevo más tarde"
+  },
+  "message.errorUsedUp": {
+    "message": "Ha agotado el número de usos de su paquete, por favor compre más usos para continuar",
+    "description": "Mensaje en la página web que indica al usuario que ha agotado el número de usos de su paquete, por favor compre más usos para continuar"
+  },
+  "message.errorUnknown": {
+    "message": "Se ha producido un error desconocido en el servidor, por favor intente de nuevo más tarde o contacte con el servicio de atención al cliente",
+    "description": "Mensaje en la página web que indica al usuario que se ha producido un error desconocido en el servidor, por favor intente de nuevo más tarde o contacte con el servicio de atención al cliente"
+  },
+  "message.errorTimeout": {
+    "message": "Se ha agotado el tiempo de respuesta, por favor intente de nuevo más tarde",
+    "description": "Mensaje en la página web que indica al usuario que se ha agotado el tiempo de respuesta, por favor intente de nuevo más tarde"
+  },
+  "message.errorNotApplied": {
+    "message": "No ha solicitado este servicio, por favor solicítelo antes de continuar con la pregunta",
+    "description": "Mensaje en la página web que indica al usuario que no ha solicitado este servicio, por favor solicítelo antes de continuar con la pregunta"
+  },
+  "message.confirmDelete": {
+    "message": "Confirmar eliminación",
+    "description": "Mensaje en la página web que indica al usuario que confirme la eliminación"
+  },
+  "message.howToUse": {
+    "message": "La IA puede cometer errores, por favor verifica la información importante.",
+    "description": "Mensaje en la página web que informa al usuario que la IA puede cometer errores, por favor verifica la información importante."
+  },
+  "title.chat": {
+    "message": "Chat de IA",
+    "description": "Título de la página web, es decir, Chat de IA."
+  },
+  "title.example": {
+    "message": "Ejemplo",
+    "description": "Título de la página web, es decir, Ejemplo."
+  },
+  "title.capabilities": {
+    "message": "Capacidades",
+    "description": "Título de la página web, es decir, Capacidades."
+  },
+  "title.limitations": {
+    "message": "Limitaciones",
+    "description": "Título en la página web que indica que esta sección trata sobre las limitaciones técnicas del servicio."
+  },
+  "title.complexQuestion": {
+    "message": "Responder preguntas complejas",
+    "description": "Título en la página web que indica que esta sección trata sobre la capacidad del servicio para responder preguntas complejas."
+  },
+  "title.professionalQuestion": {
+    "message": "Consultar preguntas profesionales",
+    "description": "Título en la página web que indica que esta sección trata sobre la capacidad del servicio para consultar preguntas profesionales."
+  },
+  "title.getTips": {
+    "message": "Obtener inspiración y creatividad",
+    "description": "Título en la página web que indica que esta sección trata sobre la capacidad del servicio para obtener inspiración y creatividad."
+  },
+  "group.today": {
+    "message": "Hoy",
+    "description": "Nombre del grupo en la página web, es decir, Hoy."
+  },
+  "group.yesterday": {
+    "message": "Ayer",
+    "description": "Nombre del grupo en la página web, es decir, Ayer."
+  },
+  "group.thisWeek": {
+    "message": "Esta semana",
+    "description": "Nombre del grupo en la página web, es decir, Esta semana."
+  },
+  "group.earlier": {
+    "message": "Más temprano",
+    "description": "Nombre del grupo en la página web, es decir, Más temprano."
+  },
+  "modelGroup.gemini": {
+    "message": "Gemini",
+    "description": "El nombre del modelo de servicio, es decir, Gemini."
+  },
+  "modelGroup.geminiDescription": {
+    "message": "Modelo de IA desarrollado por Google.",
+    "description": "Descripción del modelo Gemini."
+  },
+  "model.gemini30Pro": {
+    "message": "gemini-3.0-pro",
+    "description": "El nombre del modelo de servicio."
+  },
+  "model.gemini30ProDescription": {
+    "message": "Adecuado para razonamiento avanzado y tareas multimodales.",
+    "description": "Descripción del modelo Gemini 3.0 Pro."
+  },
+  "model.gemini25Pro": {
+    "message": "gemini-2.5-pro",
+    "description": "El nombre del modelo de servicio."
+  },
+  "model.gemini25ProDescription": {
+    "message": "Gran modelo versátil.",
+    "description": "Descripción del modelo Gemini 2.5 Pro."
+  },
+  "model.gemini25Flash": {
+    "message": "gemini-2.5-flash",
+    "description": "El nombre del modelo de servicio."
+  },
+  "model.gemini25FlashDescription": {
+    "message": "Modelo Gemini rápido y ligero.",
+    "description": "Descripción del modelo Gemini 2.5 Flash."
+  },
+  "modelGroup.claude": {
+    "message": "Claude",
+    "description": "El nombre del modelo de servicio, es decir, Claude."
+  },
+  "modelGroup.claudeDescription": {
+    "message": "Modelo de IA desarrollado por Anthropic.",
+    "description": "Descripción del modelo Claude."
+  },
+  "model.claudeOpus4": {
+    "message": "claude-opus-4",
+    "description": "El nombre del modelo de servicio."
+  },
+  "model.claudeOpus4Description": {
+    "message": "Razonamiento de primer nivel y tareas complejas.",
+    "description": "Descripción del modelo Claude Opus 4."
+  },
+  "model.claudeSonnet4": {
+    "message": "claude-sonnet-4",
+    "description": "El nombre del modelo de servicio."
+  },
+  "model.claudeSonnet4Description": {
+    "message": "Rendimiento y eficiencia equilibrados.",
+    "description": "Descripción del modelo Claude Sonnet 4."
+  },
+  "model.claude37Sonnet": {
+    "message": "claude-3-7-sonnet",
+    "description": "El nombre del modelo de servicio."
+  },
+  "model.claude37SonnetDescription": {
+    "message": "Claude Sonnet 3.7 iterativo y rápido.",
+    "description": "Descripción del modelo Claude 3.7 Sonnet."
+  }
+}

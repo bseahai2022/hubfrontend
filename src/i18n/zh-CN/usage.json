@@ -1,0 +1,78 @@
+{
+  "field.createdAt": {
+    "message": "使用时间",
+    "description": "使用记录创建的时间。"
+  },
+  "field.statusCode": {
+    "message": "状态码",
+    "description": "使用记录的状态码。"
+  },
+  "field.application": {
+    "message": "申请",
+    "description": "服务的申请程序。"
+  },
+  "field.status": {
+    "message": "状态",
+    "description": "申请程序的状态。"
+  },
+  "field.api": {
+    "message": "API",
+    "description": "服务的API。"
+  },
+  "field.usedAmount": {
+    "message": "已使用数量",
+    "description": "已使用的资源数量。"
+  },
+  "field.deductedAmount": {
+    "message": "已扣除数量",
+    "description": "已扣除的资源数量。"
+  },
+  "field.remainingAmount": {
+    "message": "剩余数量",
+    "description": "剩余的资源数量。"
+  },
+  "field.metadata": {
+    "message": "元数据",
+    "description": "使用记录的元数据。"
+  },
+  "title.totalUsed": {
+    "message": "累计用量",
+    "description": "用量汇总卡片标题。"
+  },
+  "title.usageTrend": {
+    "message": "用量趋势",
+    "description": "用量趋势图标题。"
+  },
+  "shortcuts.today": {
+    "message": "今天",
+    "description": "快捷选择今天的时间范围。"
+  },
+  "shortcuts.last1Day": {
+    "message": "最近1天",
+    "description": "快捷选择最近1天的时间范围。"
+  },
+  "shortcuts.last3Days": {
+    "message": "最近3天",
+    "description": "快捷选择最近3天的时间范围。"
+  },
+  "shortcuts.last7Days": {
+    "message": "最近7天",
+    "description": "快捷选择最近7天的时间范围。"
+  },
+  "shortcuts.last1Month": {
+    "message": "最近1个月",
+    "description": "快捷选择最近1个月的时间范围。"
+  },
+  "placeholder.startDate": {
+    "message": "开始时间",
+    "description": "时间范围选择器的开始时间占位。"
+  },
+  "placeholder.endDate": {
+    "message": "结束时间",
+    "description": "时间范围选择器的结束时间占位。"
+  },
+  "placeholder.to": {
+    "message": "至",
+    "description": "时间范围选择器的分隔文本。"
+  }
+}

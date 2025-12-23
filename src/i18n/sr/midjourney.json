@@ -1,0 +1,2050 @@
+{
+  "style.cute": {
+    "message": "Slatko",
+    "description": "Tekst na dugmetu, koji predstavlja 'slatki' stil"
+  },
+  "style.expressive": {
+    "message": "Izrazito",
+    "description": "Tekst na dugmetu, koji predstavlja 'izraziti' stil"
+  },
+  "style.original": {
+    "message": "Originalno",
+    "description": "Tekst na dugmetu, koji predstavlja 'originalni' stil"
+  },
+  "style.scenic": {
+    "message": "Pejzaž",
+    "description": "Tekst na dugmetu, koji predstavlja 'pejzažni' stil"
+  },
+  "style.raw": {
+    "message": "Siromašno",
+    "description": "Tekst na dugmetu, koji predstavlja 'siromašni' stil"
+  },
+  "styleCategory.special": {
+    "message": "Posebno",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovu kategoriju"
+  },
+  "styleCategory.chinese": {
+    "message": "Kineski stil",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovu kategoriju"
+  },
+  "styleCategory.emotion": {
+    "message": "Emocija",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovu kategoriju"
+  },
+  "styleCategory.camera": {
+    "message": "Kamera",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovu kategoriju"
+  },
+  "styleCategory.styles": {
+    "message": "Stilovi",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovu kategoriju"
+  },
+  "styleCategory.lighting": {
+    "message": "Osveženje",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovu kategoriju"
+  },
+  "styleCategory.painters": {
+    "message": "Slikari",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovu kategoriju"
+  },
+  "styleCategory.material": {
+    "message": "Materijal",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovu kategoriju"
+  },
+  "styleCategory.artists": {
+    "message": "Umetnici",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovu kategoriju"
+  },
+  "styleTag.watercolour": {
+    "message": "Akvarel",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.oilPainting": {
+    "message": "Ulje na platnu",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.oldPhotograph": {
+    "message": "Stara fotografija",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.oneLineDrawing": {
+    "message": "Crtež jednom linijom",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.sketchDrawing": {
+    "message": "Skica",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.gouache": {
+    "message": "Gvaš",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.filmStyle": {
+    "message": "Filmski stil",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.photorealistic": {
+    "message": "Fotorealistički",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.logo": {
+    "message": "Logo",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.cartoon": {
+    "message": "Karton",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.marbleStatue": {
+    "message": "Mramorna statua",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.1800S": {
+    "message": "Devetnaesti vek",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.1980S": {
+    "message": "Osamdesete",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.isometricAnime": {
+    "message": "Izometrijski anime",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.analyticDrawing": {
+    "message": "Analitičko crtanje",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.coloringBook": {
+    "message": "Knjiga za bojanje",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.infographicDrawing": {
+    "message": "Infografika",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.doubleExposure": {
+    "message": "Dupla ekspozicija",
+    "description": "Reč koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju ovaj stil"
+  },
+  "styleTag.diagrammaticDrawing": {
+    "message": "Dijagramatsko crtanje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.2DIllustration": {
+    "message": "2D Ilustracija",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.diagrammaticPortrait": {
+    "message": "Dijagramatski portret",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.pixelArt": {
+    "message": "Piksel umetnost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.darkFantasy": {
+    "message": "Tamna fantastika",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.ukiyoEArt": {
+    "message": "Ukiyo-e umetnost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.paperQuilling": {
+    "message": "Papirna umetnost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.paperCutCraft": {
+    "message": "Umjetnost rezanja papira",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.iridescent": {
+    "message": "Iridescent",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.patchworkCollage": {
+    "message": "Piknik kolaž",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.opArt": {
+    "message": "Op umetnost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.japaneseInk": {
+    "message": "Japanska tintna umetnost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.pastelDrawing": {
+    "message": "Pastelno crtanje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.drippingArt": {
+    "message": "Kapljasta umetnost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.tattooArt": {
+    "message": "Umetnost tetoviranja",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.16Bit": {
+    "message": "16-bit",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.8Bit": {
+    "message": "8-bit",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.amber": {
+    "message": "Bakarna boja",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.anatomicalDrawing": {
+    "message": "Anatomsko crtanje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.ancient": {
+    "message": "Stari",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.anime": {
+    "message": "Anime",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.arabic": {
+    "message": "Arapski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.blocky": {
+    "message": "Kockasti",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.blueprint": {
+    "message": "Plavi otisak",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.comicbook": {
+    "message": "Strip",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.caribbean": {
+    "message": "Karipski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.celestial": {
+    "message": "Nebeski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.cellulose": {
+    "message": "Celuloza",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.charcoalStyle": {
+    "message": "Ugljeni stil",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.chromatic": {
+    "message": "Hromatski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.coral": {
+    "message": "Koral",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga"
+  },
+  "styleTag.conceptArt": {
+    "message": "Konceptualna umetnost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.fibonacci": {
+    "message": "Fibonacijev niz",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.cyberpunk": {
+    "message": "Ajberpank",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.diabolic": {
+    "message": "Đavolski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.diffractionGrading": {
+    "message": "Difrakciono rešenje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.lightspeed": {
+    "message": "Brzina svetlosti",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.liquid": {
+    "message": "Tečni",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.dots": {
+    "message": "Tačkasti",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.dune": {
+    "message": "Peščana dina",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.drippingPaint": {
+    "message": "Kapljanje boje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.electronicCircuitry": {
+    "message": "Elektronska kola",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.electrical": {
+    "message": "Električni",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.futuristic": {
+    "message": "Futuristički",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.etching": {
+    "message": "Urezivanje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.extraterrestrial": {
+    "message": "Vanzemaljski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.glitchart": {
+    "message": "Greška umetnost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.floral": {
+    "message": "Cvećasti",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.fractal": {
+    "message": "Fraktalni",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.preHistoric": {
+    "message": "Preistorijski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.prokaryotic": {
+    "message": "Prokariotski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.horror": {
+    "message": "Horor",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.iceAge": {
+    "message": "Ledeno doba",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.jurassic": {
+    "message": "Jura",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.knitted": {
+    "message": "Pleteno",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.polka": {
+    "message": "Polka tačke",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.latex": {
+    "message": "Lateks",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.pastel": {
+    "message": "Pastelni",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.mandala": {
+    "message": "Mandala",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.molecular": {
+    "message": "Molekularni",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.merkaba": {
+    "message": "Merkaba",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.mitochondria": {
+    "message": "Mitohondrije",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.graffiti": {
+    "message": "Grafiti",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.graphicNovel": {
+    "message": "Grafički roman",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.multidimensional": {
+    "message": "Višedimenzionalno",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.nasa": {
+    "message": "NASA",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.nebula": {
+    "message": "Maglina",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.neon": {
+    "message": "Neon",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.nuclear": {
+    "message": "Nuklearno",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.orbital": {
+    "message": "Orbitalno",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.rayTracing": {
+    "message": "Praćenje zraka",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.realistic": {
+    "message": "Realističan",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.renaissance": {
+    "message": "Renesansa",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.retro": {
+    "message": "Retro",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.risograph": {
+    "message": "Risografija",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.origami": {
+    "message": "Origami",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.ornamental": {
+    "message": "Dekorativno",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.space": {
+    "message": "Svemir",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.splatterPaint": {
+    "message": "Prskana boja",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.sprayPaint": {
+    "message": "Sprej boja",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.squiggles": {
+    "message": "Krivulje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.stitching": {
+    "message": "Šivenje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.veins": {
+    "message": "Vene",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.streetArt": {
+    "message": "Ulična umetnost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.surreal": {
+    "message": "Surorealno",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.symmetric": {
+    "message": "Simetrično",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.synthWave": {
+    "message": "Sintetički talas",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.technological": {
+    "message": "Tehnološki",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.tron": {
+    "message": "Tron",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.tropical": {
+    "message": "Tropski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.ultraModern": {
+    "message": "Ultra modern",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.wormhole": {
+    "message": "Crvotočina",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.wrinkled": {
+    "message": "Naborano",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.volcanic": {
+    "message": "Vulkanski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.wetPaint": {
+    "message": "Vlažna boja",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.wildWest": {
+    "message": "Divlji zapad",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.wind": {
+    "message": "Vetrovito",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.miniatureFaking": {
+    "message": "Minijaturna imitacija",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.accentLighting": {
+    "message": "Akcentna rasveta",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.backlight": {
+    "message": "Pozadinsko osvetljenje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.blacklight": {
+    "message": "UV svetlo",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.goldenHourLight": {
+    "message": "Zlatni sat svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.candlelight": {
+    "message": "Svetlost sveće",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.concertLighting": {
+    "message": "Rasveta koncerta",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.crepuscularRays": {
+    "message": "Sumraka zraci",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.directSunlight": {
+    "message": "Direktna sunčeva svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.dust": {
+    "message": "Prašina",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.studioLighting": {
+    "message": "Studijska rasveta",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.rimLight": {
+    "message": "Obodna svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.volumetricLighting": {
+    "message": "Volumetrijska svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.fluorescent": {
+    "message": "Fluorescentna svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.glowing": {
+    "message": "Sjajna",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.glowStick": {
+    "message": "Svetleća štap",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.glowRadioactive": {
+    "message": "Radioaktivno sjajna",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.lavaGlow": {
+    "message": "Lava sjaj",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.moonlight": {
+    "message": "Mesečina",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.naturalLighting": {
+    "message": "Prirodna svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.neonLamp": {
+    "message": "Neonska lampa",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.nightclubLighting": {
+    "message": "Rasveta noćnog kluba",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.nuclearWasteGlo": {
+    "message": "Sjaj nuklearnog otpada",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.quantumDot": {
+    "message": "Kvantna tačka",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.spotlight": {
+    "message": "Reflektor",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.edgeLight": {
+    "message": "Obodna svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.coldLight": {
+    "message": "Hladna svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.keyLighting": {
+    "message": "Ključna svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.ambientLight": {
+    "message": "Ambijentalna svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.highKeyLighting": {
+    "message": "Visoka ključna svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.lowKeyLighting": {
+    "message": "Niska ključna svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.motivatedLighting": {
+    "message": "Motivisana svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.3PointLighting": {
+    "message": "Trostruka svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.strobeLight": {
+    "message": "Bljeskalica",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.sunLight": {
+    "message": "Sunčeva svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.ultraviolet": {
+    "message": "Ultraljubičasta",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.beautifulLighting": {
+    "message": "Lepa svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.moodyLighting": {
+    "message": "Raspoložena svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.softLighting": {
+    "message": "Mekana svetlost",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.michelangelo": {
+    "message": "Mikelanđelo",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.monet": {
+    "message": "Monet",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.paulCezanne": {
+    "message": "Pol Sezan",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.markRothko": {
+    "message": "Mark Rotko",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.paulKlee": {
+    "message": "Pol Klee",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.picasso": {
+    "message": "Pikaso",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.pietMondrian": {
+    "message": "Piet Mondrijan",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.pierreAugusteRer": {
+    "message": "Pjer Ogist Reni",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.rembrandt": {
+    "message": "Rembrandt",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.reneMagritte": {
+    "message": "René Magrit",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.royLichtenstein": {
+    "message": "Roј Lihtenštajn",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.salvadorDali": {
+    "message": "Salvador Dali",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.sandroBotticelli": {
+    "message": "Sandro Botticelli",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.takashiMurakami": {
+    "message": "Takaši Murakami",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.vanGogh": {
+    "message": "Van Gog",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.wassilyKandinsky": {
+    "message": "Vasilij Kandinski",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.matCollishaw": {
+    "message": "Met Kolishou",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.yayoiKusama": {
+    "message": "Јајои Кусама",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.igorMorski": {
+    "message": "Игор Морски",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.shinkaiMakoto": {
+    "message": "Макото Синкай",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.pixar": {
+    "message": "Пиксар",
+    "description": "Користи се за описивање и генерисање слика у стилу овог анимационог студија."
+  },
+  "styleTag.kyotoAnime": {
+    "message": "Кјото аниме",
+    "description": "Користи се за описивање и генерисање слика у стилу овог аниме студија."
+  },
+  "styleTag.jerryPinkney": {
+    "message": "Џери Пинкни",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.hayaoMiyazaki": {
+    "message": "Хајао Мијаазаки",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.beatrixPotter": {
+    "message": "Беатрикс Потер",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.jonKlassen": {
+    "message": "Џон Класен",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.kaySage": {
+    "message": "Кеј Сејџ",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.jeffreyCatherineJones": {
+    "message": "Џефри Кетрин Џонс",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.yaacovAgam": {
+    "message": "Јааков Агам",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.davidHockney": {
+    "message": "Дејвид Хокни",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.victorMoscoso": {
+    "message": "Виктор Москосо",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.raphaelite": {
+    "message": "Рафаелит",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметничког покрета."
+  },
+  "styleTag.stefanKoidl": {
+    "message": "Стефан Којдл",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.suiIshida": {
+    "message": "Суи Ишида",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.swoon": {
+    "message": "Занесеност",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.tashaTudor": {
+    "message": "Таша Тудор",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.tintoretto": {
+    "message": "Тинторето",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.theodoreRobinsor": {
+    "message": "Теодор Робинсон",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.titian": {
+    "message": "Тицијан",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.wlop": {
+    "message": "WLOP",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.yanjunCheng": {
+    "message": "Чен Јанџун",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.yojiShinkawa": {
+    "message": "Јоји Шинкава",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.zhelongXu": {
+    "message": "Сју Желонг",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.alenaAenami": {
+    "message": "Алена Аенами",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.anntonFadeevi": {
+    "message": "Антон Фадејеви",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.charlieBowater": {
+    "message": "Чарли Бовотер",
+    "description": "Користи се за описивање и генерисање слика у стилу овог уметника."
+  },
+  "styleTag.coryLoftis": {
+    "message": "Кори Лофтис",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.fenghuaZhong": {
+    "message": "Фенгхуа Жонг",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.gregRutkowski": {
+    "message": "Грег Рутковски",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.hongSoonsang": {
+    "message": "Хонг Сунсанг",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.dennisStock": {
+    "message": "Денис Сток",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.michalLisowski": {
+    "message": "Михал Лисовски",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.paulLehr": {
+    "message": "Пол Лер",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.rossTran": {
+    "message": "Рос Тран",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.antonPieck": {
+    "message": "Антон Пик",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.carlBarks": {
+    "message": "Карл Баркс",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.alphonseMucha": {
+    "message": "Алфонс Муха",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.andyWarhol": {
+    "message": "Енди Ворхол",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.banksy": {
+    "message": "Бенкси",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.franciscoDeGoya": {
+    "message": "Франциско Гоја",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.caravaggio": {
+    "message": "Каравађо",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.diegoRivera": {
+    "message": "Диего Ривера",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.marcChagall": {
+    "message": "Марсель Шагал",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.edgarDegas": {
+    "message": "Едгар Дега",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.eugeneDelacroix": {
+    "message": "Ежен Делаукроа",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.francisBacon": {
+    "message": "Френсис Бејкон",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.fridaKahlo": {
+    "message": "Фрида Кало",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.garaldBrom": {
+    "message": "Гаралд Бром",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.gustavKlimt": {
+    "message": "Густав Климт",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.henriMatisse": {
+    "message": "Анри Матис",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.jackKirby": {
+    "message": "Џек Керби",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.jacksonPollock": {
+    "message": "Џексон Полок",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.johannesVermeer": {
+    "message": "Јоханес Вермеер",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.jeanMichelBasquiat": {
+    "message": "Жан-Мишел Баскија",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.marcelDuchamp": {
+    "message": "Марсел Дишан",
+    "description": "Реч стилa за описивање и генерисање слика, генерисане слике треба да садрже стил овог ознаке."
+  },
+  "styleTag.aluminum": {
+    "message": "Aluminijum",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.brick": {
+    "message": "Cigla",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.bronze": {
+    "message": "Bakar",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.carbonFiber": {
+    "message": "Karbon vlakna",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.cardboard": {
+    "message": "Karton",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.ceramic": {
+    "message": "Keramika",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.cotton": {
+    "message": "Pamuk",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.fabric": {
+    "message": "Tkanina",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.fiberOptic": {
+    "message": "Optička vlakna",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.foil": {
+    "message": "Folia",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.yarn": {
+    "message": "Konac",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.glass": {
+    "message": "Staklo",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.gold": {
+    "message": "Zlato",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.gummies": {
+    "message": "Gumene bombone",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.leather": {
+    "message": "Koža",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.magma": {
+    "message": "Magma",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.metallic": {
+    "message": "Metalni",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.nickel": {
+    "message": "Nikal",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.nylon": {
+    "message": "Najlon",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.paper": {
+    "message": "Papir",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.plastic": {
+    "message": "Plastika",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.quartz": {
+    "message": "Kvarc",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.wrap": {
+    "message": "Omot",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.wooden": {
+    "message": "Drveni",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.slime": {
+    "message": "Sluz",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.engraving": {
+    "message": "Ugraviranje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.ivory": {
+    "message": "Slonovača",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.basalt": {
+    "message": "Bazalt",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.pine": {
+    "message": "Bor",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.diamond": {
+    "message": "Dijamant",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.amethyst": {
+    "message": "Ametist",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da sadrže stil ovog taga."
+  },
+  "styleTag.ruby": {
+    "message": "Rubin",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.highPolished": {
+    "message": "Visoki sjaj",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.brushed": {
+    "message": "Četkana",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.matte": {
+    "message": "Mat",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.satin": {
+    "message": "Saten",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.sandblasted": {
+    "message": "Pesak blast",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.ebony": {
+    "message": "Ebony",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.bokeh": {
+    "message": "Bokeh efekat",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.aerialView": {
+    "message": "Aerialni pogled",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.shotByDslr": {
+    "message": "DSLR snimak",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.360Panorama": {
+    "message": "360 stepeni panorama",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.panorama": {
+    "message": "Panoramska fotografija",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.telephotoLens": {
+    "message": "Telefoto snimak",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.macroShot": {
+    "message": "Makro snimak",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.microscopy": {
+    "message": "Mikroskopski pregled",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.magnification": {
+    "message": "Uvećanje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.closeUp": {
+    "message": "Close-up snimak",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.fullBody": {
+    "message": "Celo telo",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.portrait": {
+    "message": "Portret",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.profile": {
+    "message": "Profil",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.pinholeLens": {
+    "message": "Pinhole snimak",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.wideView": {
+    "message": "Široki pogled",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.telescopeLens": {
+    "message": "Teleskopski snimak",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.satelliteImagery": {
+    "message": "Satelitska slika",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.headshot": {
+    "message": "Glava snimak",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.extremeCloseup": {
+    "message": "Ekstremni close-up snimak",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.ultrawideShot": {
+    "message": "Ultra široki snimak",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.birdView": {
+    "message": "Pogled ptice",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.topView": {
+    "message": "Pogled odozgo",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.frontView": {
+    "message": "Frontalni pogled",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.sideView": {
+    "message": "Bočni pogled",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.backView": {
+    "message": "Zadnji pogled",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.faceShot": {
+    "message": "Portret lica",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.chestShot": {
+    "message": "Portret grudi",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.waistShot": {
+    "message": "Portret struka",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.extraLongShot": {
+    "message": "Ekstra duga scena",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.lookUp": {
+    "message": "Pogled odozdo",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.isometricview": {
+    "message": "Izometrijski pogled",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.highAngleView": {
+    "message": "Visoki ugao",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.lowAngleView": {
+    "message": "Niski ugao",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.happy": {
+    "message": "Srećan",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.excited": {
+    "message": "Uzbuđen",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.angry": {
+    "message": "Ljut",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.ped": {
+    "message": "Besan",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.disgusted": {
+    "message": "Gađenje",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.supnned": {
+    "message": "Iznenađen",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.hopeful": {
+    "message": "Puno nade",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.anxious": {
+    "message": "Anksiozan",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.elated": {
+    "message": "Oduševljen",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.fearful": {
+    "message": "Uplašen",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.hateful": {
+    "message": "Mržnja",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.apoow": {
+    "message": "Ogorčen",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.dark": {
+    "message": "Tamno",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.brutal": {
+    "message": "Brutalan",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.hanfu": {
+    "message": "Hanfu",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.cheongsam": {
+    "message": "Čiangsam",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.chineseCostume": {
+    "message": "Kineska nošnja",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.chineseDress": {
+    "message": "Kineska haljina",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.wuxia": {
+    "message": "Vuxia",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.chinesePhoenix": {
+    "message": "Feniks",
+    "description": "Reč stila koja se koristi za opisivanje i generisanje slika, generisane slike treba da uključuju stil ovog taga."
+  },
+  "styleTag.kungfu": {
+    "message": "Кунг фу",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.kunquOpera": {
+    "message": "Кунку опера",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.cloisonne": {
+    "message": "Клозон",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.porcelain": {
+    "message": "Порцелан",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.embroidered": {
+    "message": "Вез",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.jade": {
+    "message": "Јадеит",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.chinesePavilion": {
+    "message": "Кинески павиљон",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.plumFlower": {
+    "message": "Слива",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.forbiddenCity": {
+    "message": "Забрањени град",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.peony": {
+    "message": "Пеонија",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.unrealEngine": {
+    "message": "Нестварни мотор",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.octaneRender": {
+    "message": "Octane рендер",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.maxonCinema4D": {
+    "message": "Maxon Cinema 4D",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.quixelMegascansRender": {
+    "message": "Quixel Megascans рендер",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.coronaRender": {
+    "message": "Corona рендер",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.vRay": {
+    "message": "V-ray",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.architecturalVisualisation": {
+    "message": "Архитектонска визуализација",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.dramaticContrast": {
+    "message": "Драматичан контраст",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.goldAndBlackTone": {
+    "message": "Златна и црна нијанса",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.whiteAndPinkTone": {
+    "message": "Бела и ружичаста нијанса",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.redAndBlackTone": {
+    "message": "Црвена и црна нијанса",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.neonShades": {
+    "message": "Неонске нијансе",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.richColor": {
+    "message": "Богате боје",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.monotone": {
+    "message": "Монохроматски",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.theLowPurityTone": {
+    "message": "Ниска чистоћа нијанса",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "styleTag.theHighPurityTone": {
+    "message": "Висока чистоћа нијанса",
+    "description": "Користи се за описивање и генерисање слика у стилу, генерисане слике треба да садрже стил овог етикета."
+  },
+  "button.low": {
+    "message": "Ниско",
+    "description": "Текст на дугмету, који означава 'нижи' квалитет слике"
+  },
+  "button.uploadImageUrl": {
+    "message": "Постави слику",
+    "description": "Текст на дугмету за постављање слике"
+  },
+  "button.extend": {
+    "message": "Проширити",
+    "description": "Текст на дугмету, који означава проширење видеа"
+  },
+  "button.medium": {
+    "message": "Средње",
+    "description": "Текст на дугмету, који означава 'средњи' квалитет слике"
+  },
+  "button.high": {
+    "message": "Висока дефиниција",
+    "description": "Текст на дугмету, који означава 'високи' квалитет слике"
+  },
+  "button.buyMore": {
+    "message": "Купи више",
+    "description": "Текст на дугмету, који омогућава кориснику да купи више поена"
+  },
+  "button.select": {
+    "message": "Izaberi",
+    "description": "Tekst na dugmetu koji omogućava korisniku da izabere opciju"
+  },
+  "button.uploadReferences": {
+    "message": "Otpremi",
+    "description": "Tekst na dugmetu koji omogućava korisniku da otpremi reference"
+  },
+  "button.success": {
+    "message": "Uspešno",
+    "description": "Tekst na dugmetu koji označava da je operacija uspešna"
+  },
+  "button.generating": {
+    "message": "Generišem",
+    "description": "Tekst na dugmetu koji označava da je operacija u toku"
+  },
+  "button.failed": {
+    "message": "Neuspešno",
+    "description": "Tekst na dugmetu koji označava da je operacija neuspešna"
+  },
+  "button.download": {
+    "message": "Preuzmi",
+    "description": "Tekst na dugmetu koji omogućava korisniku da preuzme rezultate"
+  },
+  "button.fast": {
+    "message": "Brzo",
+    "description": "Tekst na dugmetu koji omogućava korisniku da postavi 'brzi režim' za generisanje slike, mora se prevesti kao 'Brzi režim'"
+  },
+  "button.relax": {
+    "message": "Polako",
+    "description": "Tekst na dugmetu koji omogućava korisniku da postavi 'spori režim' za generisanje slike, mora se prevesti kao 'Spori režim'"
+  },
+  "button.turbo": {
+    "message": "Turbo",
+    "description": "Tekst na dugmetu koji omogućava korisniku da postavi 'turbo režim' za generisanje slike, mora se prevesti kao 'Turbo režim'"
+  },
+  "button.more": {
+    "message": "Više",
+    "description": "Tekst na dugmetu koji omogućava korisniku da vidi više opcija"
+  },
+  "button.generate": {
+    "message": "Generiši",
+    "description": "Tekst na dugmetu koji omogućava korisniku da generiše sliku"
+  },
+  "button.history": {
+    "message": "Istorija",
+    "description": "Tekst na dugmetu koji omogućava korisniku da pogleda istoriju generisanih slika"
+  },
+  "button.generateNew": {
+    "message": "Generiši novu sliku",
+    "description": "Tekst na dugmetu koji omogućava korisniku da nacrta novu sliku"
+  },
+  "field.taskId": {
+    "message": "ID zadatka",
+    "description": "ID zadatka"
+  },
+  "field.imageId": {
+    "message": "ID slike",
+    "description": "ID slike"
+  },
+  "field.videoId": {
+    "message": "ID videa",
+    "description": "ID videa"
+  },
+  "field.finalPrompt": {
+    "message": "Završni upit",
+    "description": "Završni upit za generisanje slike"
+  },
+  "field.elements": {
+    "message": "Stil",
+    "description": "Slikarski stil za generisanje slike"
+  },
+  "field.failureReason": {
+    "message": "Razlog neuspeha",
+    "description": "Razlog neuspeha"
+  },
+  "field.traceId": {
+    "message": "ID praćenja",
+    "description": "ID praćenja za praćenje zahteva za generisanje slike, ne prevoditi, ostaviti kao 'ID praćenja'"
+  },
+  "description.model": {
+    "message": "Izaberite model za generisanje slika, generički je pogodan za većinu scena, Niji je pogodan za anime stil",
+    "description": "Opis parametra modela"
+  },
+  "description.loop": {
+    "message": "Omogućite petlju za generisani video.",
+    "description": "Opis parametra 'loop'"
+  },
+  "description.aspect": {
+    "message": "--aspect, promenite odnos širine i visine generisane slike, podrazumevana vrednost zavisi od modela i režima",
+    "description": "Opis parametra odnosa širine i visine"
+  },
+  "description.elements": {
+    "message": "Izaberite stil elementa za generisanje slike",
+    "description": "Opis parametra elemenata"
+  },
+  "description.chaos": {
+    "message": "--chaos, prilagodite stepen varijacije u generisanoj slici, što je veći broj, slika je jedinstvenija i neočekivanija, opseg je 0-100, podrazumevana vrednost je 1",
+    "description": "Opis parametra haosa"
+  },
+  "description.fast": {
+    "message": "Ignorišite trenutne postavke, pokrenite pojedinačni zadatak u 'brzom režimu', nema podrazumevane vrednosti",
+    "description": "Opis parametra brzine"
+  },
+  "description.iw": {
+    "message": "--iw, postavite važnost slikovnog upita u odnosu na tekstualni upit tokom procesa generisanja, opseg je 0-2, podrazumevana vrednost je 1",
+    "description": "Opis parametra iw"
+  },
+  "description.no": {
+    "message": "--no, označava generacionom sistemu da pokuša da isključi određene elemente, na primer '--no plants' će pokušati da generiše sliku bez biljaka, nema podrazumevane vrednosti",
+    "description": "Opis parametra isključenja, prevesti kao 'Isključi'"
+  },
+  "description.quality": {
+    "message": "--quality, postavite kvalitet generisane slike i vreme renderovanja, opseg je .25, .5 ili 1, podrazumevana vrednost je 1",
+    "description": "Opis parametra kvaliteta"
+  },
+  "description.random": {
+    "message": "Dodajte nasumični osnovni stil kod upitu, možete koristiti '--style random-16', '--style random-64' ili '--style random-128' za različite dužine nasumičnih stilskih efekata, nema podrazumevane vrednosti",
+    "description": "Opis parametra nasumičnosti"
+  },
+  "description.relax": {
+    "message": "Prepišite trenutne postavke, pokrenite pojedinačni zadatak u 'sporom režimu', nema podrazumevane vrednosti",
+    "description": "Opis parametra opuštanja"
+  },
+  "description.repeat": {
+    "message": "--repeat, kreirajte više zadataka iz jednog upita, opseg je 1-40, podrazumevana vrednost je 1",
+    "description": "Opis parametra ponavljanja"
+  },
+  "description.seed": {
+    "message": "--seed, početna vizuelna buka za generisanje slike, opseg je 0-4294967295, podrazumevana vrednost je nasumično generisana",
+    "description": "Opis parametra semena"
+  },
+  "description.stop": {
+    "message": "--stop, zaustavite zadatak u bilo kojoj fazi procesa generisanja, opseg je 10-100, podrazumevana vrednost je 100 (tj. potpuno generisano)",
+    "description": "Opis parametra zaustavljanja"
+  },
+  "description.style": {
+    "message": "--style, prebacivanje između različitih verzija ili stilova modela Midjourney ili Niji, kao što su raw, cute, expressive, original, scenic, podrazumevana vrednost zavisi od modela i režima",
+    "description": "Opis parametra stila"
+  },
+  "description.stylize": {
+    "message": "--stylize, podešavanje jačine Midjourney podrazumevanog estetskog stila primenjenog na generisani zadatak, opseg od 0-1000, podrazumevano 100",
+    "description": "Opis parametra za stilizaciju"
+  },
+  "description.tile": {
+    "message": "--tile, generisanje slika koje se mogu koristiti za kreiranje besprijekornih pločica, bez podrazumevane vrednosti",
+    "description": "Opis parametra za pločice"
+  },
+  "description.turbo": {
+    "message": "Prekida trenutne postavke, pokreće pojedinačni zadatak u 'turbo režimu', bez podrazumevane vrednosti",
+    "description": "Opis turbo parametra"
+  },
+  "description.weird": {
+    "message": "--weird, istraživanje neobičnih estetskih stilova sa eksperimentalnom prirodom, opseg od 0-3000, podrazumevano 0",
+    "description": "Opis čudnog parametra"
+  },
+  "description.imageUrl": {
+    "message": "Tokom zadatka kreiranja videa, potrebno je da se učita slika.",
+    "description": "Opis parametra 'imageUrl'"
+  },
+  "description.endImageUrl": {
+    "message": "Tokom zadatka kreiranja videa, možete odrediti sliku kao završni kadar generisanja.",
+    "description": "Opis parametra 'endImageUrl'"
+  },
+  "description.imageUrl2": {
+    "message": "Tokom zadatka kreiranja opisne slike, potrebno je da se učita slika.",
+    "description": "Opis parametra 'imageUrl'"
+  },
+  "description.translation": {
+    "message": "Omogućava automatski prevod tokom generisanja, sadržaj koji nije na kineskom će se automatski prevesti na engleski unos Midjourney-a",
+    "description": "Opis parametra za prevod"
+  },
+  "description.imageWeight": {
+    "message": "--iw, podešavanje težine slike u odnosu na tekstualni unos, opseg od 0-2, podrazumevano 1",
+    "description": "Opis parametra težine slike"
+  },
+  "description.niji": {
+    "message": "--niji, kada je omogućeno, generisane slike će koristiti Niji model, generišući slike u anime stilu",
+    "description": "Opis niji parametra"
+  },
+  "description.uploadReferences": {
+    "message": "Učitajte slike kao reference za generisanje, podržava do 5 slika. Ako se učita više od jedne slike, one će se automatski spojiti",
+    "description": "Opis parametra za učitavanje referenci"
+  },
+  "description.raw": {
+    "message": "--raw, kada je omogućeno, generisane slike će koristiti Midjourney model, generišući slike u raw stilu",
+    "description": "Opis raw parametra"
+  },
+  "description.prompt": {
+    "message": "Unesite komandu, ako su dodati dodatni parametri, oni će zameniti podrazumevane postavke, na primer, dodavanje '--stylize 200' će primorati konačnu komandu da koristi '--stylize 200'",
+    "description": "Opis polja za unos"
+  },
+  "action.generate": {
+    "message": "Kliknite na ovaj dugme da započnete generisanje slike",
+    "description": "Opis dugmeta za generisanje"
+  },
+  "action.upscale1": {
+    "message": "Povećaj prvu sliku",
+    "description": "Opis dugmeta upscale1"
+  },
+  "action.upscale2": {
+    "message": "Povećaj drugu sliku",
+    "description": "Opis dugmeta upscale2"
+  },
+  "action.upscale3": {
+    "message": "Povećaj treću sliku",
+    "description": "Opis dugmeta upscale3"
+  },
+  "action.upscale4": {
+    "message": "Povećaj četvrtu sliku",
+    "description": "Opis dugmeta upscale4"
+  },
+  "action.variation1": {
+    "message": "Prilagodi varijaciju prve slike",
+    "description": "Opis dugmeta variation1"
+  },
+  "action.variation2": {
+    "message": "Prilagodi varijaciju druge slike",
+    "description": "Opis dugmeta variation2"
+  },
+  "action.variation3": {
+    "message": "Prilagodi varijaciju treće slike",
+    "description": "Opis dugmeta variation3"
+  },
+  "action.variation4": {
+    "message": "Prilagodi varijaciju četvrte slike",
+    "description": "Opis dugmeta variation4"
+  },
+  "action.reroll": {
+    "message": "Ponovo generiši",
+    "description": "Opis dugmeta reroll"
+  },
+  "action.variation_strong": {
+    "message": "Varijacija (jaka)",
+    "description": "Opis dugmeta za visoku varijaciju"
+  },
+  "action.variation_subtle": {
+    "message": "Varijacija (suptilna)",
+    "description": "Opis dugmeta za nisku varijaciju"
+  },
+  "action.upscale_creative": {
+    "message": "Povećaj (kreativno)",
+    "description": "Opis dugmeta za visoku varijaciju"
+  },
+  "action.upscale_subtle": {
+    "message": "Povećaj (suptilno)",
+    "description": "Opis dugmeta za nisku varijaciju"
+  },
+  "action.redo_upscale_creative": {
+    "message": "Ponovo povećaj (kreativno)",
+    "description": "Opis dugmeta za visoku varijaciju"
+  },
+  "action.redo_upscale_subtle": {
+    "message": "Ponovo povećaj (suptilno)",
+    "description": "Opis dugmeta za nisku varijaciju"
+  },
+  "action.zoom_out_2x": {
+    "message": "Smanji 2x",
+    "description": "Opis dugmeta za smanjenje 2x"
+  },
+  "action.zoom_out_1_5x": {
+    "message": "Smanji 1.5x",
+    "description": "Opis dugmeta za smanjenje 1.5x"
+  },
+  "action.square": {
+    "message": "Kvadrat",
+    "description": "Opis dugmeta za kvadrat"
+  },
+  "action.pan_left": {
+    "message": "Pomeri levo",
+    "description": "Opis dugmeta za pomeranje levo"
+  },
+  "action.pan_up": {
+    "message": "Pomeri nagore",
+    "description": "Opis dugmeta za pomeranje nagore"
+  },
+  "action.pan_down": {
+    "message": "Pomeri nadole",
+    "description": "Opis dugmeta za pomeranje nadole"
+  },
+  "action.pan_right": {
+    "message": "Pomeri udesno",
+    "description": "Opis dugmeta za pomeranje udesno"
+  },
+  "action.zoom_in_2x": {
+    "message": "Uvećaj 2x",
+    "description": "Opis dugmeta za uvećanje 2 puta"
+  },
+  "action.zoom_in_1_5x": {
+    "message": "Uvećaj 1.5x",
+    "description": "Opis dugmeta za uvećanje 1.5 puta"
+  },
+  "action.upscale_2x": {
+    "message": "Uvećaj 2x",
+    "description": "Opis dugmeta za uvećanje 2 puta"
+  },
+  "action.upscale_4x": {
+    "message": "Uvećaj 4x",
+    "description": "Opis dugmeta za uvećanje 4 puta"
+  },
+  "action.redo_upscale_2x": {
+    "message": "Ponovo uvećaj 2x",
+    "description": "Opis dugmeta za ponovo uvećanje 2 puta"
+  },
+  "action.redo_upscale_4x": {
+    "message": "Ponovo uvećaj 4x",
+    "description": "Opis dugmeta za ponovo uvećanje 4 puta"
+  },
+  "message.imageUrlRequired": {
+    "message": "Molimo vas da otpremite sliku",
+    "description": "Poruka greške kada nedostaje slika prvog okvira"
+  },
+  "message.promptPlaceholder": {
+    "message": "Unesite opis slike ili videa koji želite da generišete, na primer: slatka mačka. Dodatni parametri će zameniti podrazumevane postavke",
+    "description": "Tekst u placeholder-u za polje sa promptom"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "Možete otpremiti najviše 5 slika",
+    "description": "Poruka greške kada broj otpremljenih slika premašuje limit"
+  },
+  "message.uploadReferencesSuccess": {
+    "message": "Uspešno otpremanje slike",
+    "description": "Poruka uspeha kada je slika uspešno otpremljena"
+  },
+  "message.uploadReferencesError": {
+    "message": "Otprema slike nije uspela, molimo pokušajte ponovo kasnije",
+    "description": "Poruka greške kada otprema slike nije uspela"
+  },
+  "message.startingTask": {
+    "message": "Započinje zadatak...",
+    "description": "Poruka kada započinje zadatak crtanja"
+  },
+  "message.startTaskSuccess": {
+    "message": "Uspešno započet zadatak crtanja",
+    "description": "Poruka uspeha kada je zadatak crtanja uspešno započet"
+  },
+  "message.startVideosTaskSuccess": {
+    "message": "Uspešno započet zadatak generisanja videa",
+    "description": "Poruka uspeha kada je zadatak generisanja videa uspešno započet"
+  },
+  "message.startDescribeTaskSuccess": {
+    "message": "Uspešno započet zadatak generisanja opisa slike",
+    "description": "Poruka uspeha kada je zadatak generisanja opisa slike uspešno započet"
+  },
+  "message.promptRequired": {
+    "message": "Molimo popunite prompt",
+    "description": "Poruka greške kada nedostaje prompt"
+  },
+  "message.startTaskFailed": {
+    "message": "Nije moguće započeti zadatak crtanja",
+    "description": "Poruka greške kada nije moguće započeti zadatak crtanja"
+  },
+  "message.startVideosTaskFailed": {
+    "message": "Nije moguće započeti zadatak generisanja videa",
+    "description": "Poruka greške kada nije moguće započeti zadatak generisanja videa"
+  },
+  "message.startDescribeTaskFailed": {
+    "message": "Nije moguće započeti zadatak generisanja opisa slike",
+    "description": "Poruka greške kada nije moguće započeti zadatak generisanja opisa slike"
+  },
+  "message.generating": {
+    "message": "Generiše se...",
+    "description": "Poruka tokom generisanja slike"
+  },
+  "message.uploadStartImageExceed": {
+    "message": "Broj otpremljenih slika prvog okvira premašuje limit",
+    "description": "Poruka greške kada broj otpremljenih slika prvog okvira premašuje limit"
+  },
+  "message.uploadEndImageExceed": {
+    "message": "Broj otpremljenih slika poslednjeg okvira premašuje limit",
+    "description": "Poruka greške kada broj otpremljenih slika poslednjeg okvira premašuje limit"
+  },
+  "message.uploadStartImageError": {
+    "message": "Otprema slike prvog okvira nije uspela",
+    "description": "Poruka greške kada otprema slike prvog okvira nije uspela"
+  },
+  "message.uploadEndImageError": {
+    "message": "Otprema slike poslednjeg okvira nije uspela",
+    "description": "Poruka greške kada otprema slike poslednjeg okvira nije uspela"
+  },
+  "message.noOperations": {
+    "message": "Nema dostupnih operacija",
+    "description": "Poruka kada nema dostupnih operacija"
+  },
+  "message.noTasks": {
+    "message": "Nema istorijskih zadataka, molimo započnite novi zadatak",
+    "description": "Poruka kada nema istorijskih zadataka"
+  },
+  "message.usedUp": {
+    "message": "Vaši bodovi su potrošeni, molimo kupite više bodova da biste nastavili sa korišćenjem",
+    "description": "Poruka kada su bodovi potrošeni"
+  },
+  "message.operation": {
+    "message": "Opcije konfiguracije",
+    "description": "Detalji o opcijama konfiguracije"
+  },
+  "model.general": {
+    "message": "Opšti",
+    "description": "Naziv modela za generisanje opštih slika"
+  },
+  "model.niji": {
+    "message": "Niji",
+    "description": "Naziv modela za generisanje slika u anime stilu, ne prevoditi, ostaviti kao 'Niji'"
+  },
+  "tab.images": {
+    "message": "Generisanje slika",
+    "description": "Naziv za generisanje slika"
+  },
+  "tab.videos": {
+    "message": "Generisanje videa",
+    "description": "Naziv za generisanje videa"
+  },
+  "tab.describe": {
+    "message": "Opis slike",
+    "description": "Naziv za opis slike"
+  },
+  "name.referenceImage": {
+    "message": "Referentna slika",
+    "description": "Naziv referentne slike"
+  },
+  "name.resolution": {
+    "message": "Kvalitet videa",
+    "description": "Kvalitet videa koji treba generisati"
+  },
+  "name.extend": {
+    "message": "Produženi video dolazi iz",
+    "description": "Naziv referentne slike"
+  },
+  "name.imageUrl": {
+    "message": "Slika prvog okvira",
+    "description": "Naziv slike prvog okvira"
+  },
+  "name.endImageUrl": {
+    "message": "Slika poslednjeg okvira",
+    "description": "Naziv slike poslednjeg okvira"
+  },
+  "name.imageUrl2": {
+    "message": "Slika",
+    "description": "Naziv slike"
+  },
+  "name.isVideos": {
+    "message": "Generisanje videa",
+    "description": "Prekidač za generisanje videa"
+  },
+  "name.midjourneyBot": {
+    "message": "Midjourney Bot",
+    "description": "Naziv Midjourney modela"
+  },
+  "name.model": {
+    "message": "Model",
+    "description": "Naziv modela, model je termin u mašinskom učenju koji se koristi za generisanje slika"
+  },
+  "name.aspect": {
+    "message": "Odnos širine i visine",
+    "description": "Naziv parametra za odnos širine i visine"
+  },
+  "name.ratio": {
+    "message": "Proporcija",
+    "description": "Naziv parametra za proporciju"
+  },
+  "name.chaos": {
+    "message": "Stepen haosa",
+    "description": "Naziv parametra za stepen haosa, prevoditi kao 'Stepen haosa'"
+  },
+  "name.fast": {
+    "message": "Brzo",
+    "description": "Naziv za brzi režim, koji se koristi za brzo generisanje slika, prevoditi kao 'Brzi režim'"
+  },
+  "name.nijiStyle": {
+    "message": "Niji",
+    "description": "Naziv parametra nijiStyle, ne prevoditi, ostaviti kao 'Niji'"
+  },
+  "name.version": {
+    "message": "Verzija",
+    "description": "Naziv parametra za verziju"
+  },
+  "name.imageWeight": {
+    "message": "Težina slike",
+    "description": "Naziv parametra za težinu slike"
+  },
+  "name.no": {
+    "message": "Isključi",
+    "description": "Naziv parametra za isključivanje, koristi se za isključivanje određenih elemenata, prevoditi kao 'Isključi'"
+  },
+  "name.quality": {
+    "message": "Kvalitet",
+    "description": "Naziv parametra za kvalitet, koristi se za postavljanje kvaliteta generisane slike"
+  },
+  "name.mode": {
+    "message": "Brzina",
+    "description": "Naziv parametra za brzinu, koristi se za postavljanje brzine generisanja slike"
+  },
+  "name.random": {
+    "message": "Nasumično",
+    "description": "Naziv parametra za nasumično, koristi se za dodavanje nasumičnih stilskih efekata"
+  },
+  "name.relax": {
+    "message": "Spor",
+    "description": "Naziv za režim opuštanja, koristi se za generisanje slika u 'sporom' režimu, prevoditi kao 'Spori režim'"
+  },
+  "name.repeat": {
+    "message": "Ponovi",
+    "description": "Naziv parametra za ponavljanje, koristi se za kreiranje više zadataka iz jednog upita"
+  },
+  "name.seed": {
+    "message": "Seme",
+    "description": "Naziv parametra za seme, koristi se za postavljanje početne vizuelne buke"
+  },
+  "name.stop": {
+    "message": "Stop",
+    "description": "Naziv parametra za stop, koristi se za zaustavljanje zadatka u bilo kojoj fazi"
+  },
+  "name.style": {
+    "message": "Stil",
+    "description": "Naziv parametra za stil, koristi se za prebacivanje između različitih verzija ili stilova modela"
+  },
+  "name.stylize": {
+    "message": "Stilizuj",
+    "description": "Naziv parametra za stilizaciju, koristi se za podešavanje jačine podrazumevanog estetskog stila"
+  },
+  "name.tile": {
+    "message": "Pločica",
+    "description": "Naziv parametra za pločicu, koristi se za generisanje slika koje se mogu koristiti za pločice"
+  },
+  "name.turbo": {
+    "message": "Turbo",
+    "description": "Naziv za turbo režim, koristi se za generisanje slika u 'turbo' režimu, prevoditi kao 'Turbo režim'"
+  },
+  "name.weird": {
+    "message": "Neobičnost",
+    "description": "Naziv parametra za neobičnost, koristi se za istraživanje neobičnih estetskih stilova, prevoditi kao 'Neobičnost'"
+  },
+  "name.translation": {
+    "message": "Prevod",
+    "description": "Naziv parametra za prevod, koristi se za omogućavanje automatskog prevođenja tokom generisanja"
+  },
+  "name.advanced": {
+    "message": "Napredno",
+    "description": "Naziv za napredni režim, koristi se za omogućavanje naprednog režima"
+  },
+  "name.loop": {
+    "message": "Video petlja",
+    "description": "Napredne postavke za generisanje videa"
+  },
+  "name.niji": {
+    "message": "Niji",
+    "description": "Naziv parametra niji, koristi se za omogućavanje Niji modela, ne prevoditi, ostaviti kao 'Niji'"
+  },
+  "name.ignore": {
+    "message": "Ignoriši",
+    "description": "Naziv parametra za ignorisanje, koristi se za ignorisanje određenih elemenata"
+  },
+  "name.prompt": {
+    "message": "Upit",
+    "description": "Naziv parametra za upit, koristi se za unos uputstava za crtanje"
+  },
+  "name.raw": {
+    "message": "Sirov",
+    "description": "Naziv parametra za sirovo, koristi se za omogućavanje Midjourney modela"
+  },
+  "placeholder.prompt": {
+    "message": "Unesite opis slike ili videa koji želite da generišete, na primer: slatka mačka. Dodatni parametri će zameniti podrazumevane postavke",
+    "description": "Tekst za prikaz u polju za upit"
+  },
+  "placeholder.ignore": {
+    "message": "Unesite elemente koje želite da ignorišete, na primer, ako ne želite da se u slici pojavi auto, možete uneti `auto`",
+    "description": "Tekst za prikaz u polju za ignorisanje"
+  },
+  "placeholder.select": {
+    "message": "Izaberi",
+    "description": "Tekst za prikaz u polju za izbor"
+  },
+  "status.pending": {
+    "message": "Na čekanju",
+    "description": "Neki status zadatka - još nije započet"
+  },
+  "status.describePending": {
+    "message": "Dobijanje opisa slike",
+    "description": "Neki status zadatka - još nije započet"
+  },
+  "status.describeComplete": {
+    "message": "Dobijanje opisa slike završeno",
+    "description": "Neki status zadatka - još nije započet"
+  }
+}

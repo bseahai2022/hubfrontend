@@ -1,0 +1,294 @@
+{
+  "name.taskId": {
+    "message": "Aufgaben-ID",
+    "description": "ID der Aufgabe"
+  },
+  "name.type": {
+    "message": "Typ",
+    "description": "Der Inhaltstyp des zu generierenden Kling-Videos, z. B. 'Link', 'Text' usw."
+  },
+  "name.modeStd": {
+    "message": "Standard",
+    "description": "Der Standardmodus des Kling-Videos"
+  },
+  "name.modePro": {
+    "message": "Hochwertig",
+    "description": "Der Hochwertigkeitsmodus des Kling-Videos"
+  },
+  "name.failure": {
+    "message": "Fehler",
+    "description": "Der Fehlerstatus der Aufgabe"
+  },
+  "name.failureReason": {
+    "message": "Fehlerursache",
+    "description": "Der Grund für das Scheitern der Aufgabe"
+  },
+  "name.status": {
+    "message": "Status",
+    "description": "Der Status der Aufgabe"
+  },
+  "name.traceId": {
+    "message": "Verfolgungs-ID",
+    "description": "Die Verfolgungs-ID der Aufgabe"
+  },
+  "name.createdAt": {
+    "message": "Erstellungszeit",
+    "description": "Datum und Uhrzeit der Erstellung des Kling-Videos"
+  },
+  "name.cfgScale": {
+    "message": "Freiheitsgrad",
+    "description": "Das Referenzbild für das zu generierende Video"
+  },
+  "name.startImage": {
+    "message": "Startbild Referenz",
+    "description": "Das Referenzbild für das zu generierende Video"
+  },
+  "name.negativePrompt": {
+    "message": "Negative Eingabe",
+    "description": "Der negative Textprompt für das Video"
+  },
+  "name.endImage": {
+    "message": "Endbild Referenz",
+    "description": "Das Referenzbild für das zu generierende Video"
+  },
+  "name.videoUrl": {
+    "message": "Benutzerdefiniertes Video",
+    "description": "Benutzerdefiniertes Video"
+  },
+  "name.prompt": {
+    "message": "Video-Prompt",
+    "description": "Der Eingabeaufforderung für den Inhalt"
+  },
+  "name.duration": {
+    "message": "Videodauer",
+    "description": "Die Dauer des Videos"
+  },
+  "name.ingredients": {
+    "message": "Mehrbild Video erstellen",
+    "description": "Benutzerdefiniertes erweitertes Video"
+  },
+  "name.model": {
+    "message": "Modellversion",
+    "description": "Die Modellversion, die für die Generierung des Videos verwendet wird"
+  },
+  "name.ratio": {
+    "message": "Videoverhältnis",
+    "description": "Das Videoverhältnis, das für die Generierung des Videos verwendet wird"
+  },
+  "name.mode": {
+    "message": "Videomodus",
+    "description": "Der Modus, der für die Generierung des Videos verwendet wird"
+  },
+  "name.effect": {
+    "message": "Videoeffekt",
+    "description": "Der Name des Stilparameters, um zwischen verschiedenen Versionen oder Stilen des Modells zu wechseln"
+  },
+  "name.ingredientsModel": {
+    "message": "Zutatenmodell",
+    "description": "Die Modellversion, die für die Generierung des Videos verwendet wird"
+  },
+  "name.klingBot": {
+    "message": "Kling Bot",
+    "description": "Der Name des Kling-Videogenerators"
+  },
+  "description.ingredients": {
+    "message": "Wenn Sie mehrere Bilder hochladen möchten, um Ihr eigenes Video zu erstellen, aktivieren Sie diese Schaltfläche.",
+    "description": "Beschreibung des Parameters 'ingredients'"
+  },
+  "description.imageUrl": {
+    "message": "Im Mehrbild-Videoerstellungsauftrag müssen mehrere Bilder hochgeladen werden.",
+    "description": "Beschreibung des Parameters 'imageUrl'"
+  },
+  "description.prompt": {
+    "message": "Eingabeaufforderung für die Generierung von Kling-Videos",
+    "description": "Beschreibung des Parameters 'prompt'"
+  },
+  "description.negativePrompt": {
+    "message": "Negativer Textprompt, optional, nicht mehr als 200 Zeichen",
+    "description": "Beschreibung des Parameters 'negativePrompt'"
+  },
+  "description.uploadStartImage": {
+    "message": "Laden Sie das Startbild als Referenz hoch, das endgültige Video wird auf dem Startbild basieren.",
+    "description": "Beschreibung des Hochladeparameters"
+  },
+  "description.uploadEndImage": {
+    "message": "Laden Sie das Endbild als Referenz hoch, das endgültige Video wird auf dem Endbild basieren.",
+    "description": "Beschreibung des Hochladeparameters"
+  },
+  "description.cfgScale": {
+    "message": "Der Freiheitsgrad für das zu generierende Video, optional [0,1]. Je größer der Wert, desto stärker die Relevanz.",
+    "description": "Beschreibung des Hochladeparameters"
+  },
+  "status.pending": {
+    "message": "Warten",
+    "description": "Der Wartezustand der Aufgabe"
+  },
+  "status.processing": {
+    "message": "Wird bearbeitet",
+    "description": "Der Bearbeitungszustand der Aufgabe"
+  },
+  "placeholder.paddingNoise": {
+    "message": "Bitte wählen...",
+    "description": "Platzhalter für die Eingabe von Füllrauschen"
+  },
+  "placeholder.select": {
+    "message": "Auswählen",
+    "description": "Platzhaltertext im Auswahlfeld"
+  },
+  "placeholder.paddingLevel": {
+    "message": "Bitte wählen...",
+    "description": "Platzhalter für die Eingabe des Füllniveaus"
+  },
+  "placeholder.prompt": {
+    "message": "Geben Sie den Stil des zu generierenden Videos ein, z. B.: bewegend",
+    "description": "Platzhaltertext im Eingabefeld"
+  },
+  "placeholder.negativePrompt": {
+    "message": "Geben Sie den negativen Stil des zu generierenden Videos ein, nicht mehr als 200 Zeichen",
+    "description": "Platzhaltertext im Eingabefeld"
+  },
+  "placeholder.position": {
+    "message": "Bitte wählen...",
+    "description": "Platzhalter für die Eingabe der Position"
+  },
+  "placeholder.aspectRatio": {
+    "message": "Bitte wählen...",
+    "description": "Platzhalter für die Eingabe des Seitenverhältnisses"
+  },
+  "placeholder.preset": {
+    "message": "Bitte wählen...",
+    "description": "Platzhalter für die Eingabe der Voreinstellung"
+  },
+  "placeholder.markerShape": {
+    "message": "Bitte wählen...",
+    "description": "Platzhalter für die Eingabe der Markierungsform"
+  },
+  "placeholder.rotate": {
+    "message": "Bitte wählen...",
+    "description": "Platzhalter für die Eingabe der Drehung"
+  },
+  "placeholder.subMarker": {
+    "message": "Bitte wählen...",
+    "description": "Platzhalter für die Eingabe des Untermarkierungs"
+  },
+  "button.precise": {
+    "message": "Präzise",
+    "description": "Schaltflächentext zur Generierung von Kling-Videos"
+  },
+  "button.creative": {
+    "message": "Kreativ",
+    "description": "Schaltflächentext zur Generierung von Kling-Videos"
+  },
+  "button.generate": {
+    "message": "Generieren",
+    "description": "Schaltflächentext zur Generierung von Kling-Videos"
+  },
+  "button.extend": {
+    "message": "Video erweitern",
+    "description": "Text des Buttons zum Erweitern des Videos"
+  },
+  "button.download": {
+    "message": "Video herunterladen",
+    "description": "Text des Buttons zum Herunterladen des Videos"
+  },
+  "button.uploadImageUrl": {
+    "message": "Bild hochladen",
+    "description": "Text des Buttons zum Hochladen eines Bildes"
+  },
+  "button.uploadVideoUrl": {
+    "message": "Video hochladen",
+    "description": "Text des Buttons zum Hochladen eines Videos"
+  },
+  "button.uploadReferences": {
+    "message": "Hochladen",
+    "description": "Text des Buttons, der es dem Benutzer ermöglicht, Referenzen hochzuladen"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "Maximal 1 Bild kann hochgeladen werden",
+    "description": "Fehlermeldung, wenn die Anzahl der hochgeladenen Bilder das Limit überschreitet"
+  },
+  "message.uploadReferencesSuccess": {
+    "message": "Bild erfolgreich hochgeladen",
+    "description": "Erfolgsmeldung, wenn das Bild erfolgreich hochgeladen wurde"
+  },
+  "message.uploadReferencesError": {
+    "message": "Bild hochladen fehlgeschlagen, bitte später erneut versuchen",
+    "description": "Fehlermeldung, wenn das Hochladen des Bildes fehlschlägt"
+  },
+  "message.startingTask": {
+    "message": "Starte Aufgabe...",
+    "description": "Meldung, wenn die Zeichnungsaufgabe beginnt"
+  },
+  "message.startTaskSuccess": {
+    "message": "Generierungsaufgabe erfolgreich gestartet",
+    "description": "Erfolgsmeldung, wenn die Aufgabe erfolgreich gestartet wurde"
+  },
+  "message.startTaskFailed": {
+    "message": "Aufgabe konnte nicht gestartet werden, bitte kontaktieren Sie den Administrator",
+    "description": "Fehlermeldung, wenn das Starten der Zeichnungsaufgabe fehlschlägt"
+  },
+  "message.usedUp": {
+    "message": "Ihr Guthaben ist aufgebraucht, bitte kaufen Sie mehr Guthaben, um fortzufahren",
+    "description": "Meldung, wenn das Guthaben aufgebraucht ist"
+  },
+  "message.generating": {
+    "message": "Wird generiert...",
+    "description": "Meldung, wenn das Bild generiert wird"
+  },
+  "message.downloadVideo": {
+    "message": "Dieses Video herunterladen",
+    "description": "Meldung, wenn das Bild generiert wird"
+  },
+  "message.extendVideo": {
+    "message": "Fortfahren mit der Generierung dieses Videos",
+    "description": "Meldung, wenn das Bild generiert wird"
+  },
+  "message.generateFailed": {
+    "message": "Bildgenerierung fehlgeschlagen",
+    "description": "Meldung, wenn die Bildgenerierung fehlschlägt"
+  },
+  "message.uploadVideoExceed": {
+    "message": "Anzahl der hochgeladenen Erstbildbilder überschreitet das Limit",
+    "description": "Fehlermeldung, wenn die Anzahl der hochgeladenen Erstbildbilder das Limit überschreitet"
+  },
+  "message.uploadVideoSizeExceed": {
+    "message": "Die hochgeladene Dateigröße darf 10 MB nicht überschreiten!",
+    "description": "Fehlermeldung, wenn die hochgeladene Dateigröße 10 MB überschreitet"
+  },
+  "message.uploadVideoTypeFailed": {
+    "message": "Die hochgeladene Datei muss im MP4-Format sein!",
+    "description": "Fehlermeldung, wenn die hochgeladene Datei nicht im MP4-Format ist"
+  },
+  "message.uploadStartImageExceed": {
+    "message": "Anzahl der hochgeladenen Erstbildbilder überschreitet das Limit",
+    "description": "Fehlermeldung, wenn die Anzahl der hochgeladenen Erstbildbilder das Limit überschreitet"
+  },
+  "message.uploadEndImageExceed": {
+    "message": "Anzahl der hochgeladenen Endbildbilder überschreitet das Limit",
+    "description": "Fehlermeldung, wenn die Anzahl der hochgeladenen Endbildbilder das Limit überschreitet"
+  },
+  "message.uploadStartImageError": {
+    "message": "Hochladen des Erstbildes fehlgeschlagen",
+    "description": "Fehlermeldung, wenn das Hochladen des Erstbildes fehlschlägt"
+  },
+  "message.uploadVideoError": {
+    "message": "Hochladen des Videos fehlgeschlagen",
+    "description": "Fehlermeldung, wenn das Hochladen des Videos fehlschlägt"
+  },
+  "message.uploadEndImageError": {
+    "message": "Hochladen des Endbildes fehlgeschlagen",
+    "description": "Fehlermeldung, wenn das Hochladen des Endbildes fehlschlägt"
+  },
+  "message.uploadDocumentsError": {
+    "message": "Hochladen des Dokuments fehlgeschlagen",
+    "description": "Fehlermeldung, wenn das Hochladen des Dokuments fehlschlägt"
+  },
+  "message.noOperations": {
+    "message": "Keine verfügbaren Operationen",
+    "description": "Meldung, wenn keine verfügbaren Operationen vorhanden sind"
+  },
+  "message.noTasks": {
+    "message": "Keine historischen Aufgaben, bitte klicken Sie links auf 'Video generieren'",
+    "description": "Meldung, wenn keine Aufgaben vorhanden sind"
+  }
+}

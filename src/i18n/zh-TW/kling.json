@@ -1,0 +1,122 @@
+{
+  "name.taskId": {
+    "message": "任务 ID",
+    "description": "任务的 ID"
+  },
+  "name.type": {
+    "message": "类型",
+    "description": "要生成的 Kling视频的内容类型，如'链接'、'文本'等"
+  },
+  "name.modeStd": {
+    "message": "标准",
+    "description": "Kling视频的标准模式"
+  },
+  "button.extend": {
+    "message": "扩展视频",
+    "description": "扩展视频按钮文本"
+  },
+  "button.download": {
+    "message": "下载视频",
+    "description": "下载视频按钮文本"
+  },
+  "button.uploadImageUrl": {
+    "message": "上传图片",
+    "description": "上传图片的按钮文本"
+  },
+  "button.uploadVideoUrl": {
+    "message": "上传视频",
+    "description": "上传视频的按钮文本"
+  },
+  "button.uploadReferences": {
+    "message": "上传",
+    "description": "按钮文本，允许用户上传参考"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "最多可上传 1 张图片",
+    "description": "上传的图片数量超过限制时的错误消息"
+  },
+  "message.uploadReferencesSuccess": {
+    "message": "成功上传图片",
+    "description": "成功上传图片时的成功消息"
+  },
+  "message.uploadReferencesError": {
+    "message": "上传图片失败，请稍后重试",
+    "description": "图片上传失败时的错误消息"
+  },
+  "message.startingTask": {
+    "message": "正在启动任务...",
+    "description": "绘图任务开始时的消息"
+  },
+  "message.startTaskSuccess": {
+    "message": "成功发起生成任务",
+    "description": "成功启动任务时的成功消息"
+  },
+  "message.startTaskFailed": {
+    "message": "发起任务失败，请联系管理员",
+    "description": "启动绘图任务失败时的错误消息"
+  },
+  "message.usedUp": {
+    "message": "您的积分已用完，请购买更多积分后继续使用",
+    "description": "已用完时的消息"
+  },
+  "message.generating": {
+    "message": "生成中...",
+    "description": "图像正在生成时的消息"
+  },
+  "message.downloadVideo": {
+    "message": "下载此视频",
+    "description": "下载视频时的消息"
+  },
+  "message.extendVideo": {
+    "message": "继续生成此视频",
+    "description": "继续生成视频时的消息"
+  },
+  "message.generateFailed": {
+    "message": "生成图像失败",
+    "description": "图像生成失败时的消息"
+  },
+  "message.uploadVideoExceed": {
+    "message": "上传首帧图片数量超过限制",
+    "description": "上传首帧图片数量超过限制时的错误信息"
+  },
+  "message.uploadVideoSizeExceed": {
+    "message": "上传文件大小不能超过 10MB!",
+    "description": "上传文件大小不能超过 10MB!时的错误信息"
+  },
+  "message.uploadVideoTypeFailed": {
+    "message": "上传文件必须是 MP4 格式!",
+    "description": "上传文件必须是 MP4 格式!的错误信息"
+  },
+  "message.uploadStartImageExceed": {
+    "message": "上传首帧图片数量超过限制",
+    "description": "上传首帧图片数量超过限制时的错误信息"
+  },
+  "message.uploadEndImageExceed": {
+    "message": "上传尾帧图片数量超过限制",
+    "description": "上传尾帧图片数量超过限制时的错误信息"
+  },
+  "message.uploadStartImageError": {
+    "message": "上传首帧图片失败",
+    "description": "上传首帧图片失败时的错误信息"
+  },
+  "message.uploadVideoError": {
+    "message": "上传视频失败",
+    "description": "上传视频失败时的错误信息"
+  },
+  "message.uploadEndImageError": {
+    "message": "上传尾帧图片失败",
+    "description": "上传尾帧图片失败时的错误信息"
+  },
+  "message.uploadDocumentsError": {
+    "message": "上传文档失败",
+    "description": "上传文档失败时的错误信息"
+  },
+  "message.noOperations": {
+    "message": "没有可用操作",
+    "description": "没有可用操作时的消息"
+  },
+  "message.noTasks": {
+    "message": "没有历史任务，请点击左方生成视频",
+    "description": "没有任务时的消息"
+  }
+}

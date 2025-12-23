@@ -1,0 +1,582 @@
+{
+  "button.setup": {
+    "message": "Einrichten",
+    "description": "按钮文本，用于设置某些内容"
+  },
+  "button.start": {
+    "message": "Starten",
+    "description": "按钮文本，用于开始某些操作"
+  },
+  "button.copy": {
+    "message": "Kopieren",
+    "description": "按钮文本，用于设置某些内容"
+  },
+  "button.copied": {
+    "message": "Kopiert",
+    "description": "按钮文本，用于表示内容已复制"
+  },
+  "button.restart": {
+    "message": "Neu generieren",
+    "description": "按钮文本，用于设置某些内容"
+  },
+  "button.preview": {
+    "message": "Vorschau",
+    "description": "按钮文本，用于通过URL打开预览某个文件"
+  },
+  "button.seeRawImage": {
+    "message": "Originalbild ansehen",
+    "description": "按钮文本，用于查看原始图片"
+  },
+  "button.seeRawVideo": {
+    "message": "Video ansehen",
+    "description": "按钮文本，用于查看原始图片"
+  },
+  "button.edit": {
+    "message": "Bearbeiten",
+    "description": "按钮文本，用于编辑某些内容"
+  },
+  "button.login": {
+    "message": "Anmelden",
+    "description": "按钮文本，用于登录"
+  },
+  "button.logout": {
+    "message": "Abmelden",
+    "description": "按钮文本，用于退出登录"
+  },
+  "button.new": {
+    "message": "Neu",
+    "description": "按钮文本，用于创建新项目"
+  },
+  "button.delete": {
+    "message": "Löschen",
+    "description": "按钮文本，用于删除某些内容"
+  },
+  "button.confirm": {
+    "message": "Bestätigen",
+    "description": "按钮文本，用于确认某些内容"
+  },
+  "button.cancel": {
+    "message": "Abbrechen",
+    "description": "按钮文本，用于取消某些操作"
+  },
+  "button.alert": {
+    "message": "Warnung",
+    "description": "按钮文本，用于警告某些内容"
+  },
+  "button.info": {
+    "message": "Information",
+    "description": "按钮文本，用于显示信息"
+  },
+  "button.publish": {
+    "message": "Veröffentlichen",
+    "description": "按钮文本，用于发布某些内容"
+  },
+  "button.watch": {
+    "message": "Ansehen",
+    "description": "按钮文本，用于观看某些内容"
+  },
+  "button.verify": {
+    "message": "Identitätsprüfung",
+    "description": "按钮文本，用于让用户进行实名认证"
+  },
+  "button.profile": {
+    "message": "Profil",
+    "description": "按钮文本，用于显示个人资料"
+  },
+  "button.console": {
+    "message": "Konsole",
+    "description": "按钮文本，用于显示控制台页面以控制网页中的某些内容"
+  },
+  "button.learn": {
+    "message": "Lernen",
+    "description": "按钮文本，用于让用户学习某些内容"
+  },
+  "button.buy": {
+    "message": "Kaufen",
+    "description": "按钮文本，用于让用户购买某些内容"
+  },
+  "button.try": {
+    "message": "Versuchen",
+    "description": "按钮文本，用于让用户尝试某些内容"
+  },
+  "button.startForFree": {
+    "message": "Kostenlos starten",
+    "description": "按钮文本，用于让用户免费开始使用"
+  },
+  "button.apply": {
+    "message": "Anwenden",
+    "description": "按钮文本，用于让用户申请API服务"
+  },
+  "button.refresh": {
+    "message": "Aktualisieren",
+    "description": "按钮文本，用于刷新页面"
+  },
+  "button.pay": {
+    "message": "Bezahlen",
+    "description": "按钮文本，用于让用户支付服务费用"
+  },
+  "button.repay": {
+    "message": "Weiter bezahlen",
+    "description": "按钮文本，用于让用户继续支付服务费用"
+  },
+  "button.applied": {
+    "message": "Angewendet",
+    "description": "按钮文本，用于显示用户已经申请了该服务"
+  },
+  "button.acquire": {
+    "message": "Erhalten",
+    "description": "按钮文本，用于让用户获取API服务的令牌或密钥"
+  },
+  "button.fillExample": {
+    "message": "Beispiel ausfüllen",
+    "description": "按钮文本，用于让用户填写示例数据"
+  },
+  "button.buyMore": {
+    "message": "Mehr kaufen",
+    "description": "按钮文本，用于让用户购买更多内容"
+  },
+  "button.update": {
+    "message": "Aktualisieren",
+    "description": "按钮文本，用于更新某些内容"
+  },
+  "button.view": {
+    "message": "Ansehen",
+    "description": "按钮文本，用于查看某些内容"
+  },
+  "button.create": {
+    "message": "Erstellen",
+    "description": "按钮文本，用于创建某些内容"
+  },
+  "button.referralEarnings": {
+    "message": "Empfehlungseinnahmen",
+    "description": "按钮文本，用于显示推荐收益，表示用户通过邀请他人使用服务可以赚钱"
+  },
+  "button.finish": {
+    "message": "Fertigstellen",
+    "description": "按钮文本，用于完成某些内容"
+  },
+  "entity.id": {
+    "message": "ID",
+    "description": "用于显示实体的唯一标识符"
+  },
+  "entity.type": {
+    "message": "Typ",
+    "description": "用于显示实体的类型"
+  },
+  "entity.website": {
+    "message": "Ace Data Cloud",
+    "description": "网站名称，无需翻译，保持为'Ace Data Cloud'"
+  },
+  "entity.copyright": {
+    "message": "Urheberrecht",
+    "description": "用于显示版权信息的文本"
+  },
+  "entity.platform": {
+    "message": "Plattform",
+    "description": "Text, der angibt, dass dies die Plattform des API-Dienstes ist"
+  },
+  "entity.title": {
+    "message": "Titel",
+    "description": "Der Titel der Entität"
+  },
+  "entity.icon": {
+    "message": "Symbol",
+    "description": "Das Symbol der Entität"
+  },
+  "entity.status": {
+    "message": "Status",
+    "description": "Der Status der Entität"
+  },
+  "status.loading": {
+    "message": "Wird geladen...",
+    "description": "Statusnachricht, die angezeigt wird, während der Inhalt geladen wird"
+  },
+  "entity.operation": {
+    "message": "Operation",
+    "description": "Die Operation der Entität"
+  },
+  "entity.description": {
+    "message": "Beschreibung",
+    "description": "Die Beschreibung der Entität"
+  },
+  "entity.createdAt": {
+    "message": "Erstellt am",
+    "description": "Die Zeit, zu der die Entität erstellt wurde"
+  },
+  "entity.updatedAt": {
+    "message": "Aktualisiert am",
+    "description": "Die Zeit, zu der die Entität aktualisiert wurde"
+  },
+  "entity.order": {
+    "message": "Bestellung",
+    "description": "Die Bestellung der Entität, die Betrag und Dienstleistungsinformationen enthält, für die der Benutzer bezahlen muss"
+  },
+  "message.noTasks": {
+    "message": "Keine historischen Aufgaben, bitte starten Sie eine neue Aufgabe～",
+    "description": "Nachricht, wenn keine Aufgaben vorhanden sind"
+  },
+  "message.usedAmount": {
+    "message": "Verwendeter Betrag",
+    "description": "Zur Anzeige des bereits verwendeten Betrags für den Dienst"
+  },
+  "message.remainingAmount": {
+    "message": "Verbleibender Betrag",
+    "description": "Zur Anzeige des verbleibenden Betrags für den Dienst"
+  },
+  "message.copied": {
+    "message": "Erfolgreich kopiert",
+    "description": "Nachricht, die anzeigt, dass der Inhalt erfolgreich kopiert wurde"
+  },
+  "message.restart": {
+    "message": "Neu generieren",
+    "description": "Nachricht, die anzeigt, dass der Inhalt erfolgreich neu generiert wurde"
+  },
+  "message.confirmDelete": {
+    "message": "Möchten Sie wirklich löschen?",
+    "description": "Nachricht zur Bestätigung, ob der Benutzer bestimmte Inhalte löschen möchte"
+  },
+  "message.expiredAt": {
+    "message": "Ablaufdatum",
+    "description": "Zur Anzeige des Ablaufdatums des Dienstes"
+  },
+  "message.alert": {
+    "message": "Warnung",
+    "description": "Nachricht zur Warnung des Benutzers"
+  },
+  "message.info": {
+    "message": "Freundliche Erinnerung",
+    "description": "Nachricht zur Anzeige von Informationen"
+  },
+  "message.free": {
+    "message": "Kostenlos",
+    "description": "Nachricht zur Anzeige, dass der Dienst kostenlos ist, was bedeutet, dass der Benutzer nicht bezahlen muss"
+  },
+  "message.startPrice": {
+    "message": "Startpreis",
+    "description": "Nachricht zur Anzeige des niedrigsten Preises für den Dienst"
+  },
+  "message.joinDiscord": {
+    "message": "Discord beitreten",
+    "description": "Nachricht, um den Benutzer einzuladen, dem Discord-Kanal beizutreten"
+  },
+  "message.addWeChat": {
+    "message": "WeChat hinzufügen",
+    "description": "Nachricht, um den Benutzer einzuladen, WeChat hinzuzufügen"
+  },
+  "message.serviceTech": {
+    "message": "Technischer Support",
+    "description": "Nachricht zur Anzeige des technischen Supports für den Dienst"
+  },
+  "message.businessCooperation": {
+    "message": "Geschäftliche Zusammenarbeit",
+    "description": "Nachricht zur Anzeige der geschäftlichen Zusammenarbeit"
+  },
+  "message.noData": {
+    "message": "Keine Daten",
+    "description": "Nachricht zur Anzeige, dass keine Daten in der Tabelle oder Liste vorhanden sind"
+  },
+  "nav.home": {
+    "message": "Startseite",
+    "description": "Text in der Navigationsleiste der Website, um die Startseite anzuzeigen"
+  },
+  "nav.content": {
+    "message": "Inhalt",
+    "description": "Text in der Navigationsleiste der Website, um die Inhaltsseite anzuzeigen"
+  },
+  "nav.category": {
+    "message": "Kategorie",
+    "description": "Text in der Navigationsleiste der Website, um die Kategorieseite anzuzeigen"
+  },
+  "nav.service": {
+    "message": "Dienst",
+    "description": "Text in der Navigationsleiste der Website, um die Dienstleistungsseite anzuzeigen"
+  },
+  "nav.profile": {
+    "message": "Ich",
+    "description": "Text in der Navigationsleiste der Website, um die Profilseite anzuzeigen"
+  },
+  "nav.products": {
+    "message": "Produkte",
+    "description": "Text in der Navigationsleiste der Website, um die Produktseite anzuzeigen"
+  },
+  "nav.referral": {
+    "message": "Empfehlungsgewinne",
+    "description": "Text in der Navigationsleiste der Website, um die Empfehlungsseite anzuzeigen"
+  },
+  "nav.apiPlatform": {
+    "message": "API-Plattform",
+    "description": "Text in der Navigationsleiste der Website, um die API-Plattformseite anzuzeigen"
+  },
+  "nav.document": {
+    "message": "Dokumentation",
+    "description": "Text in der Navigationsleiste der Website, um die Dokumentationsseite anzuzeigen"
+  },
+  "nav.console": {
+    "message": "Konsole",
+    "description": "Text in der Navigationsleiste der Website, um die Konsolenseite anzuzeigen"
+  },
+  "nav.chatgpt": {
+    "message": "ChatGPT",
+    "description": "Text in der Navigationsleiste der Website, um die ChatGPT-Seite anzuzeigen, bitte diesen Schlüssel nicht übersetzen, muss als 'ChatGPT' beibehalten werden"
+  },
+  "nav.deepseek": {
+    "message": "DeepSeek",
+    "description": "Text in der Navigationsleiste der Website, um die DeepSeek-Seite anzuzeigen, bitte diesen Schlüssel nicht übersetzen, muss als 'DeepSeek' beibehalten werden"
+  },
+  "nav.grok": {
+    "message": "Grok",
+    "description": "Text in der Navigationsleiste der Website, um die Grok-Seite anzuzeigen, bitte diesen Schlüssel nicht übersetzen, muss als 'Grok' beibehalten werden"
+  },
+  "nav.chat": {
+    "message": "Chat",
+    "description": "Text in der Navigationsleiste der Website, um die Chat-Seite anzuzeigen, bitte diesen Schlüssel nicht übersetzen, muss als 'Chat' beibehalten werden"
+  },
+  "nav.veo": {
+    "message": "Veo",
+    "description": "Text in der Navigationsleiste der Website, um die Chat-Seite anzuzeigen, bitte diesen Schlüssel nicht übersetzen, muss als 'Veo' beibehalten werden"
+  },
+  "nav.sora": {
+    "message": "Sora",
+    "description": "Text in der Navigationsleiste der Website, um die Chat-Seite anzuzeigen, bitte diesen Schlüssel nicht übersetzen, muss als 'Sora' beibehalten werden"
+  },
+  "nav.midjourney": {
+    "message": "Midjourney",
+    "description": "Text in der Navigationsleiste der Website, um die Midjourney-Seite anzuzeigen, bitte dieses Feld nicht übersetzen, muss als 'Midjourney' beibehalten werden"
+  },
+  "nav.qrart": {
+    "message": "QRArt",
+    "description": "Text in der Navigationsleiste der Website, um die QRArt-Seite anzuzeigen, bitte dieses Feld nicht übersetzen, muss als 'QRArt' beibehalten werden"
+  },
+  "nav.suno": {
+    "message": "Suno",
+    "description": "Text in der Navigationsleiste der Website, um die Suno-Seite anzuzeigen, bitte dieses Feld nicht übersetzen, muss als 'Suno' beibehalten werden"
+  },
+  "nav.pixverse": {
+    "message": "Pixverse",
+    "description": "Text in der Navigationsleiste der Website, um die Pixverse-Seite anzuzeigen, bitte dieses Feld nicht übersetzen, muss als 'Pixverse' beibehalten werden"
+  },
+  "nav.flux": {
+    "message": "Flux",
+    "description": "Text in der Navigationsleiste der Website, um die Flux-Seite anzuzeigen, bitte dieses Feld nicht übersetzen, muss als 'Flux' beibehalten werden"
+  },
+  "nav.nanobanana": {
+    "message": "Nano Banana",
+    "description": "Text in der Navigationsleiste der Website, um die Nano Banana-Seite anzuzeigen, bitte dieses Feld nicht übersetzen, muss als 'Nano Banana' beibehalten werden"
+  },
+  "nav.luma": {
+    "message": "Luma",
+    "description": "Text in der Navigationsleiste der Website, um die Luma-Seite anzuzeigen, bitte dieses Feld nicht übersetzen, muss als 'Luma' beibehalten werden"
+  },
+  "nav.pika": {
+    "message": "Pika",
+    "description": "Text in der Navigationsleiste der Website, um die Pika-Seite anzuzeigen, bitte dieses Feld nicht übersetzen, muss als 'Pika' beibehalten werden"
+  },
+  "nav.kling": {
+    "message": "Kling",
+    "description": "Text in der Navigationsleiste der Website, um die Kling-Seite anzuzeigen, bitte dieses Feld nicht übersetzen, muss als 'Kling' beibehalten werden"
+  },
+  "nav.hailuo": {
+    "message": "Hailuo",
+    "description": "Text in der Navigationsleiste der Website, um die Hailuo-Seite anzuzeigen, bitte dieses Feld nicht übersetzen, muss als 'Hailuo' beibehalten werden"
+  },
+  "nav.image": {
+    "message": "Bild",
+    "description": "Text in der Navigationsleiste der Website, um die Bildseite anzuzeigen"
+  },
+  "nav.music": {
+    "message": "Musik",
+    "description": "Text in der Navigationsleiste der Website, um die Musikseite anzuzeigen"
+  },
+  "nav.video": {
+    "message": "Video",
+    "description": "Text in der Navigationsleiste der Website, um die Videoseite anzuzeigen"
+  },
+  "nav.distribution": {
+    "message": "Empfohlene Einnahmen",
+    "description": "Text in der Navigationsleiste der Website, um die Seite für empfohlene Einnahmen anzuzeigen"
+  },
+  "nav.logOut": {
+    "message": "Abmelden",
+    "description": "Text in der Navigationsleiste der Website, um sich abzumelden"
+  },
+  "nav.site": {
+    "message": "Site-Konfiguration",
+    "description": "Text in der Navigationsleiste der Website, um die Seite für die Site-Konfiguration anzuzeigen"
+  },
+  "nav.setting": {
+    "message": "Einstellungen",
+    "description": "Text in der Navigationsleiste der Website, um die Einstellungsseite anzuzeigen"
+  },
+  "nav.headshots": {
+    "message": "AI-Porträts",
+    "description": "Text in der Navigationsleiste der Website, um die Seite für AI-Porträts anzuzeigen"
+  },
+  "nav.locale": {
+    "message": "Spracheinstellungen",
+    "description": "Text in der Navigationsleiste der Website, um die Sprache zu ändern"
+  },
+  "nav.support": {
+    "message": "Kundensupport",
+    "description": "Text in der Navigationsleiste der Website, um die Unterstützungsseite anzuzeigen"
+  },
+  "nav.darkMode": {
+    "message": "Dunkelmodus",
+    "description": "Text in der Navigationsleiste der Website, um zum dunklen Thema zu wechseln"
+  },
+  "title.alert": {
+    "message": "Alarm",
+    "description": "Titel der Alarmnachricht"
+  },
+  "title.placeholderOfSelect": {
+    "message": "Bitte auswählen",
+    "description": "Platzhalter für das Auswahlfeld"
+  },
+  "title.placeholderOfInput": {
+    "message": "Bitte ausfüllen",
+    "description": "Platzhalter für das Eingabefeld"
+  },
+  "title.allApplications": {
+    "message": "Alle Anwendungen",
+    "description": "Titel der Seite, die alle Anwendungen anzeigt"
+  },
+  "title.allOrders": {
+    "message": "Alle Bestellungen",
+    "description": "Titel der Seite, die alle Bestellungen anzeigt"
+  },
+  "title.orderInfo": {
+    "message": "Bestellinformationen",
+    "description": "Titel der Seite, die die Bestellinformationen anzeigt"
+  },
+  "title.buyMore": {
+    "message": "Mehr kaufen",
+    "description": "Titel der Seite, die den Benutzer zum Kauf von mehr auffordert"
+  },
+  "title.distribution": {
+    "message": "Empfohlene Einnahmen",
+    "description": "Titel der Seite, die empfohlene Einnahmen anzeigt, was bedeutet, dass Benutzer durch die Einladung anderer zur Nutzung des Dienstes Geld verdienen können"
+  },
+  "title.site": {
+    "message": "Site-Konfiguration",
+    "description": "Titel der Seite, die die Site-Konfiguration anzeigt"
+  },
+  "title.distributionHistory": {
+    "message": "Empfehlungshistorie",
+    "description": "Titel der Seite, die die Empfehlungshistorie anzeigt"
+  },
+  "title.invitee": {
+    "message": "Einladender",
+    "description": "Titel der Seite, die den Einladenden anzeigt"
+  },
+  "title.allUsages": {
+    "message": "Nutzungsverlauf",
+    "description": "Titel der Seite, die alle Nutzungsaufzeichnungen des API-Dienstes anzeigt"
+  },
+  "title.allCredentials": {
+    "message": "Zugangsdaten",
+    "description": "Titel der Seite, die alle Zugangsdaten anzeigt, die zum Zugriff auf die API verwendet werden"
+  },
+  "about.title1": {
+    "message": "Kontaktieren Sie uns",
+    "description": "Titel des Abschnitts, der die Kontaktinformationen anzeigt"
+  },
+  "about.title2": {
+    "message": "Ressourcen",
+    "description": "Titel des Abschnitts, der die Links anzeigt"
+  },
+  "about.title3": {
+    "message": "Links",
+    "description": "Titel des Abschnitts, der Unterstützungsinformationen anzeigt"
+  },
+  "about.address": {
+    "message": "USA Delaware Middletown N Broad St, Büro 201",
+    "description": "Die Adresse des Unternehmens"
+  },
+  "about.email": {
+    "message": "office@acedata.cloud",
+    "description": "Die E-Mail-Adresse des Unternehmens"
+  },
+  "about.link1": {
+    "message": "Dienstleistungen",
+    "description": "Link zur Dienstleistungsseite"
+  },
+  "about.link2": {
+    "message": "Dokumentation",
+    "description": "Link zur Dokumentationsseite"
+  },
+  "about.link3": {
+    "message": "Konsole",
+    "description": "Link zur Konsolenseite"
+  },
+  "about.link4": {
+    "message": "Profil",
+    "description": "Link zur Profilseite"
+  },
+  "about.link5": {
+    "message": "Zentrum",
+    "description": "Link zur Zentrumseite"
+  },
+  "about.link6": {
+    "message": "Empfohlene Einnahmen",
+    "description": "Link zur Seite über empfohlene Einnahmen"
+  },
+  "about.link7": {
+    "message": "Unterstützung",
+    "description": "Link zur Unterstützungsseite"
+  },
+  "about.link8": {
+    "message": "Nutzungsbedingungen",
+    "description": "Link zur Seite mit den Nutzungsbedingungen"
+  },
+  "about.link9": {
+    "message": "Datenschutzrichtlinie",
+    "description": "Link zur Seite mit der Datenschutzrichtlinie"
+  },
+  "theme.light": {
+    "message": "Helles Thema",
+    "description": "Name des hellen Themen"
+  },
+  "theme.dark": {
+    "message": "Dunkles Thema",
+    "description": "Name des dunklen Themen"
+  },
+  "theme.system": {
+    "message": "System",
+    "description": "Name des Systemthemen, das anzeigt, dass das Thema basierend auf den Systemeinstellungen automatisch gewechselt wird"
+  },
+  "settings.general": {
+    "message": "Allgemeine Einstellungen",
+    "description": "Titel des Abschnitts für allgemeine Einstellungen auf der Einstellungsseite"
+  },
+  "settings.language": {
+    "message": "Sprache",
+    "description": "Titel des Abschnitts für Spracheinstellungen auf der Einstellungsseite"
+  },
+  "settings.theme": {
+    "message": "Thema",
+    "description": "Titel des Abschnitts für Themeneinstellungen auf der Einstellungsseite"
+  },
+  "settings.seo": {
+    "message": "SEO-Einstellungen",
+    "description": "Titel des Abschnitts für SEO-Einstellungen auf der Einstellungsseite"
+  },
+  "settings.site": {
+    "message": "Website-Einstellungen",
+    "description": "Titel des Abschnitts für Website-Einstellungen auf der Einstellungsseite"
+  },
+  "settings.distribution": {
+    "message": "Verteilungseinstellungen",
+    "description": "Titel des Abschnitts für Verteilungseinstellungen auf der Einstellungsseite"
+  },
+  "settings.function": {
+    "message": "Funktionseinstellungen",
+    "description": "Titel des Abschnitts für Funktionseinstellungen auf der Einstellungsseite"
+  },
+  "nav.gemini": {
+    "message": "Gemini",
+    "description": "Text in der Navigationsleiste der Website, um die Gemini-Seite anzuzeigen, muss als 'Gemini' bleiben"
+  },
+  "nav.claude": {
+    "message": "Claude",
+    "description": "Text in der Navigationsleiste der Website, um die Claude-Seite anzuzeigen, muss als 'Claude' bleiben"
+  }
+}

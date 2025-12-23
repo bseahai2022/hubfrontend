@@ -1,0 +1,394 @@
+{
+  "field.title": {
+    "message": "Naslov sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.origin": {
+    "message": "Domen sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.description": {
+    "message": "Opis sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.keywords": {
+    "message": "Ključne reči sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.logo": {
+    "message": "Logo sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.favicon": {
+    "message": "Favicon sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.qr": {
+    "message": "QR kod",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.url": {
+    "message": "Link",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.admins": {
+    "message": "ID administratora sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.distributionDefaultInviterId": {
+    "message": "ID podrazumevanog pozivaoca",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.distributionForceInviterId": {
+    "message": "ID obaveznog pozivaoca",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresChat": {
+    "message": "Chat",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresVeo": {
+    "message": "Veo",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresSora": {
+    "message": "Sora",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresGrok": {
+    "message": "Grok",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresDeepseek": {
+    "message": "Deepseek",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresChatgpt": {
+    "message": "ChatGPT",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresMidjourney": {
+    "message": "Midjourney",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresChatdoc": {
+    "message": "Chatdoc",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresQrart": {
+    "message": "Qrart",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresLuma": {
+    "message": "Luma",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresPixverse": {
+    "message": "Pixverse",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresPika": {
+    "message": "Pika",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresKling": {
+    "message": "Kling",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresHailuo": {
+    "message": "Hailuo",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresHeadshots": {
+    "message": "AI fotografije",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresSuno": {
+    "message": "Suno",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresFlux": {
+    "message": "Flux",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresNanobanana": {
+    "message": "Nano Banana",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresSupport": {
+    "message": "Korisnička podrška",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "field.featuresI18n": {
+    "message": "Podrška za više jezika",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.basicConfig": {
+    "message": "Osnovna konfiguracija",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.seoConfig": {
+    "message": "SEO konfiguracija",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editAdmins": {
+    "message": "Uredi administratore",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.featuresConfig": {
+    "message": "Konfiguracija funkcija",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editTitle": {
+    "message": "Uredi naslov",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editOrigin": {
+    "message": "Uredi domen",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editKeywords": {
+    "message": "Uredi ključne reči",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editLogo": {
+    "message": "Uredi logo",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editFavicon": {
+    "message": "Uredi favicon",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editDescription": {
+    "message": "Uredi opis",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.distributionConfig": {
+    "message": "Konfiguracija distribucije",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editDistributionDefaultInviterId": {
+    "message": "Uredi podrazumevanog pozivaoca",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editDistributionForceInviterId": {
+    "message": "Uredi obaveznog pozivaoca",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editQR": {
+    "message": "Uredi QR kod",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "title.editUrl": {
+    "message": "Uredi link",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "placeholder.title": {
+    "message": "Unesite naslov sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "placeholder.origin": {
+    "message": "Unesite domen sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "placeholder.editUrl": {
+    "message": "Unesite link",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "placeholder.description": {
+    "message": "Unesite opis sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "placeholder.keywords": {
+    "message": "Unesite ključne reči sajta",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "placeholder.editDistributionDefaultInviterId": {
+    "message": "Unesite ID podrazumevanog pozivaoca",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "placeholder.editDistributionForceInviterId": {
+    "message": "Unesite ID obaveznog pozivaoca",
+    "description": "Prikazuje se kao naslov u okviru za uređivanje"
+  },
+  "message.uploadImageExceed": {
+    "message": "Prekoračen limit za upload slika",
+    "description": "Poruka o prekoračenju limita za upload slika"
+  },
+  "message.uploadImageError": {
+    "message": "Greška prilikom upload-a slike",
+    "description": "Poruka o grešci prilikom upload-a slike"
+  },
+  "message.editLogoTip": {
+    "message": "Preporučena dimenzija: 200*60px",
+    "description": "Jezik uputstva za upload slike"
+  },
+  "message.editQRTip": {
+    "message": "Preporučena dimenzija: 200*200px",
+    "description": "Jezik uputstva za upload slike"
+  },
+  "message.editFaviconTip": {
+    "message": "Preporučena dimenzija: 32*32px",
+    "description": "Jezik uputstva za upload slike"
+  },
+  "message.editUrl": {
+    "message": "Unesite link",
+    "description": "Uputstvo za unos linka"
+  },
+  "message.atLeastOneAdmin": {
+    "message": "Morate zadržati barem jednog administratora",
+    "description": "Poruka o potrebi za barem jednim administratorom"
+  },
+  "message.distributionDefaultInviterIdTip": {
+    "message": "ID korisnika podrazumevanog pozivaoca. Ako distribucioni link ne sadrži parametar inviter_id, koristiće se ovaj ID kao pozivalac.",
+    "description": "Uputstvo za ID podrazumevanog pozivaoca"
+  },
+  "message.distributionForceInviterIdTip": {
+    "message": "ID korisnika obaveznog pozivaoca. Ako je ovaj ID postavljen, bez obzira na to da li distribucioni link sadrži parametar inviter_id, koristiće se ovaj ID kao pozivalac.",
+    "description": "Uputstvo za ID obaveznog pozivaoca"
+  },
+  "message.originTip": {
+    "message": "Domen sajta, konfiguracija sajta je vezana za domen, domen sajta se ne može menjati.",
+    "description": "Uputstvo za domen sajta"
+  },
+  "message.titleTip": {
+    "message": "Naslov sajta, prikazuje se na kartici pretraživača.",
+    "description": "Uputstvo za naslov sajta"
+  },
+  "message.descriptionTip": {
+    "message": "Opis sajta, nalazi se u metapodacima sajta, koristi se za SEO optimizaciju sajta.",
+    "description": "Uputstvo za opis sajta"
+  },
+  "message.logoTip": {
+    "message": "Logo sajta, prikazuje se na vrhu menija kada se meni proširi.",
+    "description": "Uputstvo za logo sajta"
+  },
+  "message.faviconTip": {
+    "message": "Favicon sajta, prikazuje se na kartici pretraživača.",
+    "description": "Uputstvo za favicon sajta"
+  },
+  "message.adminsTip": {
+    "message": "ID administratora sajta, podrazumevano, prvi korisnik koji kreira sajt postaje administrator, samo administratori sajta mogu upravljati sajtom.",
+    "description": "Uputstvo za administratore sajta"
+  },
+  "message.adminsTip2": {
+    "message": "Ovde možete dodavati ili uklanjati ID-ove administratora, možete posetiti https://auth.acedata.cloud da biste videli ID korisnika",
+    "description": "Uputstvo za administratore sajta"
+  },
+  "message.keywordsTip": {
+    "message": "Ključne reči sajta, nalaze se u metapodacima sajta, koriste se za SEO optimizaciju sajta.",
+    "description": "Uputstvo za ključne reči sajta"
+  },
+  "message.keywordsTip2": {
+    "message": "Ovde možete dodavati ili uklanjati ključne reči sajta, što su ključne reči preciznije, to je bolje za SEO optimizaciju.",
+    "description": "Uputstvo za ključne reči sajta"
+  },
+  "message.featuresChat": {
+    "message": "Uključite ili isključite Chat funkcionalnost.",
+    "description": "Opis Chat funkcionalnosti"
+  },
+  "message.featuresGrok": {
+    "message": "Uključite ili isključite Grok funkcionalnost.",
+    "description": "Opis Grok funkcionalnosti"
+  },
+  "message.featuresDeepseek": {
+    "message": "Uključite ili isključite Deepseek funkcionalnost.",
+    "description": "Opis Deepseek funkcionalnosti"
+  },
+  "message.featuresChatgpt": {
+    "message": "Uključite ili isključite ChatGPT funkcionalnost.",
+    "description": "Opis ChatGPT funkcionalnosti"
+  },
+  "message.featuresMidjourney": {
+    "message": "Uključite ili isključite Midjourney funkcionalnost.",
+    "description": "Opis Midjourney funkcionalnosti"
+  },
+  "message.featuresChatdoc": {
+    "message": "Uključite ili isključite Chatdoc funkcionalnost.",
+    "description": "Opis Chatdoc funkcionalnosti"
+  },
+  "message.featuresQrart": {
+    "message": "Uključite ili isključite Qrart funkcionalnost.",
+    "description": "Opis Qrart funkcionalnosti"
+  },
+  "message.featuresVeo": {
+    "message": "Uključite ili isključite Veo funkcionalnost.",
+    "description": "Opis Veo funkcionalnosti"
+  },
+  "message.featuresSora": {
+    "message": "Uključite ili isključite Sora funkcionalnost.",
+    "description": "Opis Sora funkcionalnosti"
+  },
+  "message.featuresSuno": {
+    "message": "Uključite ili isključite Suno funkcionalnost.",
+    "description": "Opis Suno funkcionalnosti"
+  },
+  "message.featuresPixverse": {
+    "message": "Uključite ili isključite Pixverse funkcionalnost.",
+    "description": "Opis Pixverse funkcionalnosti"
+  },
+  "message.featuresFlux": {
+    "message": "Uključite ili isključite FLux funkcionalnost.",
+    "description": "Opis FLux funkcionalnosti"
+  },
+  "message.featuresNanobanana": {
+    "message": "Uključite ili isključite Nano Banana funkcionalnost.",
+    "description": "Opis Nano Banana funkcionalnosti"
+  },
+  "message.featuresLuma": {
+    "message": "Uključite ili isključite Luma funkcionalnost.",
+    "description": "Opis Luma funkcionalnosti"
+  },
+  "message.featuresPika": {
+    "message": "Uključite ili isključite Pika funkcionalnost.",
+    "description": "Opis Pika funkcionalnosti"
+  },
+  "message.featuresKling": {
+    "message": "Uključite ili isključite Kling funkcionalni modul.",
+    "description": "Opis Kling funkcionalnosti"
+  },
+  "message.featuresHailuo": {
+    "message": "Uključite ili isključite Hailuo funkcionalni modul.",
+    "description": "Opis Hailuo funkcionalnosti"
+  },
+  "message.featuresHeadshots": {
+    "message": "Uključite ili isključite AI identifikacione fotografije funkcionalni modul.",
+    "description": "Opis AI identifikacionih fotografija funkcionalnosti"
+  },
+  "message.featuresSupport": {
+    "message": "Uključite ili isključite korisničku podršku",
+    "description": "Opis funkcionalnosti podrške"
+  },
+  "message.featuresI18n": {
+    "message": "Uključite ili isključite podršku za više jezika, kada je isključena, korisnici mogu koristiti samo podrazumevani jezik.",
+    "description": "Opis podrške za više jezika"
+  },
+  "button.upload": {
+    "message": "Otpremi",
+    "description": "Otpremi"
+  },
+  "button.enabled": {
+    "message": "Omogućeno",
+    "description": "Tekst prekidača koji označava da je omogućeno"
+  },
+  "button.disabled": {
+    "message": "Onemogućeno",
+    "description": "Tekst prekidača koji označava da je onemogućeno"
+  },
+  "field.featuresGemini": {
+    "message": "Gemini",
+    "description": "Prikazano kao naslov u okviru za uređivanje"
+  },
+  "message.featuresGemini": {
+    "message": "Uključite ili isključite Gemini funkcionalni modul.",
+    "description": "Opis Gemini funkcionalnosti"
+  },
+  "field.featuresClaude": {
+    "message": "Claude",
+    "description": "Prikazano kao naslov u okviru za uređivanje"
+  },
+  "message.featuresClaude": {
+    "message": "Uključite ili isključite Claude funkcionalni modul.",
+    "description": "Opis Claude funkcionalnosti"
+  }
+}

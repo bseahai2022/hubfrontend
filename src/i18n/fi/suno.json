@@ -1,0 +1,238 @@
+{
+  "button.extend": {
+    "message": "Jatka generointia",
+    "description": "Jatka generointia -painikkeen teksti"
+  },
+  "button.download": {
+    "message": "Lataa",
+    "description": "Lataa -painikkeen teksti"
+  },
+  "button.more": {
+    "message": "Lisää toimintoja",
+    "description": "Lataa -painikkeen teksti"
+  },
+  "button.uploadAudios": {
+    "message": "Lataa",
+    "description": "Painikkeen teksti, joka sallii käyttäjän ladata viittaus"
+  },
+  "button.video": {
+    "message": "Video",
+    "description": "Videopainikkeen teksti"
+  },
+  "button.download_video": {
+    "message": "Lataa video",
+    "description": "Lataa video -painikkeen teksti"
+  },
+  "button.get_stems": {
+    "message": "Ääniraitojen erottaminen",
+    "description": "Lataa video -painikkeen teksti"
+  },
+  "button.cover_music": {
+    "message": "Musiikin kansiversio",
+    "description": "Lataa video -painikkeen teksti"
+  },
+  "button.concat_music": {
+    "message": "Musiikin yhdistäminen",
+    "description": "Lataa video -painikkeen teksti"
+  },
+  "button.download_audio": {
+    "message": "Lataa musiikki",
+    "description": "Lataa musiikki -painikkeen teksti"
+  },
+  "model.model1": {
+    "message": "v2",
+    "description": "Malli musiikin generointiin"
+  },
+  "model.model2": {
+    "message": "v3",
+    "description": "Malli musiikin generointiin"
+  },
+  "name.instrumental": {
+    "message": "Ilman sanoituksia",
+    "description": "Parametrin 'instrumental' kuvaus"
+  },
+  "name.referenceAudios": {
+    "message": "Viittausmusiikki",
+    "description": "Viittausmusiikin nimi"
+  },
+  "model.model3": {
+    "message": "v3.5",
+    "description": "Malli musiikin generointiin"
+  },
+  "model.model4": {
+    "message": "v4.0",
+    "description": "Malli musiikin generointiin"
+  },
+  "model.model45": {
+    "message": "v4.5",
+    "description": "Malli musiikin generointiin"
+  },
+  "model.model5": {
+    "message": "v5",
+    "description": "Malli musiikin generointiin"
+  },
+  "model.model45plus": {
+    "message": "v4.5-plus",
+    "description": "Malli musiikin generointiin"
+  },
+  "name.taskId": {
+    "message": "Tehtävän ID",
+    "description": "Tehtävän ID"
+  },
+  "name.type": {
+    "message": "Mukautettu malli",
+    "description": "Mukautetun mallin nimi"
+  },
+  "name.prompt": {
+    "message": "Kappaleen kuvaus",
+    "description": "Sisällön syötteen kehotus"
+  },
+  "name.extend": {
+    "message": "Laajenna kappaletta",
+    "description": "Sisällön syötteen kehotus"
+  },
+  "name.cover": {
+    "message": "Musiikin kansiversio kappaleesta",
+    "description": "Sisällön syötteen kehotus"
+  },
+  "name.lyrics": {
+    "message": "Sanoitusten sisältö",
+    "description": "Sanoitusten sisällön syötteen kehotus"
+  },
+  "name.style": {
+    "message": "Kappaleen tyyli",
+    "description": "Kappaleen tyylin sisällön syötteen kehotus"
+  },
+  "name.title": {
+    "message": "Kappaleen otsikko",
+    "description": "Kappaleen otsikon sisällön syötteen kehotus"
+  },
+  "name.failureReason": {
+    "message": "Epäonnistumisen syy",
+    "description": "Tehtävän epäonnistumisen syy"
+  },
+  "name.status": {
+    "message": "Tila",
+    "description": "Tehtävän tila"
+  },
+  "name.traceId": {
+    "message": "Seuranta ID",
+    "description": "Tehtävän seuranta ID"
+  },
+  "name.sunoBot": {
+    "message": "Suno Bot",
+    "description": "Suno-generoijan nimi"
+  },
+  "description.prompt": {
+    "message": "Täytä haluamasi musiikin tyyli ja teema, esimerkiksi akustinen pop lomista",
+    "description": "Parametrin 'prompt' kuvaus"
+  },
+  "description.lyrics": {
+    "message": "Sanoitusten sisältö",
+    "description": "Parametrin 'lyrics' kuvaus"
+  },
+  "description.style": {
+    "message": "Kappaleen tyylin sisältö",
+    "description": "Parametrin 'style' kuvaus"
+  },
+  "description.title": {
+    "message": "Kappaleen otsikon sisältö",
+    "description": "Parametrin 'title' kuvaus"
+  },
+  "description.uploadAudios": {
+    "message": "Lataa musiikkia generoinnin viittauksena, latausprosessi vie hetken, onnistuneen generoinnin jälkeen voit luoda musiikkia ladatun musiikin perusteella",
+    "description": "Viittausparametrin kuvaus"
+  },
+  "status.pending": {
+    "message": "Odottaa",
+    "description": "Tehtävän odotustila"
+  },
+  "placeholder.prompt": {
+    "message": "Syötä kappaleen kehotussana...",
+    "description": "Täyttöteksti syötteen paikkamerkissä"
+  },
+  "placeholder.lyrics": {
+    "message": "Syötä sanoitukset...",
+    "description": "Täyttöteksti tason paikkamerkissä"
+  },
+  "placeholder.extend.lyrics": {
+    "message": "Syötä laajennettavat sanoitukset...",
+    "description": "Täyttöteksti tason paikkamerkissä"
+  },
+  "placeholder.extend.continue_at": {
+    "message": "Syötä, mistä sekunnista kappaletta halutaan laajentaa...",
+    "description": "Täyttöteksti tason paikkamerkissä"
+  },
+  "placeholder.style": {
+    "message": "Syötä haluamasi kappaleen tyylin kehotussana, esimerkiksi akustinen pop",
+    "description": "Kehotuskentän paikkamerkki"
+  },
+  "placeholder.title": {
+    "message": "Syötä haluamasi kappaleen otsikon kehotussana, esimerkiksi lomakappale",
+    "description": "Siemen syötteen paikkamerkki"
+  },
+  "placeholder.select": {
+    "message": "Valitse malli...",
+    "description": "Sijaintisyötteen paikkamerkki"
+  },
+  "placeholder.position": {
+    "message": "Valitse...",
+    "description": "Sijaintisyötteen paikkamerkki"
+  },
+  "button.generate": {
+    "message": "Generoi",
+    "description": "Generoi -painikkeen teksti"
+  },
+  "message.startingTask": {
+    "message": "Aloitetaan tehtävä...",
+    "description": "Viesti musiikin generointitehtävän alkaessa"
+  },
+  "message.startingUploadAudio": {
+    "message": "Ladataan mukautettua musiikkia...",
+    "description": "Viesti musiikin generointitehtävän alkaessa"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "Ladattu musiikki ylittää maksimi määrän",
+    "description": "Virheviesti, kun ladattu musiikki ylittää maksimi määrän"
+  },
+  "message.uploadReferencesError": {
+    "message": "Musiikin lataaminen epäonnistui",
+    "description": "Virheilmoitus, kun musiikin lataaminen epäonnistuu"
+  },
+  "message.startTaskSuccess": {
+    "message": "Musiikin generointitehtävä käynnistetty onnistuneesti",
+    "description": "Onnistunut viesti, kun musiikin generointitehtävä käynnistetään"
+  },
+  "message.startUploadAudioSuccess": {
+    "message": "Mukautetun musiikin lataaminen onnistui",
+    "description": "Onnistunut viesti, kun mukautetun musiikin lataaminen onnistuu"
+  },
+  "message.startUploadAudioFailed": {
+    "message": "Mukautetun musiikin lataaminen epäonnistui",
+    "description": "Virheilmoitus, kun mukautetun musiikin lataaminen epäonnistuu"
+  },
+  "message.startTaskFailed": {
+    "message": "Musiikin generointitehtävän käynnistäminen epäonnistui",
+    "description": "Virheilmoitus, kun musiikin generointitehtävän käynnistäminen epäonnistuu"
+  },
+  "message.getVideoUrlFailed": {
+    "message": "Musiikkivideon saaminen epäonnistui, yritä myöhemmin uudelleen",
+    "description": "Virheilmoitus, kun musiikkivideon saaminen epäonnistuu"
+  },
+  "message.generating": {
+    "message": "Generoidaan...",
+    "description": "Viesti, kun musiikkia generoidaan"
+  },
+  "message.generateFailed": {
+    "message": "Musiikin generoiminen epäonnistui",
+    "description": "Viesti, kun musiikin generoiminen epäonnistuu"
+  },
+  "message.noOperations": {
+    "message": "Ei saatavilla olevia toimintoja",
+    "description": "Viesti, kun ei ole saatavilla olevia toimintoja"
+  },
+  "message.noTasks": {
+    "message": "Ei historiallisia tehtäviä, luo musiikkia vasemmalla olevasta asetuspaneelista",
+    "description": "Viesti, kun ei ole tehtäviä"
+  }
+}

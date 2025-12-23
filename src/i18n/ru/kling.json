@@ -1,0 +1,190 @@
+{
+  "name.taskId": {
+    "message": "ID задачи",
+    "description": "ID задачи"
+  },
+  "name.type": {
+    "message": "Тип",
+    "description": "Тип контента Kling видео, который нужно сгенерировать, например, 'ссылка', 'текст' и т.д."
+  },
+  "name.modeStd": {
+    "message": "Стандартный",
+    "description": "Стандартный режим Kling видео"
+  },
+  "name.modePro": {
+    "message": "Высокое качество",
+    "description": "Режим высокого качества Kling видео"
+  },
+  "name.failure": {
+    "message": "Ошибка",
+    "description": "Состояние ошибки задачи"
+  },
+  "name.failureReason": {
+    "message": "Причина ошибки",
+    "description": "Причина, по которой задача завершилась неудачно"
+  },
+  "name.status": {
+    "message": "Статус",
+    "description": "Статус задачи"
+  },
+  "name.traceId": {
+    "message": "ID отслеживания",
+    "description": "ID отслеживания задачи"
+  },
+  "name.createdAt": {
+    "message": "Дата создания",
+    "description": "Дата и время генерации Kling видео"
+  },
+  "name.cfgScale": {
+    "message": "Свобода",
+    "description": "Ссылка на изображение для генерируемого видео"
+  },
+  "name.startImage": {
+    "message": "Изображение первой рамки",
+    "description": "Ссылка на изображение для генерируемого видео"
+  },
+  "name.negativePrompt": {
+    "message": "Отрицательный текстовый подсказка",
+    "description": "Отрицательный текстовый подсказка для генерации видео"
+  },
+  "name.endImage": {
+    "message": "Изображение последней рамки",
+    "description": "Ссылка на изображение для генерируемого видео"
+  },
+  "name.videoUrl": {
+    "message": "Пользовательское видео",
+    "description": "Пользовательское видео"
+  },
+  "name.prompt": {
+    "message": "Подсказка для видео",
+    "description": "Подсказка для ввода контента"
+  },
+  "name.duration": {
+    "message": "Длительность видео",
+    "description": "Длительность видео"
+  },
+  "name.ingredients": {
+    "message": "Создание видео из нескольких изображений",
+    "description": "Пользовательское расширенное видео"
+  },
+  "name.model": {
+    "message": "Версия модели",
+    "description": "Версия модели, используемая для генерации видео"
+  },
+  "name.ratio": {
+    "message": "Соотношение сторон видео",
+    "description": "Соотношение сторон видео, используемое для генерации"
+  },
+  "name.mode": {
+    "message": "Режим видео",
+    "description": "Режим, используемый для генерации видео"
+  },
+  "name.effect": {
+    "message": "Эффект видео",
+    "description": "Название параметра стиля, используемого для переключения между различными версиями или стилями модели"
+  },
+  "name.ingredientsModel": {
+    "message": "Модель ингредиентов",
+    "description": "Версия модели, используемая для генерации видео"
+  },
+  "name.klingBot": {
+    "message": "Kling Bot",
+    "description": "Название генератора Kling видео"
+  },
+  "description.ingredients": {
+    "message": "Если вы хотите загрузить несколько изображений для создания собственного видео, активируйте эту кнопку.",
+    "description": "Описание параметра 'ingredients'"
+  },
+  "description.imageUrl": {
+    "message": "В задаче создания видео из нескольких изображений необходимо загрузить несколько изображений.",
+    "description": "Описание параметра 'imageUrl'"
+  },
+  "description.prompt": {
+    "message": "Подсказка для генерации Kling видео",
+    "description": "Описание параметра 'prompt'"
+  },
+  "description.negativePrompt": {
+    "message": "Отрицательный текстовый подсказка, необязательный, не более 200 символов",
+    "description": "Описание параметра 'negativePrompt'"
+  },
+  "description.uploadStartImage": {
+    "message": "Загрузите изображение первой рамки в качестве ссылки, последнее видео будет сгенерировано с учетом первой рамки",
+    "description": "Описание параметра загрузки ссылки"
+  },
+  "description.uploadEndImage": {
+    "message": "Загрузите изображение последней рамки в качестве ссылки, последнее видео будет сгенерировано с учетом последней рамки",
+    "description": "Описание параметра загрузки ссылки"
+  },
+  "description.cfgScale": {
+    "message": "Свобода генерации видео, необязательный [0,1]. Чем больше значение, тем сильнее связь.",
+    "description": "Описание параметра загрузки ссылки"
+  },
+  "status.pending": {
+    "message": "В ожидании",
+    "description": "Состояние ожидания задачи"
+  },
+  "status.processing": {
+    "message": "В процессе",
+    "description": "Состояние обработки задачи"
+  },
+  "placeholder.paddingNoise": {
+    "message": "Пожалуйста, выберите...",
+    "description": "Заполнитель для ввода шума заполнения"
+  },
+  "placeholder.select": {
+    "message": "Выбрать",
+    "description": "Заполнитель для текстового поля выбора"
+  },
+  "placeholder.paddingLevel": {
+    "message": "Пожалуйста, выберите...",
+    "description": "Заполнитель для уровня заполнения"
+  },
+  "placeholder.prompt": {
+    "message": "Введите подсказку для стиля видео, например: moving",
+    "description": "Заполнитель для текстового поля подсказки"
+  },
+  "placeholder.negativePrompt": {
+    "message": "Введите отрицательную подсказку для стиля видео, не более 200 символов",
+    "description": "Заполнитель для текстового поля подсказки"
+  },
+  "placeholder.position": {
+    "message": "Пожалуйста, выберите...",
+    "description": "Заполнитель для ввода позиции"
+  },
+  "placeholder.aspectRatio": {
+    "message": "Пожалуйста, выберите...",
+    "description": "Заполнитель для ввода соотношения сторон"
+  },
+  "placeholder.preset": {
+    "message": "Пожалуйста, выберите...",
+    "description": "Заполнитель для ввода предустановки"
+  },
+  "placeholder.markerShape": {
+    "message": "Пожалуйста, выберите...",
+    "description": "Заполнитель для ввода формы маркера"
+  },
+  "placeholder.rotate": {
+    "message": "Пожалуйста, выберите...",
+    "description": "Заполнитель для ввода вращения"
+  },
+  "placeholder.subMarker": {
+    "message": "Пожалуйста, выберите...",
+    "description": "Заполнитель для ввода подмаркера"
+  },
+  "button.precise": {
+    "message": "Точный",
+    "description": "Текст кнопки для генерации Kling видео"
+  },
+  "button.creative": {
+    "message": "Креативный",
+    "description": "Текст кнопки для генерации Kling видео"
+  },
+  "button.generate": {
+    "message": "Сгенерировать",
+    "description": "Текст кнопки для генерации Kling видео"
+  },
+  "button.extend": {
+    "message": "Расширить видео",
+    "description": "Текст кнопки для расширения видео"
+  }
+}

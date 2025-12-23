@@ -1,0 +1,262 @@
+{
+  "type.period": {
+    "message": "Jakso",
+    "description": "Palvelun jakso."
+  },
+  "type.usage": {
+    "message": "Käyttöoikeus",
+    "description": "Palvelun käyttöoikeus."
+  },
+  "field.expiredAt": {
+    "message": "Voimassaoloaika",
+    "description": "Hakemuksen voimassaoloaika."
+  },
+  "button.goDocument": {
+    "message": "Dokumentti",
+    "description": "Painikkeen teksti, napsauttamalla tätä painiketta siirrytään dokumenttisivulle."
+  },
+  "button.goCredentials": {
+    "message": "Todistukset",
+    "description": "Painikkeen teksti, napsauttamalla tätä painiketta siirrytään todistussivulle."
+  },
+  "button.buyMore": {
+    "message": "Osta lisää",
+    "description": "Painikkeen teksti, napsauttamalla tätä painiketta siirrytään osta lisää -sivulle."
+  },
+  "button.createOrder": {
+    "message": "Luo tilaus",
+    "description": "Painikkeen teksti, napsauttamalla tätä painiketta siirrytään tilauksen luomissivulle."
+  },
+  "button.custom": {
+    "message": "Mukautettu",
+    "description": "Painikkeen teksti, napsauttamalla tätä painiketta siirrytään mukautussivulle."
+  },
+  "button.query": {
+    "message": "Kysely",
+    "description": "Painikkeen teksti, napsauttamalla tätä painiketta siirrytään kyselysivulle."
+  },
+  "button.usage": {
+    "message": "Käyttöhistoria",
+    "description": "Painikkeen teksti, napsauttamalla tätä painiketta siirrytään käyttöhistoriasivulle."
+  },
+  "field.serviceName": {
+    "message": "Palvelun nimi",
+    "description": "Palvelun nimi."
+  },
+  "field.application": {
+    "message": "Hakemus",
+    "description": "Palvelun hakemus."
+  },
+  "field.status": {
+    "message": "Tila",
+    "description": "Hakemuksen tila."
+  },
+  "field.id": {
+    "message": "Hakemus ID",
+    "description": "Hakemuksen ID."
+  },
+  "field.remainingAmount": {
+    "message": "Jäljellä oleva käyttöoikeus",
+    "description": "Hakemuksen jäljellä oleva käyttöoikeus."
+  },
+  "field.usedAmount": {
+    "message": "Käytetty käyttöoikeus",
+    "description": "Hakemuksen käytetty käyttöoikeus."
+  },
+  "field.apiKey": {
+    "message": "API-avain",
+    "description": "API-avain."
+  },
+  "field.service": {
+    "message": "Palvelu",
+    "description": "Hakemuksen palvelu."
+  },
+  "field.operation": {
+    "message": "Toiminto",
+    "description": "Hakemuksen toiminto."
+  },
+  "field.allowConsumeGlobal": {
+    "message": "Käytä yleistä saldoa",
+    "description": "Kun erikoissaldo on riittämätön, sallitaanko yleisen saldon käyttö."
+  },
+  "field.amount": {
+    "message": "Määrä",
+    "description": "Hakemuksen määrä."
+  },
+  "field.scope": {
+    "message": "Laajuus",
+    "description": "Hakemuksen laajuus."
+  },
+  "field.traceId": {
+    "message": "Seurantatunnus",
+    "description": "API-palvelun hakemuksen API-kutsun seurantatunnus, älä käännä, pidä 'Seurantatunnus'."
+  },
+  "field.shouldPayPrice": {
+    "message": "Lopullinen hinta",
+    "description": "Hakemuksen lopullinen hinta."
+  },
+  "field.api": {
+    "message": "API",
+    "description": "Tämä on verkkopalvelu, joka tarjoaa palveluja käyttäjille API:n kautta."
+  },
+  "field.proxy": {
+    "message": "Välikäsi",
+    "description": "Tämä on verkkopalvelu, joka tarjoaa palveluja käyttäjille HTTP-välikäden (tietojen siirtoon) kautta."
+  },
+  "field.credential": {
+    "message": "Todistus",
+    "description": "Hakemuksen todistus."
+  },
+  "field.name": {
+    "message": "Nimi",
+    "description": "Hakemuksen nimi."
+  },
+  "field.package": {
+    "message": "Paketti",
+    "description": "Paketti tarkoittaa erilaisia hintapaketteja, kuten 100 dollaria saa 10000 pistettä, 200 dollaria saa 20000 pistettä."
+  },
+  "field.type": {
+    "message": "Tyyppi",
+    "description": "Hakemuksen tyyppi."
+  },
+  "field.freeAmount": {
+    "message": "Ilmainen määrä",
+    "description": "Hakemuksen ilmainen määrä."
+  },
+  "field.extraPrice": {
+    "message": "Lisähinta",
+    "description": "Käyttäjän hakemuksessa maksama lisähinta."
+  },
+  "message.alreadyApplied": {
+    "message": "Olette jo hakenut tätä palvelua, tarkistakaa ohjauspaneeli",
+    "description": "Viesti, joka näytetään käyttäjälle, kun hän on jo hakenut tätä palvelua."
+  },
+  "message.applySuccessfully": {
+    "message": "Hakemus onnistui",
+    "description": "Viesti, joka näytetään käyttäjälle, kun hän on onnistuneesti hakenut tätä palvelua."
+  },
+  "message.notApplied": {
+    "message": "Tervetuloa käyttämään palvelujamme, tarjoamme teille ilmaisen kokeilukäyttöoikeuden, napsauttakaa alla olevaa painiketta aloittaaksenne heti.",
+    "description": "Viesti, joka näytetään käyttäjälle, kun hän ei ole vielä hakenut tätä palvelua."
+  },
+  "message.globalBalanceBuyDescription": {
+    "message": "Tämän latauksen pisteet ovat yleistä saldoa, jota voidaan käyttää mihin tahansa palveluun.",
+    "description": "Viesti, joka näytetään käyttäjälle, kun hän lataa yleistä saldoa."
+  },
+  "message.yourApplication": {
+    "message": "Hakemuksenne",
+    "description": "Viesti, joka näytetään käyttäjälle hänen hakemuksensa yhteydessä."
+  },
+  "message.unverified": {
+    "message": "Teidän on suoritettava henkilöllisyyden vahvistaminen ennen kuin voitte hakea tätä palvelua",
+    "description": "Viesti, joka näytetään käyttäjälle, kun hän ei ole vielä suorittanut henkilöllisyyden vahvistamista."
+  },
+  "message.goVerify": {
+    "message": "Siirry henkilöllisyyden vahvistamiseen",
+    "description": "Viesti, joka näytetään käyttäjälle, kun hän ei ole vielä suorittanut henkilöllisyyden vahvistamista."
+  },
+  "message.requiredParameter": {
+    "message": "Pakollinen parametri",
+    "description": "Viesti, joka näytetään käyttäjälle, kun hän ei ole vielä syöttänyt pakollista parametria."
+  },
+  "message.example": {
+    "message": "Esimerkki",
+    "description": "Viesti, joka näytetään käyttäjälle, kun hän ei ole vielä syöttänyt pakollista parametria."
+  },
+  "message.applicationSelection": {
+    "message": "Seuraavat ovat nykyiset hakemasi tai ostamasi paketit, voit valita minkä tahansa paketin jatkaaksesi palvelun käyttöä.",
+    "description": "Kun käyttäjän on valittava hakemus, näytetään käyttäjälle tämä viesti."
+  },
+  "message.createCredentialSuccessfully": {
+    "message": "Todistus luotiin onnistuneesti",
+    "description": "Kun käyttäjä on onnistuneesti luonut todistuksen, näytetään käyttäjälle tämä viesti."
+  },
+  "message.readPolicy": {
+    "message": "Olen lukenut ja hyväksynyt",
+    "description": "Kun käyttäjä on lukenut ja hyväksynyt politiikan, näytetään käyttäjälle tämä viesti."
+  },
+  "message.policy": {
+    "message": "Tietotekniikkapalveluiden käyttöehto",
+    "description": "Kun käyttäjä on lukenut ja hyväksynyt politiikan, näytetään käyttäjälle tämä viesti."
+  },
+  "message.notAgreePolicy": {
+    "message": "Et ole vielä hyväksynyt tietotekniikkapalveluiden käyttöehtoja",
+    "description": "Kun käyttäjä ei ole vielä hyväksynyt politiikkaa, näytetään käyttäjälle tämä viesti."
+  },
+  "message.welcome": {
+    "message": "Tervetuloa",
+    "description": "Kun käyttäjä vahvistaa palveluhakemuksen, näytetään käyttäjälle tämä viesti."
+  },
+  "message.rotateCredential": {
+    "message": "Nollaa avain",
+    "description": "Kun käyttäjä nollaa avaimen, näytetään käyttäjälle tämä viesti."
+  },
+  "message.rotateCredentialConfirm": {
+    "message": "Haluatko varmasti nollata avaimen? Nollauksen jälkeen sitä ei voi palauttaa.",
+    "description": "Kun käyttäjä vahvistaa avaimen nollaamisen, näytetään käyttäjälle tämä viesti."
+  },
+  "message.idDoesNotExist": {
+    "message": "Hakemusta ei ole olemassa",
+    "description": "Kun hakemus ei ole olemassa, näytetään käyttäjälle tämä viesti."
+  },
+  "message.rotateCredentialSuccessfully": {
+    "message": "Avaimen nollaus onnistui",
+    "description": "Kun avaimen nollaus onnistuu, näytetään käyttäjälle tämä viesti."
+  },
+  "message.rotateCredentialFailed": {
+    "message": "Avaimen nollaus epäonnistui, ota yhteyttä tukeen",
+    "description": "Kun avaimen nollaus epäonnistuu, näytetään käyttäjälle tämä viesti."
+  },
+  "message.fetchFailed": {
+    "message": "Sovelluksen hakeminen epäonnistui, yritä myöhemmin uudelleen.",
+    "description": "Kun sovellusluettelon hakeminen epäonnistuu, näytetään tämä viesti."
+  },
+  "message.updateFailed": {
+    "message": "Päivitys epäonnistui",
+    "description": "Kun päivitys epäonnistuu, näytetään käyttäjälle tämä viesti."
+  },
+  "message.updateSuccessfully": {
+    "message": "Päivitys onnistui",
+    "description": "Kun päivitys onnistuu, näytetään käyttäjälle tämä viesti."
+  },
+  "message.neverExpire": {
+    "message": "Ei koskaan vanhene",
+    "description": "Kun hakemus ei koskaan vanhene, näytetään käyttäjälle tämä viesti."
+  },
+  "title.buyService": {
+    "message": "Osta palvelu",
+    "description": "Kun käyttäjä haluaa ostaa palvelun, sivun otsikko."
+  },
+  "title.globalBuy": {
+    "message": "Yleinen saldo lataus",
+    "description": "Kun käyttäjä haluaa ladata yleistä saldoa, sivun otsikko."
+  },
+  "title.applicationRemainingCount": {
+    "message": "Muutosten määrä",
+    "description": "Kun käyttäjä haluaa muuttaa hakemusten määrää, sivun otsikko."
+  },
+  "title.manageApplication": {
+    "message": "Hakemusten hallinta",
+    "description": "Kun käyttäjä haluaa hallita hakemuksia, sivun otsikko."
+  },
+  "title.applicationBalance": {
+    "message": "Erityinen saldo - {service}",
+    "description": "Kun käyttäjä tarkastelee hakemuksen saldoa, näytetään käyttäjälle tämä viesti."
+  },
+  "title.count": {
+    "message": "Sovellusten määrä",
+    "description": "Sovellusten määrän yhteenvetokortin otsikko."
+  },
+  "message.countDescription": {
+    "message": "Hallinnoi täällä erityisiä sovelluksiasi ja yleistä saldoasi.",
+    "description": "Sovellusten määräkortin alla oleva apukuvaus."
+  },
+  "title.globalBalance": {
+    "message": "Yleinen saldo",
+    "description": "Kun käyttäjä tarkastelee yleistä saldoa, näytetään käyttäjälle tämä viesti."
+  },
+  "message.globalBalanceDescription": {
+    "message": "Yleinen saldo on käytettävissä kelvollisille sovelluksille.",
+    "description": "Yleisen saldon kortin selitysteksti."
+  }
+}

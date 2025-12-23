@@ -1,0 +1,418 @@
+{
+  "button.thinkDeeper": {
+    "message": "Tänk djupare",
+    "description": "Knapp för att tänka djupare"
+  },
+  "button.deepsearch": {
+    "message": "Djup sökning",
+    "description": "Knapp för djup sökning"
+  },
+  "button.search": {
+    "message": "Sök",
+    "description": "Knapp för att söka"
+  },
+  "button.edit": {
+    "message": "Redigera meddelande",
+    "description": "Redigera det skickade meddelandet"
+  },
+  "modelGroup.chatgpt": {
+    "message": "ChatGPT",
+    "description": "Modellnamnet för tjänsten, det vill säga GPT"
+  },
+  "modelGroup.chatgptDescription": {
+    "message": "AI-modell utvecklad av OpenAI",
+    "description": "Beskrivning av ChatGPT-modellen"
+  },
+  "modelGroup.deepseek": {
+    "message": "DeepSeek",
+    "description": "Modellnamnet för tjänsten, det vill säga DeepSeek"
+  },
+  "modelGroup.deepseekDescription": {
+    "message": "AI-modell utvecklad av DeepSeek",
+    "description": "Beskrivning av DeepSeek-modellen"
+  },
+  "modelGroup.grok": {
+    "message": "Grok",
+    "description": "Modellnamnet för tjänsten, det vill säga Grok"
+  },
+  "modelGroup.grokDescription": {
+    "message": "AI-modell utvecklad av xAI",
+    "description": "Beskrivning av Grok3-modellen"
+  },
+  "model.5All": {
+    "message": "gpt-5",
+    "description": "Modellnamnet för tjänsten, det vill säga GPT 5 All"
+  },
+  "model.5AllDescription": {
+    "message": "Den mest avancerade modellen för närvarande",
+    "description": "Beskrivning av GPT 5-modellen"
+  },
+  "model.5": {
+    "message": "gpt-5",
+    "description": "Modellnamnet för tjänsten, det vill säga GPT 5"
+  },
+  "model.5Description": {
+    "message": "Den mest avancerade modellen för närvarande",
+    "description": "Beskrivning av GPT 5-modellen"
+  },
+  "model.5Mini": {
+    "message": "gpt-5-mini",
+    "description": "Modellnamnet för tjänsten, det vill säga GPT 5 Mini"
+  },
+  "model.5MiniDescription": {
+    "message": "Snabbare och lättare GPT 5-modell",
+    "description": "Beskrivning av GPT 5 Mini-modellen"
+  },
+  "model.4O": {
+    "message": "gpt-4o",
+    "description": "Modellnamnet för tjänsten, det vill säga GPT 4.0 Vision"
+  },
+  "model.4OMini": {
+    "message": "gpt-4o-mini",
+    "description": "Modellnamnet för tjänsten, det vill säga GPT 4.0 Mini"
+  },
+  "model.4OMiniDescription": {
+    "message": "En lättare och snabbare modell",
+    "description": "Beskrivning av 4.0 Mini-modellen"
+  },
+  "model.4OImage": {
+    "message": "gpt-4o-image",
+    "description": "Modellnamnet för tjänsten, det vill säga GPT 4.0 Vision"
+  },
+  "model.4OImageDescription": {
+    "message": "Stöder bildgenerering",
+    "description": "Beskrivning av 4.0 Vision-modellen"
+  },
+  "model.4ODescription": {
+    "message": "Lämplig för de flesta uppgifter",
+    "description": "Beskrivning av 4.0 Vision-modellen"
+  },
+  "model.4OAll": {
+    "message": "gpt-4o",
+    "description": "Modellnamnet för tjänsten, det vill säga GPT 4O All"
+  },
+  "model.4OAllDescription": {
+    "message": "Allroundmodell",
+    "description": "Beskrivning av 4O allroundmodellen"
+  },
+  "model.4All": {
+    "message": "gpt-4-all",
+    "description": "Modellnamnet för tjänsten, det vill säga GPT 4.0 All"
+  },
+  "model.4AllDescription": {
+    "message": "Allroundmodell",
+    "description": "Beskrivning av 4.0 allroundmodellen"
+  },
+  "model.deepseekChat": {
+    "message": "3.0 Standard",
+    "description": "Modellnamnet för tjänsten, det vill säga DeepSeek Chat"
+  },
+  "model.deepseekChat32": {
+    "message": "3.2 Standard",
+    "description": "Modellnamnet för tjänsten, det vill säga DeepSeek Chat"
+  },
+  "model.deepseekChatDescription": {
+    "message": "Lämplig för vardagliga uppgifter",
+    "description": "Beskrivning av DeepSeek Chat-modellen"
+  },
+  "model.deepseekChat32Description": {
+    "message": "Lämplig för multimodala uppgifter",
+    "description": "Beskrivning av DeepSeek Chat-modellen"
+  },
+  "model.deepseekReasoner": {
+    "message": "R1 Resonör",
+    "description": "Modellnamnet för tjänsten, det vill säga DeepSeek Resonör"
+  },
+  "model.deepseekReasonerDescription": {
+    "message": "Lämplig för resonemang och djupare frågor",
+    "description": "Beskrivning av DeepSeek Resonör-modellen"
+  },
+  "model.grok4": {
+    "message": "grok-4",
+    "description": "Modellnamnet för tjänsten"
+  },
+  "model.grok4Description": {
+    "message": "Den mest avancerade modellen",
+    "description": "Beskrivning av Grok4-modellen"
+  },
+  "model.grok3": {
+    "message": "grok-3",
+    "description": "Modellnamnet för tjänsten"
+  },
+  "model.grok3Description": {
+    "message": "Lämplig för de flesta uppgifter",
+    "description": "Beskrivning av Grok3-modellen"
+  },
+  "model.grok3Reasoner": {
+    "message": "grok-3 Resonör",
+    "description": "Modellnamnet för tjänsten, det vill säga Grok3 Resonör"
+  },
+  "model.grok3ReasonerDescription": {
+    "message": "Lämplig för resonemang och djupare frågor",
+    "description": "Beskrivning av Grok3 Resonör-modellen"
+  },
+  "model.grok3Deepsearch": {
+    "message": "grok-3 Djupforskning",
+    "description": "Modellnamnet för tjänsten, det vill säga Grok3 Djupforskning"
+  },
+  "model.grok3DeepsearchDescription": {
+    "message": "Lämplig för djupforskning och komplexa frågor",
+    "description": "Beskrivning av Grok3 Djupforskning-modellen"
+  },
+  "model.o1": {
+    "message": "o1",
+    "description": "Modellnamnet för tjänsten, det vill säga O1"
+  },
+  "model.o1Description": {
+    "message": "Lämplig för mer avancerade resonemangsuppgifter",
+    "description": "Beskrivning av O1-modellen"
+  },
+  "model.o1Mini": {
+    "message": "ChatGPT - o1-mini Resonör",
+    "description": "Modellnamnet för tjänsten, det vill säga O1-Mini"
+  },
+  "model.o1MiniDescription": {
+    "message": "Genomför resonemangsuppgifter snabbare.",
+    "description": "Beskrivning av O1-Mini-modellen"
+  },
+  "model.o3": {
+    "message": "o3",
+    "description": "Modellnamnet för tjänsten, det vill säga O3"
+  },
+  "model.o3Description": {
+    "message": "Lämplig för mer avancerade resonemangsuppgifter",
+    "description": "Beskrivning av O3-modellen"
+  },
+  "model.o4Mini": {
+    "message": "o4-mini",
+    "description": "Modellnamnet för tjänsten, det vill säga O4-Mini"
+  },
+  "model.o4MiniDescription": {
+    "message": "Bra på kodning och visuell resonemang",
+    "description": "O4-modellens beskrivning"
+  },
+  "message.startNewChat": {
+    "message": "Börja ny konversation",
+    "description": "Meddelande på webbsidan som informerar användaren om att börja en ny konversation"
+  },
+  "message.uploadFile": {
+    "message": "Ladda upp fil",
+    "description": "Meddelande på webbsidan som informerar användaren om att ladda upp en fil"
+  },
+  "message.noToken": {
+    "message": "Vänligen ansök om relevant tjänst först",
+    "description": "Meddelande på webbsidan som informerar användaren om att ansöka om relevant tjänst först"
+  },
+  "message.newMessagePlaceholder": {
+    "message": "Skriv ditt fråga...",
+    "description": "Platsinnehavare på webbsidan som informerar användaren om att skriva en fråga"
+  },
+  "message.noInput": {
+    "message": "Frågan får inte vara tom",
+    "description": "Meddelande på webbsidan som informerar användaren om att frågan inte får vara tom"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "Du kan bara ladda upp 1 fil",
+    "description": "Meddelande på webbsidan som informerar användaren om att de kan ladda upp högst 1 fil"
+  },
+  "message.uploadReferencesError": {
+    "message": "Filuppladdning misslyckades, försök igen senare",
+    "description": "Meddelande på webbsidan som informerar användaren om att filuppladdningen misslyckades, försök igen senare"
+  },
+  "message.notApplied": {
+    "message": "Du har inte ansökt om denna tjänst, vänligen ansök först",
+    "description": "Meddelande på webbsidan som informerar användaren om att de inte har ansökt om denna tjänst, vänligen ansök först"
+  },
+  "message.tryForFree": {
+    "message": "Prova gratis",
+    "description": "Meddelande på webbsidan som informerar användaren om att de kan prova gratis"
+  },
+  "message.question1": {
+    "message": "Skapa träningsprogram",
+    "description": "Exempel på fråga för att starta en konversation, be användaren skriva en JavaScript-kod som skriver ut Hello World"
+  },
+  "message.question2": {
+    "message": "Gör en personlig webbsida",
+    "description": "Exempel på fråga för att starta en konversation, be användaren skriva ett e-postmeddelande till Mike och berätta att de just har flyttat"
+  },
+  "message.question3": {
+    "message": "Designa roliga programmeringsspel",
+    "description": "Exempel på fråga för att starta en konversation, be användaren förklara de grundläggande principerna för kvantdatorer med enkla ord"
+  },
+  "message.question4": {
+    "message": "Upplev Seoul som en lokal",
+    "description": "Exempel på fråga för att starta en konversation, be användaren förklara vilken inverkan virtuell verklighet har på konstskapande"
+  },
+  "message.question5": {
+    "message": "Vilket är större, 9.8 eller 9.11?",
+    "description": "Exempel på fråga för att starta en konversation, be jämföra storleken på två nummer"
+  },
+  "message.question6": {
+    "message": "Vilken inverkan har AI på framtiden?",
+    "description": "Exempel på fråga för att starta en konversation, vilken inverkan har AI på framtiden?"
+  },
+  "message.question7": {
+    "message": "Hur kan jag förbättra min studieförmåga?",
+    "description": "Exempel på fråga för att starta en konversation, hur kan jag förbättra min studieförmåga?"
+  },
+  "message.question8": {
+    "message": "Hur kan jag förbättra min koncentration?",
+    "description": "Exempel på fråga för att starta en konversation, hur kan jag förbättra min koncentration?"
+  },
+  "message.errorApiError": {
+    "message": "Svar misslyckades, försök igen senare",
+    "description": "Meddelande på webbsidan som informerar användaren om att svaret misslyckades, försök igen senare"
+  },
+  "message.errorBadRequest": {
+    "message": "Begäran är inte korrekt, vänligen ställ frågan igen",
+    "description": "Meddelande på webbsidan som informerar användaren om att begäran inte är korrekt, vänligen ställ frågan igen"
+  },
+  "message.errorNoConversation": {
+    "message": "Konversationen finns inte eller har gått ut, vänligen börja en ny konversation",
+    "description": "Meddelande på webbsidan som informerar användaren om att konversationen inte finns eller har gått ut, vänligen börja en ny konversation"
+  },
+  "message.errorContentTooLarge": {
+    "message": "Frågan är för lång, vänligen förkorta den och försök igen",
+    "description": "Meddelande på webbsidan som informerar användaren om att frågan är för lång, vänligen förkorta den och försök igen"
+  },
+  "message.errorTooManyRequests": {
+    "message": "Dina åtgärder är för frekventa, vänligen försök igen senare",
+    "description": "Meddelande på webbsidan som informerar användaren om att deras åtgärder är för frekventa, vänligen försök igen senare"
+  },
+  "message.errorBusy": {
+    "message": "Servern är upptagen, vänligen försök igen senare",
+    "description": "Meddelande på webbsidan som informerar användaren om att servern är upptagen, vänligen försök igen senare"
+  },
+  "message.errorUsedUp": {
+    "message": "Du har använt upp dina paket, vänligen köp fler för att fortsätta använda",
+    "description": "Meddelande på webbsidan som informerar användaren om att de har använt upp sina paket, vänligen köp fler för att fortsätta använda"
+  },
+  "message.errorUnknown": {
+    "message": "Ett okänt fel inträffade på servern, vänligen försök igen senare eller kontakta kundtjänst",
+    "description": "Meddelande på webbsidan som informerar användaren om att ett okänt fel inträffade på servern, vänligen försök igen senare eller kontakta kundtjänst"
+  },
+  "message.errorTimeout": {
+    "message": "Svar på frågan tog för lång tid, vänligen försök igen senare",
+    "description": "Meddelande på webbsidan som informerar användaren om att svaret på frågan tog för lång tid, vänligen försök igen senare"
+  },
+  "message.errorNotApplied": {
+    "message": "Du har inte ansökt om denna tjänst, vänligen ansök först innan du fortsätter ställa frågor",
+    "description": "Meddelande på webbsidan som informerar användaren om att de inte har ansökt om denna tjänst, vänligen ansök först innan du fortsätter ställa frågor"
+  },
+  "message.confirmDelete": {
+    "message": "Bekräfta radering",
+    "description": "Meddelande på webbsidan som informerar användaren om att bekräfta radering"
+  },
+  "message.howToUse": {
+    "message": "AI kan göra fel, vänligen kontrollera viktig information.",
+    "description": "Meddelande på webbsidan som informerar användaren om att AI kan göra fel, vänligen kontrollera viktig information."
+  },
+  "title.chat": {
+    "message": "AI Chatt",
+    "description": "Webbsidans titel, det vill säga AI Chatt."
+  },
+  "title.example": {
+    "message": "Exempel",
+    "description": "Webbsidans titel, det vill säga Exempel."
+  },
+  "title.capabilities": {
+    "message": "Funktioner",
+    "description": "Webbsidans titel, det vill säga Funktioner."
+  },
+  "title.limitations": {
+    "message": "Begränsningar",
+    "description": "Webbsidans titel som anger att denna del handlar om tjänstens tekniska begränsningar."
+  },
+  "title.complexQuestion": {
+    "message": "Svara på komplexa frågor",
+    "description": "Webbsidans titel som anger att denna del handlar om tjänstens förmåga att svara på komplexa frågor."
+  },
+  "title.professionalQuestion": {
+    "message": "Konsultera professionella frågor",
+    "description": "Webbsidans titel som anger att denna del handlar om tjänstens förmåga att konsultera professionella frågor."
+  },
+  "title.getTips": {
+    "message": "Få inspiration och idéer",
+    "description": "Webbsidans titel som anger att denna del handlar om tjänstens förmåga att få inspiration och idéer."
+  },
+  "group.today": {
+    "message": "Idag",
+    "description": "Webbsidans gruppnamn, det vill säga Idag."
+  },
+  "group.yesterday": {
+    "message": "Igår",
+    "description": "Webbsidans gruppnamn, det vill säga Igår."
+  },
+  "group.thisWeek": {
+    "message": "Denna vecka",
+    "description": "Webbsidans gruppnamn, det vill säga Denna vecka."
+  },
+  "group.earlier": {
+    "message": "Tidigare",
+    "description": "Webbsidans gruppnamn, det vill säga Tidigare."
+  },
+  "modelGroup.gemini": {
+    "message": "Gemini",
+    "description": "Namnet på tjänstemodellen, det vill säga Gemini."
+  },
+  "modelGroup.geminiDescription": {
+    "message": "AI-modell utvecklad av Google",
+    "description": "Beskrivning av Gemini-modellen."
+  },
+  "model.gemini30Pro": {
+    "message": "gemini-3.0-pro",
+    "description": "Namnet på tjänstemodellen."
+  },
+  "model.gemini30ProDescription": {
+    "message": "Lämplig för avancerat resonemang och multimodala uppgifter",
+    "description": "Beskrivning av Gemini 3.0 Pro-modellen."
+  },
+  "model.gemini25Pro": {
+    "message": "gemini-2.5-pro",
+    "description": "Namnet på tjänstemodellen."
+  },
+  "model.gemini25ProDescription": {
+    "message": "Bra allroundmodell",
+    "description": "Beskrivning av Gemini 2.5 Pro-modellen."
+  },
+  "model.gemini25Flash": {
+    "message": "gemini-2.5-flash",
+    "description": "Namnet på tjänstemodellen."
+  },
+  "model.gemini25FlashDescription": {
+    "message": "Snabb och lättviktig Gemini-modell",
+    "description": "Beskrivning av Gemini 2.5 Flash-modellen."
+  },
+  "modelGroup.claude": {
+    "message": "Claude",
+    "description": "Namnet på tjänstemodellen, det vill säga Claude."
+  },
+  "modelGroup.claudeDescription": {
+    "message": "AI-modell utvecklad av Anthropic",
+    "description": "Beskrivning av Claude-modellen."
+  },
+  "model.claudeOpus4": {
+    "message": "claude-opus-4",
+    "description": "Namnet på tjänstemodellen."
+  },
+  "model.claudeOpus4Description": {
+    "message": "Toppklassigt resonemang och komplexa uppgifter",
+    "description": "Beskrivning av Claude Opus 4-modellen."
+  },
+  "model.claudeSonnet4": {
+    "message": "claude-sonnet-4",
+    "description": "Namnet på tjänstemodellen."
+  },
+  "model.claudeSonnet4Description": {
+    "message": "Balanserad prestanda och effektivitet",
+    "description": "Beskrivning av Claude Sonnet 4-modellen."
+  },
+  "model.claude37Sonnet": {
+    "message": "claude-3-7-sonnet",
+    "description": "Namnet på tjänstemodellen."
+  },
+  "model.claude37SonnetDescription": {
+    "message": "Snabb iterativ Claude Sonnet 3.7",
+    "description": "Beskrivning av Claude 3.7 Sonnet-modellen."
+  }
+}

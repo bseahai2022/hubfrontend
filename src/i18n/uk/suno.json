@@ -1,0 +1,238 @@
+{
+  "button.extend": {
+    "message": "Продовжити генерацію",
+    "description": "Текст кнопки для продовження генерації"
+  },
+  "button.download": {
+    "message": "Завантажити",
+    "description": "Текст кнопки для завантаження"
+  },
+  "button.more": {
+    "message": "Більше дій",
+    "description": "Текст кнопки для додаткових дій"
+  },
+  "button.uploadAudios": {
+    "message": "Завантажити",
+    "description": "Текст кнопки, що дозволяє користувачу завантажити посилання"
+  },
+  "button.video": {
+    "message": "Відео",
+    "description": "Текст кнопки для відео"
+  },
+  "button.download_video": {
+    "message": "Завантажити відео",
+    "description": "Текст кнопки для завантаження відео"
+  },
+  "button.get_stems": {
+    "message": "Сепарація звуку",
+    "description": "Текст кнопки для сепарації звуку"
+  },
+  "button.cover_music": {
+    "message": "Кавер музики",
+    "description": "Текст кнопки для кавер-версії музики"
+  },
+  "button.concat_music": {
+    "message": "Об'єднати музику",
+    "description": "Текст кнопки для об'єднання музики"
+  },
+  "button.download_audio": {
+    "message": "Завантажити музику",
+    "description": "Текст кнопки для завантаження музики"
+  },
+  "model.model1": {
+    "message": "v2",
+    "description": "Модель для генерації музики"
+  },
+  "model.model2": {
+    "message": "v3",
+    "description": "Модель для генерації музики"
+  },
+  "name.instrumental": {
+    "message": "Без слів",
+    "description": "Опис параметра 'instrumental'"
+  },
+  "name.referenceAudios": {
+    "message": "Посилальна музика",
+    "description": "Назва посилальної музики"
+  },
+  "model.model3": {
+    "message": "v3.5",
+    "description": "Модель для генерації музики"
+  },
+  "model.model4": {
+    "message": "v4.0",
+    "description": "Модель для генерації музики"
+  },
+  "model.model45": {
+    "message": "v4.5",
+    "description": "Модель для генерації музики"
+  },
+  "model.model5": {
+    "message": "v5",
+    "description": "Модель для генерації музики"
+  },
+  "model.model45plus": {
+    "message": "v4.5-plus",
+    "description": "Модель для генерації музики"
+  },
+  "name.taskId": {
+    "message": "ID завдання",
+    "description": "ID завдання"
+  },
+  "name.type": {
+    "message": "Кастомізований режим",
+    "description": "Назва кастомізованого режиму"
+  },
+  "name.prompt": {
+    "message": "Опис пісні",
+    "description": "Підказка для введення контенту"
+  },
+  "name.extend": {
+    "message": "Розширити пісню з",
+    "description": "Підказка для введення контенту"
+  },
+  "name.cover": {
+    "message": "Кавер пісні з",
+    "description": "Підказка для введення контенту"
+  },
+  "name.lyrics": {
+    "message": "Текст пісні",
+    "description": "Підказка для введення тексту пісні"
+  },
+  "name.style": {
+    "message": "Стиль пісні",
+    "description": "Підказка для введення стилю пісні"
+  },
+  "name.title": {
+    "message": "Назва пісні",
+    "description": "Підказка для введення назви пісні"
+  },
+  "name.failureReason": {
+    "message": "Причина невдачі",
+    "description": "Причина невдачі завдання"
+  },
+  "name.status": {
+    "message": "Статус",
+    "description": "Статус завдання"
+  },
+  "name.traceId": {
+    "message": "ID відстеження",
+    "description": "ID відстеження завдання"
+  },
+  "name.sunoBot": {
+    "message": "Suno Bot",
+    "description": "Назва генератора Suno"
+  },
+  "description.prompt": {
+    "message": "Введіть стиль та тему музики, яку ви хочете згенерувати, наприклад, акустичний поп про свята",
+    "description": "Опис параметра 'prompt'"
+  },
+  "description.lyrics": {
+    "message": "Зміст тексту",
+    "description": "Опис параметра 'lyrics'"
+  },
+  "description.style": {
+    "message": "Зміст стилю пісні",
+    "description": "Опис параметра 'style'"
+  },
+  "description.title": {
+    "message": "Зміст назви пісні",
+    "description": "Опис параметра 'title'"
+  },
+  "description.uploadAudios": {
+    "message": "Завантажте музику як посилання для генерації, процес завантаження може зайняти деякий час, після успішної генерації ви зможете згенерувати на основі завантаженої музики",
+    "description": "Опис параметра для завантаження посилань"
+  },
+  "status.pending": {
+    "message": "В очікуванні",
+    "description": "Очікуваний статус завдання"
+  },
+  "placeholder.prompt": {
+    "message": "Введіть підказку для пісні...",
+    "description": "Заповнювальний текст для введення"
+  },
+  "placeholder.lyrics": {
+    "message": "Введіть текст...",
+    "description": "Заповнювальний текст для рівня"
+  },
+  "placeholder.extend.lyrics": {
+    "message": "Введіть текст, який потрібно розширити...",
+    "description": "Заповнювальний текст для рівня"
+  },
+  "placeholder.extend.continue_at": {
+    "message": "Введіть, з якої секунди пісні потрібно продовжити...",
+    "description": "Заповнювальний текст для рівня"
+  },
+  "placeholder.style": {
+    "message": "Введіть підказку для стилю пісні, наприклад, акустичний поп",
+    "description": "Заповнювальний текст для підказки"
+  },
+  "placeholder.title": {
+    "message": "Введіть підказку для назви пісні, наприклад, пісня про свята",
+    "description": "Заповнювальний текст для насіння"
+  },
+  "placeholder.select": {
+    "message": "Виберіть модель...",
+    "description": "Заповнювальний текст для вибору"
+  },
+  "placeholder.position": {
+    "message": "Виберіть...",
+    "description": "Заповнювальний текст для вибору"
+  },
+  "button.generate": {
+    "message": "Генерувати",
+    "description": "Текст кнопки для генерації"
+  },
+  "message.startingTask": {
+    "message": "Запуск завдання...",
+    "description": "Повідомлення на початку завдання генерації музики"
+  },
+  "message.startingUploadAudio": {
+    "message": "Завантаження користувацької музики...",
+    "description": "Повідомлення на початку завдання генерації музики"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "Завантажена музика перевищує максимальну кількість",
+    "description": "Повідомлення про помилку, коли завантажена музика перевищує максимальну кількість"
+  },
+  "message.uploadReferencesError": {
+    "message": "Не вдалося завантажити музику",
+    "description": "Повідомлення про помилку, коли завантаження музики не вдалося"
+  },
+  "message.startTaskSuccess": {
+    "message": "Успішно запущено завдання генерації музики",
+    "description": "Повідомлення про успіх, коли завдання генерації музики успішно запущено"
+  },
+  "message.startUploadAudioSuccess": {
+    "message": "Успішно завантажено користувацьку музику",
+    "description": "Повідомлення про успіх, коли завдання генерації музики успішно запущено"
+  },
+  "message.startUploadAudioFailed": {
+    "message": "Не вдалося завантажити користувацьку музику",
+    "description": "Повідомлення про помилку, коли запуск завдання генерації музики не вдалося"
+  },
+  "message.startTaskFailed": {
+    "message": "Не вдалося запустити завдання генерації музики",
+    "description": "Повідомлення про помилку, коли запуск завдання генерації музики не вдалося"
+  },
+  "message.getVideoUrlFailed": {
+    "message": "Не вдалося отримати URL відео з музикою, будь ласка, спробуйте ще раз пізніше",
+    "description": "Повідомлення про помилку, коли запуск завдання генерації музики не вдалося"
+  },
+  "message.generating": {
+    "message": "Генерація триває...",
+    "description": "Повідомлення, коли музика генерується"
+  },
+  "message.generateFailed": {
+    "message": "Не вдалося згенерувати музику",
+    "description": "Повідомлення, коли генерація музики не вдалася"
+  },
+  "message.noOperations": {
+    "message": "Немає доступних операцій",
+    "description": "Повідомлення, коли немає доступних операцій"
+  },
+  "message.noTasks": {
+    "message": "Немає історичних завдань, будь ласка, створіть музику в лівій панелі налаштувань",
+    "description": "Повідомлення, коли немає завдань"
+  }
+}

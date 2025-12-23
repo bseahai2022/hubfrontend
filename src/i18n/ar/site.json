@@ -1,0 +1,394 @@
+{
+  "field.title": {
+    "message": "عنوان الموقع",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.origin": {
+    "message": "اسم نطاق الموقع",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.description": {
+    "message": "وصف الموقع",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.keywords": {
+    "message": "كلمات مفتاحية للموقع",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.logo": {
+    "message": "شعار الموقع",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.favicon": {
+    "message": "فافيكون الموقع",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.qr": {
+    "message": "رمز الاستجابة السريعة",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.url": {
+    "message": "رابط",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.admins": {
+    "message": "معرفات مديري الموقع",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.distributionDefaultInviterId": {
+    "message": "معرف المدعو الافتراضي",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.distributionForceInviterId": {
+    "message": "معرف المدعو الإجباري",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresChat": {
+    "message": "الدردشة",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresVeo": {
+    "message": "Veo",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresSora": {
+    "message": "Sora",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresGrok": {
+    "message": "Grok",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresDeepseek": {
+    "message": "Deepseek",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresChatgpt": {
+    "message": "ChatGPT",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresMidjourney": {
+    "message": "Midjourney",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresChatdoc": {
+    "message": "Chatdoc",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresQrart": {
+    "message": "Qrart",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresLuma": {
+    "message": "Luma",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresPixverse": {
+    "message": "Pixverse",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresPika": {
+    "message": "Pika",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresKling": {
+    "message": "Kling",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresHailuo": {
+    "message": "Hailuo",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresHeadshots": {
+    "message": "صور هوية AI",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresSuno": {
+    "message": "Suno",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresFlux": {
+    "message": "Flux",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresNanobanana": {
+    "message": "موزة نانو",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresSupport": {
+    "message": "دعم العملاء",
+    "description": "عرض في مربع التحرير"
+  },
+  "field.featuresI18n": {
+    "message": "دعم متعدد اللغات",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.basicConfig": {
+    "message": "الإعدادات الأساسية",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.seoConfig": {
+    "message": "إعدادات SEO",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editAdmins": {
+    "message": "تحرير المدراء",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.featuresConfig": {
+    "message": "إعدادات الميزات",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editTitle": {
+    "message": "تحرير العنوان",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editOrigin": {
+    "message": "تحرير اسم النطاق",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editKeywords": {
+    "message": "تحرير الكلمات المفتاحية",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editLogo": {
+    "message": "تحرير الشعار",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editFavicon": {
+    "message": "تحرير الفافيكون",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editDescription": {
+    "message": "تحرير الوصف",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.distributionConfig": {
+    "message": "إعدادات التوزيع",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editDistributionDefaultInviterId": {
+    "message": "تحرير المدعو الافتراضي",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editDistributionForceInviterId": {
+    "message": "تحرير المدعو الإجباري",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editQR": {
+    "message": "تحرير رمز الاستجابة السريعة",
+    "description": "عرض في مربع التحرير"
+  },
+  "title.editUrl": {
+    "message": "تحرير الرابط",
+    "description": "عرض في مربع التحرير"
+  },
+  "placeholder.title": {
+    "message": "يرجى إدخال عنوان الموقع",
+    "description": "عرض في مربع التحرير"
+  },
+  "placeholder.origin": {
+    "message": "يرجى إدخال اسم نطاق الموقع",
+    "description": "عرض في مربع التحرير"
+  },
+  "placeholder.editUrl": {
+    "message": "يرجى إدخال الرابط",
+    "description": "عرض في مربع التحرير"
+  },
+  "placeholder.description": {
+    "message": "يرجى إدخال وصف الموقع",
+    "description": "عرض في عنوان مربع التحرير"
+  },
+  "placeholder.keywords": {
+    "message": "يرجى إدخال كلمات مفتاحية للموقع",
+    "description": "عرض في عنوان مربع التحرير"
+  },
+  "placeholder.editDistributionDefaultInviterId": {
+    "message": "يرجى إدخال معرف المدعو الافتراضي",
+    "description": "عرض في عنوان مربع التحرير"
+  },
+  "placeholder.editDistributionForceInviterId": {
+    "message": "يرجى إدخال معرف المدعو الإجباري",
+    "description": "عرض في عنوان مربع التحرير"
+  },
+  "message.uploadImageExceed": {
+    "message": "تجاوز حد تحميل الصورة",
+    "description": "إشعار بتجاوز حد تحميل الصورة"
+  },
+  "message.uploadImageError": {
+    "message": "خطأ في تحميل الصورة",
+    "description": "إشعار بخطأ في تحميل الصورة"
+  },
+  "message.editLogoTip": {
+    "message": "الأبعاد الموصى بها: 200*60 بكسل",
+    "description": "لغة إشعار تحميل الصورة"
+  },
+  "message.editQRTip": {
+    "message": "الأبعاد الموصى بها: 200*200 بكسل",
+    "description": "لغة إشعار تحميل الصورة"
+  },
+  "message.editFaviconTip": {
+    "message": "الأبعاد الموصى بها: 32*32 بكسل",
+    "description": "لغة إشعار تحميل الصورة"
+  },
+  "message.editUrl": {
+    "message": "يرجى إدخال الرابط",
+    "description": "إشعار بإدخال الرابط"
+  },
+  "message.atLeastOneAdmin": {
+    "message": "يجب الاحتفاظ بمدير واحد على الأقل",
+    "description": "إشعار بضرورة الاحتفاظ بمدير واحد على الأقل"
+  },
+  "message.distributionDefaultInviterIdTip": {
+    "message": "معرف المستخدم للمدعو الافتراضي، إذا لم يحمل رابط التوزيع مع معلمة inviter_id، فسيتم استخدام هذا المعرف كمدعو افتراضي.",
+    "description": "إشعار بمعرف المدعو الافتراضي"
+  },
+  "message.distributionForceInviterIdTip": {
+    "message": "معرف المستخدم للمدعو الإجباري، إذا تم تعيين هذا المعرف، فسيتم استخدامه كمدعو بغض النظر عما إذا كان رابط التوزيع يحمل معلمة inviter_id.",
+    "description": "إشعار بمعرف المدعو الإجباري"
+  },
+  "message.originTip": {
+    "message": "اسم نطاق الموقع، يتم ربط إعدادات الموقع باسم النطاق، ولا يمكن تغيير اسم نطاق الموقع.",
+    "description": "إشعار باسم نطاق الموقع"
+  },
+  "message.titleTip": {
+    "message": "عنوان الموقع، يظهر في علامة تبويب المتصفح.",
+    "description": "إشعار بعنوان الموقع"
+  },
+  "message.descriptionTip": {
+    "message": "وصف الموقع، موجود في معلومات الموقع الوصفية، يستخدم لتحسين SEO للموقع.",
+    "description": "إشعار بوصف الموقع"
+  },
+  "message.logoTip": {
+    "message": "شعار الموقع، يظهر في أعلى قائمة الموقع عند توسيعها.",
+    "description": "إشعار بشعار الموقع"
+  },
+  "message.faviconTip": {
+    "message": "فافيكون الموقع، يظهر في علامة تبويب المتصفح.",
+    "description": "إشعار بفافيكون الموقع"
+  },
+  "message.adminsTip": {
+    "message": "معرفات مديري الموقع، المستخدم الذي ينشئ الموقع لأول مرة يصبح مديرًا بشكل افتراضي، فقط مديري الموقع يمكنهم إدارة الموقع.",
+    "description": "إشعار بمديري الموقع"
+  },
+  "message.adminsTip2": {
+    "message": "يمكنك إضافة أو حذف معرفات المديرين هنا، يمكنك زيارة https://auth.acedata.cloud لرؤية معرفات المستخدمين",
+    "description": "إشعار بمديري الموقع"
+  },
+  "message.keywordsTip": {
+    "message": "كلمات مفتاحية للموقع، موجودة في معلومات الموقع الوصفية، تستخدم لتحسين SEO للموقع.",
+    "description": "إشعار بكلمات مفتاحية للموقع"
+  },
+  "message.keywordsTip2": {
+    "message": "يمكنك إضافة أو حذف كلمات مفتاحية للموقع هنا، كلما كانت الكلمات المفتاحية أكثر دقة، كانت أفضل لتحسين SEO.",
+    "description": "إشعار بكلمات مفتاحية للموقع"
+  },
+  "message.featuresChat": {
+    "message": "فتح أو إغلاق وحدة وظيفة الدردشة.",
+    "description": "وصف لوظيفة الدردشة"
+  },
+  "message.featuresGrok": {
+    "message": "فتح أو إغلاق وحدة وظيفة Grok.",
+    "description": "وصف لوظيفة Grok"
+  },
+  "message.featuresDeepseek": {
+    "message": "فتح أو إغلاق وحدة وظيفة Deepseek.",
+    "description": "وصف لوظيفة Deepseek"
+  },
+  "message.featuresChatgpt": {
+    "message": "فتح أو إغلاق وحدة وظيفة ChatGPT.",
+    "description": "وصف لوظيفة ChatGPT"
+  },
+  "message.featuresMidjourney": {
+    "message": "فتح أو إغلاق وحدة وظيفة Midjourney.",
+    "description": "وصف لوظيفة Midjourney"
+  },
+  "message.featuresChatdoc": {
+    "message": "فتح أو إغلاق وحدة وظيفة Chatdoc.",
+    "description": "وصف لوظيفة Chatdoc"
+  },
+  "message.featuresQrart": {
+    "message": "فتح أو إغلاق وحدة وظيفة Qrart.",
+    "description": "وصف لوظيفة Qrart"
+  },
+  "message.featuresVeo": {
+    "message": "فتح أو إغلاق وحدة وظيفة Veo.",
+    "description": "وصف لوظيفة Veo"
+  },
+  "message.featuresSora": {
+    "message": "فتح أو إغلاق وحدة وظيفة Sora.",
+    "description": "وصف لوظيفة Sora"
+  },
+  "message.featuresSuno": {
+    "message": "فتح أو إغلاق وحدة وظيفة Suno.",
+    "description": "وصف لوظيفة Suno"
+  },
+  "message.featuresPixverse": {
+    "message": "فتح أو إغلاق وحدة وظيفة Pixverse.",
+    "description": "وصف لوظيفة Pixverse"
+  },
+  "message.featuresFlux": {
+    "message": "فتح أو إغلاق وحدة وظيفة FLux.",
+    "description": "وصف لوظيفة FLux"
+  },
+  "message.featuresNanobanana": {
+    "message": "فتح أو إغلاق وحدة وظيفة Nano Banana.",
+    "description": "وصف لوظيفة Nano Banana"
+  },
+  "message.featuresLuma": {
+    "message": "فتح أو إغلاق وحدة وظيفة Luma.",
+    "description": "وصف لوظيفة Luma"
+  },
+  "message.featuresPika": {
+    "message": "فتح أو إغلاق وحدة وظيفة Pika.",
+    "description": "وصف لوظيفة Pika"
+  },
+  "message.featuresKling": {
+    "message": "قم بفتح أو إغلاق وحدة ميزات Kling.",
+    "description": "وصف ميزة Kling"
+  },
+  "message.featuresHailuo": {
+    "message": "قم بفتح أو إغلاق وحدة ميزات Hailuo.",
+    "description": "وصف ميزة Hailuo"
+  },
+  "message.featuresHeadshots": {
+    "message": "قم بفتح أو إغلاق وحدة ميزات صور الهوية AI.",
+    "description": "وصف ميزة صور الهوية AI"
+  },
+  "message.featuresSupport": {
+    "message": "قم بفتح أو إغلاق دعم العملاء",
+    "description": "وصف ميزة الدعم"
+  },
+  "message.featuresI18n": {
+    "message": "قم بفتح أو إغلاق دعم اللغات المتعددة، بعد الإغلاق، يمكن للمستخدمين استخدام اللغة الافتراضية فقط.",
+    "description": "وصف دعم اللغات المتعددة"
+  },
+  "button.upload": {
+    "message": "رفع",
+    "description": "رفع"
+  },
+  "button.enabled": {
+    "message": "مفعل",
+    "description": "نص التبديل، يشير إلى أنه تم تفعيله"
+  },
+  "button.disabled": {
+    "message": "معطل",
+    "description": "نص التبديل، يشير إلى أنه تم تعطيله"
+  },
+  "field.featuresGemini": {
+    "message": "جمني",
+    "description": "يظهر كعنوان في صندوق التحرير"
+  },
+  "message.featuresGemini": {
+    "message": "قم بفتح أو إغلاق وحدة ميزات Gemini.",
+    "description": "وصف ميزة Gemini"
+  },
+  "field.featuresClaude": {
+    "message": "كلود",
+    "description": "يظهر كعنوان في صندوق التحرير"
+  },
+  "message.featuresClaude": {
+    "message": "قم بفتح أو إغلاق وحدة ميزات Claude.",
+    "description": "وصف ميزة Claude"
+  }
+}

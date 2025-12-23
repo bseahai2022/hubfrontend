@@ -1,0 +1,262 @@
+{
+  "type.period": {
+    "message": "Period",
+    "description": "Period usluge."
+  },
+  "type.usage": {
+    "message": "Količina",
+    "description": "Količina usluge."
+  },
+  "field.expiredAt": {
+    "message": "Datum isteka",
+    "description": "Datum isteka zahteva."
+  },
+  "button.goDocument": {
+    "message": "Dokumentacija",
+    "description": "Tekst na dugmetu, klikom na ovo dugme korisnik će biti preusmeren na stranicu dokumentacije."
+  },
+  "button.goCredentials": {
+    "message": "Akreditivi",
+    "description": "Tekst na dugmetu, klikom na ovo dugme korisnik će biti preusmeren na stranicu akreditiva."
+  },
+  "button.buyMore": {
+    "message": "Kupite više",
+    "description": "Tekst na dugmetu, klikom na ovo dugme korisnik će biti preusmeren na stranicu za kupovinu više."
+  },
+  "button.createOrder": {
+    "message": "Kreiraj narudžbinu",
+    "description": "Tekst na dugmetu, klikom na ovo dugme korisnik će biti preusmeren na stranicu za kreiranje narudžbine."
+  },
+  "button.custom": {
+    "message": "Prilagodi",
+    "description": "Tekst na dugmetu, klikom na ovo dugme korisnik će biti preusmeren na stranicu za prilagođavanje."
+  },
+  "button.query": {
+    "message": "Upit",
+    "description": "Tekst na dugmetu, klikom na ovo dugme korisnik će biti preusmeren na stranicu za upit."
+  },
+  "button.usage": {
+    "message": "Istorija korišćenja",
+    "description": "Tekst na dugmetu, klikom na ovo dugme korisnik će biti preusmeren na stranicu istorije korišćenja."
+  },
+  "field.serviceName": {
+    "message": "Naziv usluge",
+    "description": "Naziv usluge."
+  },
+  "field.application": {
+    "message": "Zahtev",
+    "description": "Zahtev za uslugu."
+  },
+  "field.status": {
+    "message": "Status",
+    "description": "Status zahteva."
+  },
+  "field.id": {
+    "message": "ID zahteva",
+    "description": "ID zahteva."
+  },
+  "field.remainingAmount": {
+    "message": "Preostala količina",
+    "description": "Preostala količina zahteva."
+  },
+  "field.usedAmount": {
+    "message": "Iskorišćena količina",
+    "description": "Iskorišćena količina zahteva."
+  },
+  "field.apiKey": {
+    "message": "API ključ",
+    "description": "API ključ."
+  },
+  "field.service": {
+    "message": "Usluga",
+    "description": "Usluga zahteva."
+  },
+  "field.operation": {
+    "message": "Operacija",
+    "description": "Operacija zahteva."
+  },
+  "field.allowConsumeGlobal": {
+    "message": "Dozvoli korišćenje globalnog salda",
+    "description": "Da li dozvoliti korišćenje globalnog salda kada je specijalni saldo nedovoljan."
+  },
+  "field.amount": {
+    "message": "Količina",
+    "description": "Količina zahteva."
+  },
+  "field.scope": {
+    "message": "Opseg",
+    "description": "Opseg zahteva."
+  },
+  "field.traceId": {
+    "message": "Trace ID",
+    "description": "Trace ID za jedan API poziv zahteva API usluge, ne prevoditi, ostaviti kao 'Trace ID'."
+  },
+  "field.shouldPayPrice": {
+    "message": "Konačna cena",
+    "description": "Konačna cena zahteva."
+  },
+  "field.api": {
+    "message": "API",
+    "description": "Ovo je online usluga koja se pruža korisnicima putem API-ja."
+  },
+  "field.proxy": {
+    "message": "Proxy",
+    "description": "Ovo je online usluga koja se pruža korisnicima putem HTTP proxy-a (za prenos podataka)."
+  },
+  "field.credential": {
+    "message": "Akreditiv",
+    "description": "Akreditiv zahteva."
+  },
+  "field.name": {
+    "message": "Ime",
+    "description": "Ime zahteva."
+  },
+  "field.package": {
+    "message": "Paket",
+    "description": "Paket predstavlja različite cenovne pakete, na primer, 100 dolara za 10000 poena, 200 dolara za 20000 poena."
+  },
+  "field.type": {
+    "message": "Tip",
+    "description": "Tip zahteva."
+  },
+  "field.freeAmount": {
+    "message": "Besplatna količina",
+    "description": "Besplatna količina zahteva."
+  },
+  "field.extraPrice": {
+    "message": "Dodatna cena",
+    "description": "Dodatna cena koju korisnik treba da plati za zahtev."
+  },
+  "message.alreadyApplied": {
+    "message": "Već ste podneli zahtev za ovu uslugu, molimo proverite kontrolnu tablu.",
+    "description": "Poruka koja se prikazuje korisniku kada je već podneo zahtev za ovu uslugu."
+  },
+  "message.applySuccessfully": {
+    "message": "Zahtev je uspešno podnet",
+    "description": "Poruka koja se prikazuje korisniku kada je uspešno podneo zahtev za ovu uslugu."
+  },
+  "message.notApplied": {
+    "message": "Dobrodošli da koristite naše usluge, poklonićemo vam besplatnu probnu količinu, molimo kliknite na dugme ispod da odmah počnete.",
+    "description": "Poruka koja se prikazuje korisniku kada još nije podneo zahtev za ovu uslugu."
+  },
+  "message.globalBalanceBuyDescription": {
+    "message": "Poeni za ovu uplatu su globalni saldo i mogu se koristiti za bilo koju uslugu.",
+    "description": "Poruka koja se prikazuje korisniku kada dopunjava globalni saldo."
+  },
+  "message.yourApplication": {
+    "message": "Vaš zahtev",
+    "description": "Poruka koja se prikazuje korisniku kada je u pitanju njegov zahtev."
+  },
+  "message.unverified": {
+    "message": "Morate završiti verifikaciju identiteta pre nego što podnesete zahtev za ovu uslugu.",
+    "description": "Poruka koja se prikazuje korisniku kada još nije završio verifikaciju identiteta."
+  },
+  "message.goVerify": {
+    "message": "Idite na verifikaciju identiteta",
+    "description": "Poruka koja se prikazuje korisniku kada još nije završio verifikaciju identiteta."
+  },
+  "message.requiredParameter": {
+    "message": "Obavezni parametar",
+    "description": "Poruka koja se prikazuje korisniku kada još nije uneo obavezni parametar."
+  },
+  "message.example": {
+    "message": "Primer",
+    "description": "Poruka koja se prikazuje korisniku kada još nije uneo obavezni parametar."
+  },
+  "message.applicationSelection": {
+    "message": "Следећи су пакети које тренутно пријављујете или купујете, можете изабрати било који пакет да бисте наставили са коришћењем услуге.",
+    "description": "Када корисник треба да изабере једну пријаву, приказује се порука кориснику."
+  },
+  "message.createCredentialSuccessfully": {
+    "message": "Успешно сте креирали акредитацију",
+    "description": "Када корисник успешно креира акредитацију, приказује се порука кориснику."
+  },
+  "message.readPolicy": {
+    "message": "Прочитао сам и слажем се",
+    "description": "Када корисник прочита и сагласи се са политиком, приказује се порука кориснику."
+  },
+  "message.policy": {
+    "message": "Споразум о коришћењу података и техничких услуга",
+    "description": "Када корисник прочита и сагласи се са политиком, приказује се порука кориснику."
+  },
+  "message.notAgreePolicy": {
+    "message": "Нисте се сагласили са споразумом о коришћењу података и техничких услуга",
+    "description": "Када корисник није сагласан са политиком, приказује се порука кориснику."
+  },
+  "message.welcome": {
+    "message": "Добродошли",
+    "description": "Када корисник потврди пријаву за услугу, приказује се порука кориснику."
+  },
+  "message.rotateCredential": {
+    "message": "Ресетујте кључ",
+    "description": "Када корисник ресетује кључ, приказује се порука кориснику."
+  },
+  "message.rotateCredentialConfirm": {
+    "message": "Да ли сте сигурни да желите да ресетујете кључ? Након ресетовања неће бити могуће повратити.",
+    "description": "Када корисник потврди ресетовање кључа, приказује се порука кориснику."
+  },
+  "message.idDoesNotExist": {
+    "message": "Пријава не постоји",
+    "description": "Када пријава не постоји, приказује се порука кориснику."
+  },
+  "message.rotateCredentialSuccessfully": {
+    "message": "Кључ је успешно ресетован",
+    "description": "Када је кључ успешно ресетован, приказује се порука кориснику."
+  },
+  "message.rotateCredentialFailed": {
+    "message": "Ресетовање кључа није успело, молимо контактирајте подршку",
+    "description": "Када ресетовање кључа не успе, приказује се порука кориснику."
+  },
+  "message.fetchFailed": {
+    "message": "Неуспело преузимање апликације, молимо покушајте поново касније.",
+    "description": "Када неуспешно преузимање листе апликација."
+  },
+  "message.updateFailed": {
+    "message": "Измена није успела",
+    "description": "Када измена не успе, приказује се порука кориснику."
+  },
+  "message.updateSuccessfully": {
+    "message": "Измена је успешно завршена",
+    "description": "Када је измена успешно завршена, приказује се порука кориснику."
+  },
+  "message.neverExpire": {
+    "message": "Никада не истиче",
+    "description": "Када пријава никада не истиче, приказује се порука кориснику."
+  },
+  "title.buyService": {
+    "message": "Купите услугу",
+    "description": "Када корисник жели да купи услугу, заглавље странице."
+  },
+  "title.globalBuy": {
+    "message": "Пуниње општег биланса",
+    "description": "Када корисник жели да напуни општи баланс, заглавље странице."
+  },
+  "title.applicationRemainingCount": {
+    "message": "Измените количину",
+    "description": "Када корисник жели да измени количину пријаве, заглавље странице."
+  },
+  "title.manageApplication": {
+    "message": "Управљање пријавом",
+    "description": "Када корисник жели да управља пријавом, заглавље странице."
+  },
+  "title.applicationBalance": {
+    "message": "Посебни поени - {service}",
+    "description": "Када корисник прегледа баланс пријаве, приказује се порука кориснику."
+  },
+  "title.count": {
+    "message": "Број апликација",
+    "description": "Заглавље картице за сажетак броја апликација."
+  },
+  "message.countDescription": {
+    "message": "Управљајте својим посебним апликацијама и општим балансом овде.",
+    "description": "Помоћни опис испод картице броја апликација."
+  },
+  "title.globalBalance": {
+    "message": "Општи баланс",
+    "description": "Када корисник прегледа општи баланс, приказује се порука кориснику."
+  },
+  "message.globalBalanceDescription": {
+    "message": "Општи баланс доступан је за потрошњу од стране квалификованих апликација.",
+    "description": "Текст објашњења за картицу општег биланса."
+  }
+}

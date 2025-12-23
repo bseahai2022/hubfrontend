@@ -1,0 +1,234 @@
+{
+  "name.taskId": {
+    "message": "معرف المهمة",
+    "description": "معرف المهمة"
+  },
+  "name.type": {
+    "message": "النوع",
+    "description": "نوع محتوى فيديو Hailuo الذي سيتم إنشاؤه، مثل 'رابط'، 'نص'، إلخ"
+  },
+  "name.failure": {
+    "message": "فشل",
+    "description": "حالة فشل المهمة"
+  },
+  "name.failureReason": {
+    "message": "سبب الفشل",
+    "description": "سبب فشل المهمة"
+  },
+  "name.status": {
+    "message": "الحالة",
+    "description": "حالة المهمة"
+  },
+  "name.traceId": {
+    "message": "معرف التتبع",
+    "description": "معرف التتبع للمهمة"
+  },
+  "name.createdAt": {
+    "message": "تاريخ الإنشاء",
+    "description": "تاريخ ووقت إنشاء فيديو Hailuo"
+  },
+  "name.imageUrl": {
+    "message": "صورة مرجعية",
+    "description": "الصورة المرجعية للفيديو الذي سيتم إنشاؤه"
+  },
+  "name.videoUrl": {
+    "message": "فيديو مخصص",
+    "description": "فيديو مخصص"
+  },
+  "name.prompt": {
+    "message": "إشارة الفيديو",
+    "description": "إشارة إدخال المحتوى"
+  },
+  "name.ingredients": {
+    "message": "إنشاء فيديو متعدد الصور",
+    "description": "فيديو موسع مخصص"
+  },
+  "name.model": {
+    "message": "نموذج",
+    "description": "إصدار النموذج المستخدم لإنشاء الفيديو"
+  },
+  "name.startImageUrl": {
+    "message": "صورة الإطار الأول",
+    "description": "البذور لرمز الاستجابة السريعة الذي سيتم إنشاؤه"
+  },
+  "name.ingredientsModel": {
+    "message": "نموذج المكونات",
+    "description": "إصدار النموذج المستخدم لإنشاء الفيديو"
+  },
+  "name.hailuoBot": {
+    "message": "روبوت Hailuo",
+    "description": "اسم مولد فيديو Hailuo"
+  },
+  "description.ingredients": {
+    "message": "إذا كنت ترغب في تحميل صور متعددة لإنشاء فيديو خاص بك، يرجى تفعيل هذا الزر.",
+    "description": "وصف المعامل 'ingredients'"
+  },
+  "description.startImageUrl": {
+    "message": "صورة الإطار الأول، ستكون الإطار الأول للفيديو الذي سيتم إنشاؤه.",
+    "description": "وصف المعامل 'startImageUrl'"
+  },
+  "description.prompt": {
+    "message": "إشارة الكلمات لإنشاء فيديو Hailuo",
+    "description": "وصف المعامل 'prompt'"
+  },
+  "status.pending": {
+    "message": "في الانتظار",
+    "description": "حالة انتظار المهمة"
+  },
+  "status.processing": {
+    "message": "يتم المعالجة",
+    "description": "حالة انتظار المهمة"
+  },
+  "placeholder.paddingNoise": {
+    "message": "يرجى الاختيار...",
+    "description": "نص العنصر النائب لإدخال ضوضاء التعبئة"
+  },
+  "placeholder.select": {
+    "message": "اختر",
+    "description": "نص العنصر النائب في حقل الاختيار"
+  },
+  "placeholder.paddingLevel": {
+    "message": "يرجى الاختيار...",
+    "description": "نص العنصر النائب لمستوى التعبئة"
+  },
+  "placeholder.prompt": {
+    "message": "أدخل إشارة الكلمات لنمط الفيديو الذي تريد إنشاؤه، مثل: الغضب",
+    "description": "نص العنصر النائب في حقل الإشارة"
+  },
+  "placeholder.position": {
+    "message": "يرجى الاختيار...",
+    "description": "نص العنصر النائب لإدخال الموقع"
+  },
+  "placeholder.aspectRatio": {
+    "message": "يرجى الاختيار...",
+    "description": "نص العنصر النائب لإدخال نسبة العرض إلى الارتفاع"
+  },
+  "placeholder.preset": {
+    "message": "يرجى الاختيار...",
+    "description": "نص العنصر النائب لإدخال الإعدادات المسبقة"
+  },
+  "placeholder.markerShape": {
+    "message": "يرجى الاختيار...",
+    "description": "نص العنصر النائب لإدخال شكل العلامة"
+  },
+  "placeholder.rotate": {
+    "message": "يرجى الاختيار...",
+    "description": "نص العنصر النائب لإدخال التدوير"
+  },
+  "placeholder.subMarker": {
+    "message": "يرجى الاختيار...",
+    "description": "نص العنصر النائب لإدخال العلامة الفرعية"
+  },
+  "button.model1": {
+    "message": "فيديو نصي",
+    "description": "نص زر لإنشاء فيديو Hailuo"
+  },
+  "button.model2": {
+    "message": "فيديو صوري",
+    "description": "نص زر لإنشاء فيديو Hailuo"
+  },
+  "button.generate": {
+    "message": "إنشاء",
+    "description": "نص زر لإنشاء فيديو Hailuo"
+  },
+  "button.extend": {
+    "message": "توسيع الفيديو",
+    "description": "نص زر لتوسيع الفيديو"
+  },
+  "button.download": {
+    "message": "تحميل الفيديو",
+    "description": "نص زر لتحميل الفيديو"
+  },
+  "button.uploadStartImageUrl": {
+    "message": "تحميل الصورة",
+    "description": "نص زر لتحميل رمز الاستجابة السريعة"
+  },
+  "message.uploadReferencesExceed": {
+    "message": "يمكنك تحميل ما يصل إلى 5 صور",
+    "description": "رسالة خطأ عند تجاوز عدد الصور المحملة للحد"
+  },
+  "message.uploadReferencesSuccess": {
+    "message": "تم تحميل الصور بنجاح",
+    "description": "رسالة نجاح عند تحميل الصور بنجاح"
+  },
+  "message.uploadReferencesError": {
+    "message": "فشل تحميل الصور، يرجى المحاولة مرة أخرى لاحقًا",
+    "description": "رسالة خطأ عند فشل تحميل الصور"
+  },
+  "message.startingTask": {
+    "message": "جارٍ بدء المهمة...",
+    "description": "رسالة عند بدء مهمة الرسم"
+  },
+  "message.startTaskSuccess": {
+    "message": "تم بدء مهمة الإنشاء بنجاح",
+    "description": "رسالة نجاح عند بدء المهمة بنجاح"
+  },
+  "message.startTaskFailed": {
+    "message": "فشل بدء المهمة، يرجى الاتصال بالمسؤول",
+    "description": "رسالة خطأ عند فشل بدء مهمة الرسم"
+  },
+  "message.usedUp": {
+    "message": "لقد نفدت نقاطك، يرجى شراء المزيد من النقاط للاستمرار في الاستخدام",
+    "description": "رسالة عند نفاد النقاط"
+  },
+  "message.generating": {
+    "message": "جارٍ الإنشاء...",
+    "description": "رسالة عند إنشاء الصورة"
+  },
+  "message.downloadVideo": {
+    "message": "تحميل هذا الفيديو",
+    "description": "رسالة عند إنشاء الصورة"
+  },
+  "message.extendVideo": {
+    "message": "استمر في إنشاء هذا الفيديو",
+    "description": "رسالة عند إنشاء الصورة"
+  },
+  "message.generateFailed": {
+    "message": "فشل إنشاء الصورة",
+    "description": "رسالة عند فشل إنشاء الصورة"
+  },
+  "message.uploadVideoExceed": {
+    "message": "عدد الصور الأولى المرفوعة يتجاوز الحد المسموح به",
+    "description": "رسالة خطأ عند تجاوز عدد الصور الأولى المرفوعة الحد المسموح به"
+  },
+  "message.uploadVideoSizeExceed": {
+    "message": "لا يمكن أن يتجاوز حجم الملف المرفوع 10 ميجابايت!",
+    "description": "رسالة خطأ عند تجاوز حجم الملف المرفوع 10 ميجابايت!"
+  },
+  "message.uploadVideoTypeFailed": {
+    "message": "يجب أن يكون الملف المرفوع بتنسيق MP4!",
+    "description": "رسالة خطأ عند عدم كون الملف المرفوع بتنسيق MP4!"
+  },
+  "message.uploadStartImageExceed": {
+    "message": "عدد الصور الأولى المرفوعة يتجاوز الحد المسموح به",
+    "description": "رسالة خطأ عند تجاوز عدد الصور الأولى المرفوعة الحد المسموح به"
+  },
+  "message.uploadEndImageExceed": {
+    "message": "عدد الصور النهائية المرفوعة يتجاوز الحد المسموح به",
+    "description": "رسالة خطأ عند تجاوز عدد الصور النهائية المرفوعة الحد المسموح به"
+  },
+  "message.uploadStartImageError": {
+    "message": "فشل في رفع الصورة الأولى",
+    "description": "رسالة خطأ عند فشل رفع الصورة الأولى"
+  },
+  "message.uploadVideoError": {
+    "message": "فشل في رفع الفيديو",
+    "description": "رسالة خطأ عند فشل رفع الفيديو"
+  },
+  "message.uploadEndImageError": {
+    "message": "فشل في رفع الصورة النهائية",
+    "description": "رسالة خطأ عند فشل رفع الصورة النهائية"
+  },
+  "message.uploadDocumentsError": {
+    "message": "فشل في رفع الوثائق",
+    "description": "رسالة خطأ عند فشل رفع الوثائق"
+  },
+  "message.noOperations": {
+    "message": "لا توجد عمليات متاحة",
+    "description": "رسالة عند عدم وجود عمليات متاحة"
+  },
+  "message.noTasks": {
+    "message": "لا توجد مهام تاريخية، يرجى النقر على الجهة اليسرى لإنشاء فيديو",
+    "description": "رسالة عند عدم وجود مهام"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "type.period": {
+    "message": "Okres",
+    "description": "Okres usługi."
+  },
+  "type.usage": {
+    "message": "Limit",
+    "description": "Limit usługi."
+  },
+  "field.expiredAt": {
+    "message": "Data wygaśnięcia",
+    "description": "Data wygaśnięcia wniosku."
+  },
+  "button.goDocument": {
+    "message": "Dokument",
+    "description": "Tekst przycisku, klikając ten przycisk przejdziesz do strony dokumentacji."
+  },
+  "button.goCredentials": {
+    "message": "Poświadczenia",
+    "description": "Tekst przycisku, klikając ten przycisk przejdziesz do strony poświadczeń."
+  },
+  "button.buyMore": {
+    "message": "Kup więcej",
+    "description": "Tekst przycisku, klikając ten przycisk przejdziesz do strony zakupu więcej."
+  },
+  "button.createOrder": {
+    "message": "Utwórz zamówienie",
+    "description": "Tekst przycisku, klikając ten przycisk przejdziesz do strony tworzenia zamówienia."
+  },
+  "button.custom": {
+    "message": "Dostosuj",
+    "description": "Tekst przycisku, klikając ten przycisk przejdziesz do strony dostosowywania."
+  },
+  "button.query": {
+    "message": "Zapytanie",
+    "description": "Tekst przycisku, klikając ten przycisk przejdziesz do strony zapytania."
+  },
+  "button.usage": {
+    "message": "Historia użycia",
+    "description": "Tekst przycisku, klikając ten przycisk przejdziesz do strony historii użycia."
+  },
+  "field.serviceName": {
+    "message": "Nazwa usługi",
+    "description": "Nazwa usługi."
+  },
+  "field.application": {
+    "message": "Wniosek",
+    "description": "Wniosek o usługę."
+  },
+  "field.status": {
+    "message": "Status",
+    "description": "Status wniosku."
+  },
+  "field.id": {
+    "message": "ID wniosku",
+    "description": "ID wniosku."
+  },
+  "field.remainingAmount": {
+    "message": "Pozostały limit",
+    "description": "Pozostały limit wniosku."
+  },
+  "field.usedAmount": {
+    "message": "Wykorzystany limit",
+    "description": "Wykorzystany limit wniosku."
+  },
+  "field.apiKey": {
+    "message": "Klucz API",
+    "description": "Klucz API."
+  },
+  "field.service": {
+    "message": "Usługa",
+    "description": "Usługa wniosku."
+  },
+  "field.operation": {
+    "message": "Operacja",
+    "description": "Operacja wniosku."
+  },
+  "field.allowConsumeGlobal": {
+    "message": "Użyj globalnego salda",
+    "description": "Czy zezwolić na wykorzystanie globalnego salda, gdy saldo dedykowane jest niewystarczające."
+  },
+  "field.amount": {
+    "message": "Ilość",
+    "description": "Ilość wniosku."
+  },
+  "field.scope": {
+    "message": "Zakres",
+    "description": "Zakres wniosku."
+  },
+  "field.traceId": {
+    "message": "ID śledzenia",
+    "description": "ID śledzenia jednego wywołania API wniosku, nie tłumaczyć, pozostawić jako 'ID śledzenia'."
+  },
+  "field.shouldPayPrice": {
+    "message": "Ostateczna cena",
+    "description": "Ostateczna cena wniosku."
+  },
+  "field.api": {
+    "message": "API",
+    "description": "To jest usługa online, która dostarcza usługi użytkownikom za pośrednictwem API."
+  },
+  "field.proxy": {
+    "message": "Proxy",
+    "description": "To jest usługa online, która dostarcza usługi użytkownikom za pośrednictwem proxy HTTP (do przesyłania danych)."
+  },
+  "field.credential": {
+    "message": "Poświadczenie",
+    "description": "Poświadczenie wniosku."
+  },
+  "field.name": {
+    "message": "Nazwa",
+    "description": "Nazwa wniosku."
+  },
+  "field.package": {
+    "message": "Pakiet",
+    "description": "Pakiet oznacza różne pakiety cenowe, na przykład 100 dolarów za 10000 punktów, 200 dolarów za 20000 punktów."
+  },
+  "field.type": {
+    "message": "Typ",
+    "description": "Typ wniosku."
+  },
+  "field.freeAmount": {
+    "message": "Darmowa ilość",
+    "description": "Darmowa ilość wniosku."
+  },
+  "field.extraPrice": {
+    "message": "Cena",
+    "description": "Dodatkowa cena, którą użytkownik powinien zapłacić za wniosek."
+  },
+  "message.alreadyApplied": {
+    "message": "Już złożyłeś wniosek o tę usługę, sprawdź konsolę",
+    "description": "Wiadomość wyświetlana użytkownikowi, gdy już złożył wniosek o tę usługę."
+  },
+  "message.applySuccessfully": {
+    "message": "Wniosek złożony pomyślnie",
+    "description": "Wiadomość wyświetlana użytkownikowi, gdy pomyślnie złożył wniosek o tę usługę."
+  },
+  "message.notApplied": {
+    "message": "Witamy w korzystaniu z naszych usług, oferujemy Ci darmowy limit próbny, kliknij przycisk poniżej, aby rozpocząć.",
+    "description": "Wiadomość wyświetlana użytkownikowi, gdy jeszcze nie złożył wniosku o tę usługę."
+  },
+  "message.globalBalanceBuyDescription": {
+    "message": "Punkty doładowania są globalnym saldem, które można wykorzystać do dowolnej usługi.",
+    "description": "Wiadomość wyświetlana użytkownikowi, gdy doładowuje globalne saldo."
+  },
+  "message.yourApplication": {
+    "message": "Twój wniosek",
+    "description": "Wiadomość wyświetlana użytkownikowi, gdy jest w trakcie składania wniosku."
+  },
+  "message.unverified": {
+    "message": "Musisz ukończyć weryfikację tożsamości, aby móc złożyć wniosek o tę usługę",
+    "description": "Wiadomość wyświetlana użytkownikowi, gdy jeszcze nie ukończył weryfikacji tożsamości."
+  },
+  "message.goVerify": {
+    "message": "Przejdź do weryfikacji tożsamości",
+    "description": "Wiadomość wyświetlana użytkownikowi, gdy jeszcze nie ukończył weryfikacji tożsamości."
+  },
+  "message.requiredParameter": {
+    "message": "Wymagany parametr",
+    "description": "Wiadomość wyświetlana użytkownikowi, gdy jeszcze nie wprowadził wymaganych parametrów."
+  },
+  "message.example": {
+    "message": "Przykład",
+    "description": "Wiadomość wyświetlana użytkownikowi, gdy jeszcze nie wprowadził wymaganych parametrów."
+  },
+  "message.applicationSelection": {
+    "message": "Oto aktualnie wybrane lub zakupione przez Ciebie pakiety, możesz wybrać jeden z nich, aby kontynuować korzystanie z usługi.",
+    "description": "Gdy użytkownik musi wybrać aplikację, wyświetlana jest ta wiadomość."
+  },
+  "message.createCredentialSuccessfully": {
+    "message": "Pomyślnie utworzono poświadczenia",
+    "description": "Gdy użytkownik pomyślnie tworzy poświadczenia, wyświetlana jest ta wiadomość."
+  },
+  "message.readPolicy": {
+    "message": "Przeczytałem i zgadzam się",
+    "description": "Gdy użytkownik przeczytał i zgadza się na politykę, wyświetlana jest ta wiadomość."
+  },
+  "message.policy": {
+    "message": "Umowa o korzystanie z usług technologii danych",
+    "description": "Gdy użytkownik przeczytał i zgadza się na politykę, wyświetlana jest ta wiadomość."
+  },
+  "message.notAgreePolicy": {
+    "message": "Nie zgodziłeś się na umowę o korzystanie z usług technologii danych",
+    "description": "Gdy użytkownik nie zgodził się na politykę, wyświetlana jest ta wiadomość."
+  },
+  "message.welcome": {
+    "message": "Witamy",
+    "description": "Gdy użytkownik potwierdza wniosek o usługę, wyświetlana jest ta wiadomość."
+  },
+  "message.rotateCredential": {
+    "message": "Zresetuj klucz",
+    "description": "Gdy użytkownik resetuje klucz, wyświetlana jest ta wiadomość."
+  },
+  "message.rotateCredentialConfirm": {
+    "message": "Czy na pewno chcesz zresetować klucz? Po zresetowaniu nie będzie można go przywrócić",
+    "description": "Gdy użytkownik potwierdza reset klucza, wyświetlana jest ta wiadomość."
+  },
+  "message.idDoesNotExist": {
+    "message": "Wniosek nie istnieje",
+    "description": "Gdy wniosek nie istnieje, wyświetlana jest ta wiadomość."
+  },
+  "message.rotateCredentialSuccessfully": {
+    "message": "Pomyślnie zresetowano klucz",
+    "description": "Gdy klucz został pomyślnie zresetowany, wyświetlana jest ta wiadomość."
+  },
+  "message.rotateCredentialFailed": {
+    "message": "Reset klucza nie powiódł się, skontaktuj się z obsługą",
+    "description": "Gdy reset klucza nie powiódł się, wyświetlana jest ta wiadomość."
+  },
+  "message.fetchFailed": {
+    "message": "Nie udało się pobrać aplikacji, spróbuj ponownie później.",
+    "description": "Wiadomość wyświetlana, gdy nie udało się pobrać listy aplikacji."
+  },
+  "message.updateFailed": {
+    "message": "Aktualizacja nie powiodła się",
+    "description": "Gdy aktualizacja nie powiodła się, wyświetlana jest ta wiadomość."
+  },
+  "message.updateSuccessfully": {
+    "message": "Pomyślnie zaktualizowano",
+    "description": "Gdy aktualizacja powiodła się, wyświetlana jest ta wiadomość."
+  },
+  "message.neverExpire": {
+    "message": "Nigdy nie wygasa",
+    "description": "Gdy wniosek nigdy nie wygasa, wyświetlana jest ta wiadomość."
+  },
+  "title.buyService": {
+    "message": "Zakup usługi",
+    "description": "Tytuł strony, gdy użytkownik chce zakupić usługę."
+  },
+  "title.globalBuy": {
+    "message": "Doładowanie salda ogólnego",
+    "description": "Tytuł strony, gdy użytkownik chce doładować saldo ogólne."
+  },
+  "title.applicationRemainingCount": {
+    "message": "Liczba do zmiany",
+    "description": "Tytuł strony, gdy użytkownik chce zmienić liczbę aplikacji."
+  },
+  "title.manageApplication": {
+    "message": "Zarządzanie wnioskami",
+    "description": "Tytuł strony, gdy użytkownik chce zarządzać wnioskami."
+  },
+  "title.applicationBalance": {
+    "message": "Punkty dedykowane - {service}",
+    "description": "Wiadomość wyświetlana, gdy użytkownik przegląda saldo wniosku."
+  },
+  "title.count": {
+    "message": "Liczba aplikacji",
+    "description": "Tytuł karty podsumowującej liczbę aplikacji."
+  },
+  "message.countDescription": {
+    "message": "Zarządzaj swoimi dedykowanymi aplikacjami i ogólnym saldem tutaj.",
+    "description": "Pomocniczy opis pod kartą liczby aplikacji."
+  },
+  "title.globalBalance": {
+    "message": "Saldo ogólne",
+    "description": "Wiadomość wyświetlana, gdy użytkownik przegląda saldo ogólne."
+  },
+  "message.globalBalanceDescription": {
+    "message": "Saldo ogólne jest dostępne do wykorzystania przez kwalifikujące się aplikacje.",
+    "description": "Tekst opisu karty salda ogólnego."
+  }
+}

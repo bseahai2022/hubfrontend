@@ -1,0 +1,78 @@
+{
+  "field.createdAt": {
+    "message": "使用時間",
+    "description": "使用記録作成の時間。"
+  },
+  "field.statusCode": {
+    "message": "ステータスコード",
+    "description": "使用記録のステータスコード。"
+  },
+  "field.application": {
+    "message": "申請",
+    "description": "サービスの申請プログラム。"
+  },
+  "field.status": {
+    "message": "ステータス",
+    "description": "申請プログラムのステータス。"
+  },
+  "field.api": {
+    "message": "API",
+    "description": "サービスのAPI。"
+  },
+  "field.usedAmount": {
+    "message": "使用済み数量",
+    "description": "使用されたリソースの数量。"
+  },
+  "field.deductedAmount": {
+    "message": "控除済み数量",
+    "description": "控除されたリソースの数量。"
+  },
+  "field.remainingAmount": {
+    "message": "残り数量",
+    "description": "残っているリソースの数量。"
+  },
+  "field.metadata": {
+    "message": "メタデータ",
+    "description": "使用記録のメタデータ。"
+  },
+  "title.totalUsed": {
+    "message": "累計使用量",
+    "description": "使用量のサマリーカードのタイトル。"
+  },
+  "title.usageTrend": {
+    "message": "使用量のトレンド",
+    "description": "使用量トレンドグラフのタイトル。"
+  },
+  "shortcuts.today": {
+    "message": "今日",
+    "description": "今日の時間範囲を選択するショートカット。"
+  },
+  "shortcuts.last1Day": {
+    "message": "最近1日",
+    "description": "最近1日の時間範囲を選択するショートカット。"
+  },
+  "shortcuts.last3Days": {
+    "message": "最近3日",
+    "description": "最近3日の時間範囲を選択するショートカット。"
+  },
+  "shortcuts.last7Days": {
+    "message": "最近7日",
+    "description": "最近7日の時間範囲を選択するショートカット。"
+  },
+  "shortcuts.last1Month": {
+    "message": "最近1ヶ月",
+    "description": "最近1ヶ月の時間範囲を選択するショートカット。"
+  },
+  "placeholder.startDate": {
+    "message": "開始時間",
+    "description": "時間範囲選択器の開始時間のプレースホルダー。"
+  },
+  "placeholder.endDate": {
+    "message": "終了時間",
+    "description": "時間範囲選択器の終了時間のプレースホルダー。"
+  },
+  "placeholder.to": {
+    "message": "まで",
+    "description": "時間範囲選択器の区切りテキスト。"
+  }
+}

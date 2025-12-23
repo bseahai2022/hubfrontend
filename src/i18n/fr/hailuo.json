@@ -1,0 +1,102 @@
+{
+  "name.taskId": {
+    "message": "ID de tâche",
+    "description": "ID de la tâche"
+  },
+  "name.type": {
+    "message": "Type",
+    "description": "Type de contenu du vidéo Hailuo à générer, comme 'lien', 'texte', etc."
+  },
+  "name.failure": {
+    "message": "Échec",
+    "description": "État d'échec de la tâche"
+  },
+  "name.failureReason": {
+    "message": "Raison de l'échec",
+    "description": "Raison de l'échec de la tâche"
+  },
+  "name.status": {
+    "message": "Statut",
+    "description": "Statut de la tâche"
+  },
+  "name.traceId": {
+    "message": "ID de suivi",
+    "description": "ID de suivi de la tâche"
+  },
+  "name.createdAt": {
+    "message": "Date de création",
+    "description": "Date et heure de génération de la vidéo Hailuo"
+  },
+  "name.imageUrl": {
+    "message": "Image de référence",
+    "description": "Image de référence pour la vidéo à générer"
+  },
+  "name.videoUrl": {
+    "message": "Vidéo personnalisée",
+    "description": "Vidéo personnalisée"
+  },
+  "name.prompt": {
+    "message": "Invite vidéo",
+    "description": "Invite pour l'entrée de contenu"
+  },
+  "name.ingredients": {
+    "message": "Vidéo à partir de plusieurs images",
+    "description": "Vidéo personnalisée étendue"
+  },
+  "name.model": {
+    "message": "Modèle",
+    "description": "Version du modèle utilisée pour générer la vidéo"
+  },
+  "name.startImageUrl": {
+    "message": "Image de la première image",
+    "description": "Graine pour le QR code à générer"
+  },
+  "name.ingredientsModel": {
+    "message": "Modèle d'ingrédients",
+    "description": "Version du modèle utilisée pour générer la vidéo"
+  },
+  "message.uploadVideoExceed": {
+    "message": "Le nombre d'images de la première image téléchargées dépasse la limite",
+    "description": "Message d'erreur lorsque le nombre d'images de la première image téléchargées dépasse la limite"
+  },
+  "message.uploadVideoSizeExceed": {
+    "message": "La taille du fichier téléchargé ne peut pas dépasser 10 Mo !",
+    "description": "Message d'erreur lorsque la taille du fichier téléchargé ne peut pas dépasser 10 Mo !"
+  },
+  "message.uploadVideoTypeFailed": {
+    "message": "Le fichier téléchargé doit être au format MP4 !",
+    "description": "Message d'erreur lorsque le fichier téléchargé doit être au format MP4 !"
+  },
+  "message.uploadStartImageExceed": {
+    "message": "Le nombre d'images de la première image téléchargées dépasse la limite",
+    "description": "Message d'erreur lorsque le nombre d'images de la première image téléchargées dépasse la limite"
+  },
+  "message.uploadEndImageExceed": {
+    "message": "Le nombre d'images de la dernière image téléchargées dépasse la limite",
+    "description": "Message d'erreur lorsque le nombre d'images de la dernière image téléchargées dépasse la limite"
+  },
+  "message.uploadStartImageError": {
+    "message": "Échec du téléchargement de l'image de la première image",
+    "description": "Message d'erreur lorsque le téléchargement de l'image de la première image échoue"
+  },
+  "message.uploadVideoError": {
+    "message": "Échec du téléchargement de la vidéo",
+    "description": "Message d'erreur lorsque le téléchargement de l'image de la première image échoue"
+  },
+  "message.uploadEndImageError": {
+    "message": "Échec du téléchargement de l'image de la dernière image",
+    "description": "Message d'erreur lorsque le téléchargement de l'image de la dernière image échoue"
+  },
+  "message.uploadDocumentsError": {
+    "message": "Échec du téléchargement du document",
+    "description": "Message d'erreur lorsque le téléchargement du document échoue"
+  },
+  "message.noOperations": {
+    "message": "Aucune opération disponible",
+    "description": "Message lorsque aucune opération n'est disponible"
+  },
+  "message.noTasks": {
+    "message": "Aucune tâche historique, veuillez cliquer sur le bouton de génération de vidéo à gauche",
+    "description": "Message lorsque aucune tâche n'est disponible"
+  }
+}

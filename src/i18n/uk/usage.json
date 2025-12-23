@@ -1,0 +1,78 @@
+{
+  "field.createdAt": {
+    "message": "Час використання",
+    "description": "Час створення запису використання."
+  },
+  "field.statusCode": {
+    "message": "Код статусу",
+    "description": "Код статусу запису використання."
+  },
+  "field.application": {
+    "message": "Заявка",
+    "description": "Програма заявки на послугу."
+  },
+  "field.status": {
+    "message": "Статус",
+    "description": "Статус програми заявки."
+  },
+  "field.api": {
+    "message": "API",
+    "description": "API послуги."
+  },
+  "field.usedAmount": {
+    "message": "Використана кількість",
+    "description": "Кількість використаних ресурсів."
+  },
+  "field.deductedAmount": {
+    "message": "Відрахована кількість",
+    "description": "Кількість відрахованих ресурсів."
+  },
+  "field.remainingAmount": {
+    "message": "Залишкова кількість",
+    "description": "Кількість залишкових ресурсів."
+  },
+  "field.metadata": {
+    "message": "Метадані",
+    "description": "Метадані запису використання."
+  },
+  "title.totalUsed": {
+    "message": "Накопичене використання",
+    "description": "Заголовок картки підсумку використання."
+  },
+  "title.usageTrend": {
+    "message": "Тренд використання",
+    "description": "Заголовок графіка тренду використання."
+  },
+  "shortcuts.today": {
+    "message": "Сьогодні",
+    "description": "Швидкий вибір часових рамок на сьогодні."
+  },
+  "shortcuts.last1Day": {
+    "message": "Останній 1 день",
+    "description": "Швидкий вибір часових рамок за останній 1 день."
+  },
+  "shortcuts.last3Days": {
+    "message": "Останні 3 дні",
+    "description": "Швидкий вибір часових рамок за останні 3 дні."
+  },
+  "shortcuts.last7Days": {
+    "message": "Останні 7 днів",
+    "description": "Швидкий вибір часових рамок за останні 7 днів."
+  },
+  "shortcuts.last1Month": {
+    "message": "Останній 1 місяць",
+    "description": "Швидкий вибір часових рамок за останній 1 місяць."
+  },
+  "placeholder.startDate": {
+    "message": "Час початку",
+    "description": "Плейсхолдер для початкового часу вибору часових рамок."
+  },
+  "placeholder.endDate": {
+    "message": "Час закінчення",
+    "description": "Плейсхолдер для кінцевого часу вибору часових рамок."
+  },
+  "placeholder.to": {
+    "message": "до",
+    "description": "Розділовий текст для вибору часових рамок."
+  }
+}
